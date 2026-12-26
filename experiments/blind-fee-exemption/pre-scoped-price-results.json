@@ -1,0 +1,745 @@
+{
+  "description": "Independently authored synthetic frozen holdout. Exact structured changes only. Exception prompts are not asserted changes and do not count as detections.",
+  "sha256": "512884968e377dcb009a2c72a046d86b41b3bc30062d661efffe7f7414560775",
+  "cases": 44,
+  "exact": 15,
+  "truePositives": 1,
+  "falsePositives": 0,
+  "falseNegatives": 29,
+  "controls": 14,
+  "controlsWithFalsePositives": 0,
+  "rows": [
+    {
+      "id": "BF001",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Library replacement card",
+          "field": "fee",
+          "kind": "change",
+          "old": "GBP 5",
+          "new": "GBP 8"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF002",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Archive image licence",
+          "field": "fee",
+          "kind": "change",
+          "old": "USD 12",
+          "new": "USD 15"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF003",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": false,
+      "actual": [
+        {
+          "scope": "harbour visitor permit",
+          "field": "fee",
+          "kind": "change",
+          "old": "EUR 20",
+          "new": "EUR 25"
+        }
+      ],
+      "expected": [
+        {
+          "scope": "Harbour visitor permit",
+          "field": "fee",
+          "kind": "change",
+          "old": "EUR 20",
+          "new": "EUR 25"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF004",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Museum annual pass",
+          "field": "fee",
+          "kind": "change",
+          "old": "CAD 60",
+          "new": "CAD 75"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF005",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Market stall renewal",
+          "field": "fee",
+          "kind": "change",
+          "old": "AUD 90",
+          "new": "AUD 110"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF006",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Document certified copy",
+          "field": "fee",
+          "kind": "change",
+          "old": "NZD 7",
+          "new": "NZD 9"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF007",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Park day permit",
+          "field": "fee",
+          "kind": "change",
+          "old": "GBP 4",
+          "new": "GBP 6"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF008",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Water account setup",
+          "field": "fee",
+          "kind": "change",
+          "old": "USD 30",
+          "new": "USD 35"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF009",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Planning map print",
+          "field": "fee",
+          "kind": "change",
+          "old": "EUR 3",
+          "new": "EUR 5"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF010",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Training enrolment",
+          "field": "fee",
+          "kind": "change",
+          "old": "CAD 45",
+          "new": "CAD 50"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF011",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Transit card deposit",
+          "field": "fee",
+          "kind": "change",
+          "old": "SGD 10",
+          "new": "SGD 12"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF012",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Animal registration",
+          "field": "fee",
+          "kind": "change",
+          "old": "AUD 22",
+          "new": "AUD 27"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF013",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Record search",
+          "field": "fee",
+          "kind": "change",
+          "old": "GBP 18",
+          "new": "GBP 14"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF014",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Parcel collection",
+          "field": "fee",
+          "kind": "change",
+          "old": "USD 6",
+          "new": "USD 4"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF015",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Permit amendment",
+          "field": "fee",
+          "kind": "change",
+          "old": "EUR 40",
+          "new": "EUR 32"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF016",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Exhibit audio guide",
+          "field": "fee",
+          "kind": "change",
+          "old": "NZD 8",
+          "new": "NZD 0"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF017",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Digital certificate",
+          "field": "fee",
+          "kind": "change",
+          "old": "CAD 11",
+          "new": "CAD 0"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF018",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Community hall booking",
+          "field": "fee",
+          "kind": "change",
+          "old": "GBP 0",
+          "new": "GBP 15"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF019",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Paper statement",
+          "field": "fee",
+          "kind": "change",
+          "old": "USD 0",
+          "new": "USD 2"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF020",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Duplicate badge",
+          "field": "fee",
+          "kind": "change",
+          "old": "EUR 9",
+          "new": "EUR 12"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF021",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Boat berth application",
+          "field": "fee",
+          "kind": "change",
+          "old": "SGD 55",
+          "new": "SGD 65"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF022",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Visitor locker rental",
+          "field": "fee",
+          "kind": "change",
+          "old": "AUD 5",
+          "new": "AUD 7"
+        }
+      ],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF023",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "School transport application",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "age < 18",
+          "new": "age < 16"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF024",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Pool admission",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "age <= 12",
+          "new": "age <= 10"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF025",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Permit renewal",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "age >= 65",
+          "new": "age >= 70"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF026",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Library membership",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "age < 16",
+          "new": "age <= 16"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF027",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Training application",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "apprentices",
+          "new": "apprentices or full-time students"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF028",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Housing renewal",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "registered carers",
+          "new": "registered carers or veterans"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF029",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Travel pass",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "age >= 60",
+          "new": "age >= 65"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF030",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "exact": false,
+      "control": false,
+      "actual": [],
+      "expected": [
+        {
+          "scope": "Museum entry",
+          "field": "submission_exemption",
+          "kind": "change",
+          "old": "age < 5",
+          "new": "age < 6"
+        }
+      ],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF031",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF032",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF033",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF034",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF035",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF036",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF037",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF038",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF039",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF040",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF041",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF042",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    },
+    {
+      "id": "BF043",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 1
+    },
+    {
+      "id": "BF044",
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "exact": true,
+      "control": true,
+      "actual": [],
+      "expected": [],
+      "exceptionPrompts": 0
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+[
+  {
+    "id": "BF001",
+    "previous": "For library replacement card, costs £5.",
+    "proposed": "For library replacement card, costs £8.",
+    "expected": [
+      {
+        "scope": "Library replacement card",
+        "field": "fee",
+        "kind": "change",
+        "old": "GBP 5",
+        "new": "GBP 8"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF002",
+    "previous": "For archive image licence, we charge $12.",
+    "proposed": "For archive image licence, we charge $15.",
+    "expected": [
+      {
+        "scope": "Archive image licence",
+        "field": "fee",
+        "kind": "change",
+        "old": "USD 12",
+        "new": "USD 15"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF003",
+    "previous": "For harbour visitor permit, the fee is €20.",
+    "proposed": "For harbour visitor permit, the fee is €25.",
+    "expected": [
+      {
+        "scope": "Harbour visitor permit",
+        "field": "fee",
+        "kind": "change",
+        "old": "EUR 20",
+        "new": "EUR 25"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF004",
+    "previous": "For museum annual pass, the price is CAD 60.",
+    "proposed": "For museum annual pass, the price is CAD 75.",
+    "expected": [
+      {
+        "scope": "Museum annual pass",
+        "field": "fee",
+        "kind": "change",
+        "old": "CAD 60",
+        "new": "CAD 75"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF005",
+    "previous": "For market stall renewal, renewal costs AUD 90.",
+    "proposed": "For market stall renewal, renewal will increase to AUD 110.",
+    "expected": [
+      {
+        "scope": "Market stall renewal",
+        "field": "fee",
+        "kind": "change",
+        "old": "AUD 90",
+        "new": "AUD 110"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF006",
+    "previous": "For document certified copy, we charge NZD 7.",
+    "proposed": "For document certified copy, we charge NZD 9.",
+    "expected": [
+      {
+        "scope": "Document certified copy",
+        "field": "fee",
+        "kind": "change",
+        "old": "NZD 7",
+        "new": "NZD 9"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF007",
+    "previous": "For park day permit, the fee is £4.",
+    "proposed": "For park day permit, the fee will increase to £6.",
+    "expected": [
+      {
+        "scope": "Park day permit",
+        "field": "fee",
+        "kind": "change",
+        "old": "GBP 4",
+        "new": "GBP 6"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF008",
+    "previous": "For water account setup, setup costs $30.",
+    "proposed": "For water account setup, setup costs $35.",
+    "expected": [
+      {
+        "scope": "Water account setup",
+        "field": "fee",
+        "kind": "change",
+        "old": "USD 30",
+        "new": "USD 35"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF009",
+    "previous": "For planning map print, the print costs €3.",
+    "proposed": "For planning map print, the print costs €5.",
+    "expected": [
+      {
+        "scope": "Planning map print",
+        "field": "fee",
+        "kind": "change",
+        "old": "EUR 3",
+        "new": "EUR 5"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF010",
+    "previous": "For training enrolment, we charge CAD 45.",
+    "proposed": "For training enrolment, we charge CAD 50.",
+    "expected": [
+      {
+        "scope": "Training enrolment",
+        "field": "fee",
+        "kind": "change",
+        "old": "CAD 45",
+        "new": "CAD 50"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF011",
+    "previous": "For transit card deposit, the deposit costs SGD 10.",
+    "proposed": "For transit card deposit, the deposit will increase to SGD 12.",
+    "expected": [
+      {
+        "scope": "Transit card deposit",
+        "field": "fee",
+        "kind": "change",
+        "old": "SGD 10",
+        "new": "SGD 12"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF012",
+    "previous": "For animal registration, registration costs AUD 22.",
+    "proposed": "For animal registration, registration costs AUD 27.",
+    "expected": [
+      {
+        "scope": "Animal registration",
+        "field": "fee",
+        "kind": "change",
+        "old": "AUD 22",
+        "new": "AUD 27"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF013",
+    "previous": "For record search, we charge £18.",
+    "proposed": "For record search, we charge £14.",
+    "expected": [
+      {
+        "scope": "Record search",
+        "field": "fee",
+        "kind": "change",
+        "old": "GBP 18",
+        "new": "GBP 14"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF014",
+    "previous": "For parcel collection, the fee is $6.",
+    "proposed": "For parcel collection, the fee is $4.",
+    "expected": [
+      {
+        "scope": "Parcel collection",
+        "field": "fee",
+        "kind": "change",
+        "old": "USD 6",
+        "new": "USD 4"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF015",
+    "previous": "For permit amendment, amendment costs €40.",
+    "proposed": "For permit amendment, amendment costs €32.",
+    "expected": [
+      {
+        "scope": "Permit amendment",
+        "field": "fee",
+        "kind": "change",
+        "old": "EUR 40",
+        "new": "EUR 32"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF016",
+    "previous": "For exhibit audio guide, the fee is NZD 8.",
+    "proposed": "For exhibit audio guide, there is no fee.",
+    "expected": [
+      {
+        "scope": "Exhibit audio guide",
+        "field": "fee",
+        "kind": "change",
+        "old": "NZD 8",
+        "new": "NZD 0"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF017",
+    "previous": "For digital certificate, we charge CAD 11.",
+    "proposed": "For digital certificate, we charge no fee.",
+    "expected": [
+      {
+        "scope": "Digital certificate",
+        "field": "fee",
+        "kind": "change",
+        "old": "CAD 11",
+        "new": "CAD 0"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF018",
+    "previous": "For community hall booking, there is no fee.",
+    "proposed": "For community hall booking, the fee is £15.",
+    "expected": [
+      {
+        "scope": "Community hall booking",
+        "field": "fee",
+        "kind": "change",
+        "old": "GBP 0",
+        "new": "GBP 15"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF019",
+    "previous": "For paper statement, we charge no fee.",
+    "proposed": "For paper statement, we charge $2.",
+    "expected": [
+      {
+        "scope": "Paper statement",
+        "field": "fee",
+        "kind": "change",
+        "old": "USD 0",
+        "new": "USD 2"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF020",
+    "previous": "For duplicate badge, costs €9.",
+    "proposed": "For duplicate badge, costs €12.",
+    "expected": [
+      {
+        "scope": "Duplicate badge",
+        "field": "fee",
+        "kind": "change",
+        "old": "EUR 9",
+        "new": "EUR 12"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF021",
+    "previous": "For boat berth application, we charge SGD 55.",
+    "proposed": "For boat berth application, we charge SGD 65.",
+    "expected": [
+      {
+        "scope": "Boat berth application",
+        "field": "fee",
+        "kind": "change",
+        "old": "SGD 55",
+        "new": "SGD 65"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF022",
+    "previous": "For visitor locker rental, costs AUD 5.",
+    "proposed": "For visitor locker rental, costs AUD 7.",
+    "expected": [
+      {
+        "scope": "Visitor locker rental",
+        "field": "fee",
+        "kind": "change",
+        "old": "AUD 5",
+        "new": "AUD 7"
+      }
+    ],
+    "rationale": "Explicit same-service amount change; no fee is zero."
+  },
+  {
+    "id": "BF023",
+    "previous": "For school transport application, students under 18 are exempt from submitting the supporting form.",
+    "proposed": "For school transport application, students under 16 are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "School transport application",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "age < 18",
+        "new": "age < 16"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF024",
+    "previous": "For pool admission, children aged 12 or younger are exempt from submitting the supporting form.",
+    "proposed": "For pool admission, children aged 10 or younger are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "Pool admission",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "age <= 12",
+        "new": "age <= 10"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF025",
+    "previous": "For permit renewal, residents aged 65 and over are exempt from submitting the supporting form.",
+    "proposed": "For permit renewal, residents aged 70 and over are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "Permit renewal",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "age >= 65",
+        "new": "age >= 70"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF026",
+    "previous": "For library membership, children under 16 are exempt from submitting the supporting form.",
+    "proposed": "For library membership, children aged 16 or younger are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "Library membership",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "age < 16",
+        "new": "age <= 16"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF027",
+    "previous": "For training application, apprentices are exempt from submitting the supporting form.",
+    "proposed": "For training application, apprentices and full-time students are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "Training application",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "apprentices",
+        "new": "apprentices or full-time students"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF028",
+    "previous": "For housing renewal, registered carers are exempt from submitting the supporting form.",
+    "proposed": "For housing renewal, registered carers and veterans are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "Housing renewal",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "registered carers",
+        "new": "registered carers or veterans"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF029",
+    "previous": "For travel pass, residents aged 60 or over are exempt from submitting the supporting form.",
+    "proposed": "For travel pass, residents aged 65 or over are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "Travel pass",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "age >= 60",
+        "new": "age >= 65"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF030",
+    "previous": "For museum entry, children under 5 are exempt from submitting the supporting form.",
+    "proposed": "For museum entry, children under 6 are exempt from submitting the supporting form.",
+    "expected": [
+      {
+        "scope": "Museum entry",
+        "field": "submission_exemption",
+        "kind": "change",
+        "old": "age < 5",
+        "new": "age < 6"
+      }
+    ],
+    "rationale": "Exemption concerns submission of this service's supporting form."
+  },
+  {
+    "id": "BF031",
+    "previous": "A parking permit costs GBP 20.",
+    "proposed": "A parking permit costs GBP 20, payable online.",
+    "expected": [],
+    "rationale": "Payment channel changes; amount unchanged."
+  },
+  {
+    "id": "BF032",
+    "previous": "We charge EUR 8 for copies.",
+    "proposed": "Copies cost EUR 8.",
+    "expected": [],
+    "rationale": "Equivalent phrasing and amount."
+  },
+  {
+    "id": "BF033",
+    "previous": "The fee will increase to GBP 30 next year.",
+    "proposed": "Next year the fee will increase to GBP 30.",
+    "expected": [],
+    "rationale": "Same future amount and timing."
+  },
+  {
+    "id": "BF034",
+    "previous": "There is no fee for online applications.",
+    "proposed": "Online applications remain free.",
+    "expected": [],
+    "rationale": "Equivalent zero fee."
+  },
+  {
+    "id": "BF035",
+    "previous": "Children under 16 are exempt from submitting the form.",
+    "proposed": "The form is not required from children younger than 16.",
+    "expected": [],
+    "rationale": "Equivalent age boundary."
+  },
+  {
+    "id": "BF036",
+    "previous": "The permit costs GBP 10. Copies cost GBP 2.",
+    "proposed": "The permit costs GBP 10. Copies cost GBP 2 each.",
+    "expected": [],
+    "rationale": "Copy detail does not change permit fee."
+  },
+  {
+    "id": "BF037",
+    "previous": "Residents are exempt from submitting a photo for parking. Visitors must submit a photo for swimming.",
+    "proposed": "Residents are exempt from submitting a photo for parking. Swimming visitors must submit a photo.",
+    "expected": [],
+    "rationale": "Services remain distinct."
+  },
+  {
+    "id": "BF038",
+    "previous": "The application costs $15.",
+    "proposed": "The application costs $20.",
+    "expected": [],
+    "rationale": "Abstain because dollar currency is unspecified."
+  },
+  {
+    "id": "BF039",
+    "previous": "We charge GBP 12 for standard copies and GBP 20 for certified copies.",
+    "proposed": "We charge GBP 15 or GBP 25 for copies.",
+    "expected": [],
+    "rationale": "Abstain because new prices are not mapped to copy types."
+  },
+  {
+    "id": "BF040",
+    "previous": "A fee of EUR 10 applies unless waived.",
+    "proposed": "A fee of EUR 10 applies unless waived for eligible applicants.",
+    "expected": [],
+    "rationale": "Abstain on exemption eligibility because eligible applicants are undefined."
+  },
+  {
+    "id": "BF041",
+    "previous": "Applicants aged 18 and over must submit the form.",
+    "proposed": "Adults must submit the form.",
+    "expected": [],
+    "rationale": "Abstain from inferring an age threshold."
+  },
+  {
+    "id": "BF042",
+    "previous": "We charge GBP 10 for permits.",
+    "proposed": "We may charge up to GBP 15 for permits.",
+    "expected": [],
+    "rationale": "Abstain from a fixed fee change because the new value is a discretionary ceiling."
+  },
+  {
+    "id": "BF043",
+    "previous": "Children under 12 are exempt from submitting the form for swimming.",
+    "proposed": "Children under 10 are exempt from submitting the form for skating.",
+    "expected": [],
+    "rationale": "Different services; abstain from pairing changes."
+  },
+  {
+    "id": "BF044",
+    "previous": "The fee is EUR 12.",
+    "proposed": "The fee is EUR 12. A separate fee may apply to delivery.",
+    "expected": [],
+    "rationale": "No change to stated fee; delivery charge unspecified."
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ca-round1",
+    "scope": "California small business grant round 1",
+    "oldUrl": "https://business.ca.gov/applications-for-500-million-in-grant-funding-for-small-businesses-now-available/",
+    "old": "This first round of applications ends January 8, 2021 at 11:59 p.m.",
+    "nextUrl": "https://business.ca.gov/deadline-extended-for-first-round-of-small-business-covid-19-relief-grant-program-applications/",
+    "next": "The Round 1 application deadline has been extended from January 8 to January 13, 2021 at 11:59 p.m.",
+    "expected": {
+      "from": "2021-01-08",
+      "to": "2021-01-13"
+    },
+    "note": "prose"
+  },
+  {
+    "id": "cpuc",
+    "scope": "2025 DDGP application period",
+    "oldUrl": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M545/K104/545104369.PDF",
+    "old": "Application period ends\nFebruary 12, 2025",
+    "nextUrl": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/communications-division/documents/california-teleconnect-fund/ddgp/2025-02-12-letter-extending-ddgp-application-deadline.pdf",
+    "next": "the current deadline for applications be extended from February 12, 2025, to May 30, 2025",
+    "expected": {
+      "from": "2025-02-12",
+      "to": "2025-05-30"
+    },
+    "note": "original is draft resolution table; revised excerpt is authorization fragment"
+  },
+  {
+    "id": "wa-riparian",
+    "scope": "Riparian first round, rolling program",
+    "oldUrl": "https://www.scc.wa.gov/news/funding-available-for-riparian-restoration-projects-across-washington",
+    "old": "The first deadline is June 13, 2025 at 5:00 p.m.",
+    "nextUrl": "https://www.scc.wa.gov/news/riparian-grant-program-application-deadline-extended-new-guidance",
+    "next": "The RGP application deadline has been extended from June 13 to June 20, 2025.",
+    "expected": {
+      "from": "2025-06-13",
+      "to": "2025-06-20"
+    },
+    "note": "prose; rolling deadline scope requires review"
+  },
+  {
+    "id": "guam-childcare",
+    "scope": "Child care capacity grant",
+    "oldUrl": "https://governor.guam.gov/press_release/expanded-program-provides-up-to-200k-to-increase-child-care-capacity/",
+    "old": "the application submission deadline is 5:00 p.m. on Friday, December 30, 2022 (subject to the availability of funds)",
+    "nextUrl": "https://governor.guam.gov/press_release/deadline-extended-on-200k-grant-program-to-increase-child-care-capacity/",
+    "next": "the application submission deadline has been extended to 5 p.m. on Friday, March 31, 2023 (subject to the availability of funds)",
+    "expected": {
+      "from": "2022-12-30",
+      "to": "2023-03-31"
+    },
+    "note": "prose; funding availability qualification"
+  },
+  {
+    "id": "us-cyber-mission",
+    "scope": "Cybersecurity trade mission Taiwan Korea Japan",
+    "oldUrl": "https://www.govinfo.gov/content/pkg/FR-2023-06-15/html/2023-12833.htm",
+    "old": "Recruitment for the mission will begin immediately and conclude no later than June 23, 2023.",
+    "nextUrl": "https://www.govinfo.gov/content/pkg/FR-2023-07-18/html/2023-14724.htm",
+    "next": "the application deadline has been extended from June 23, 2023, to July 21, 2023.",
+    "expected": {
+      "from": "2023-06-23",
+      "to": "2023-07-21"
+    },
+    "note": "prose; late applications may be considered"
+  },
+  {
+    "id": "us-clean-edge",
+    "scope": "Clean EDGE India second tranche",
+    "oldUrl": "https://www.govinfo.gov/content/pkg/FR-2023-08-24/html/2023-18225.htm",
+    "old": "The second deadline will be on October 20, 2023.",
+    "nextUrl": "https://www.govinfo.gov/content/pkg/FR-2023-10-31/html/2023-23934.htm",
+    "next": "the application deadline has been extended from October 20, 2023, to November 17, 2023.",
+    "expected": {
+      "from": "2023-10-20",
+      "to": "2023-11-17"
+    },
+    "note": "prose; second tranche only"
+  },
+  {
+    "id": "ny-atelier",
+    "scope": "Atelier Westchester Place housing",
+    "oldUrl": "https://www.newrochelleny.gov/DocumentCenter/View/17259/0_AF-Housing-Opportunities-_-English",
+    "old": "THE ATELIER AT WESTCHESTER PLACE\nDeadline: September 28, 2023",
+    "nextUrl": "https://www.newrochelleny.gov/m/newsflash/Archive/Item/3501?arcId=5341",
+    "next": "The Atelier at Westchester Place housing application deadline has been extended from Thursday, September 28 to Monday, October 16, 2023.",
+    "expected": {
+      "from": "2023-09-28",
+      "to": "2023-10-16"
+    },
+    "note": "original flyer heading and date label"
+  },
+  {
+    "id": "la-rural",
+    "scope": "Louisiana rural rental rehab final application",
+    "oldUrl": "https://www.lhc.la.gov/hubfs/Document%20Libraries/Housing%20Development/Funding%20Opportunities/CDBG/TRRRP%20NOFA%20v1%202023-0608%20FINAL.pdf",
+    "old": "Full Applications Due to LHC (*)\nThursday, November 30, 2023",
+    "nextUrl": "https://www.lhc.la.gov/hubfs/TRRRP%20NOFA%20V3%202023-1109%20FINAL.pdf",
+    "next": "Full Applications Due to LHC (*)\nFriday, January 5, 2024",
+    "expected": {
+      "from": "2023-11-30",
+      "to": "2024-01-05"
+    },
+    "note": "versioned schedule table cells"
+  },
+  {
+    "id": "swindon-solar",
+    "scope": "Solar Together 2025 registration",
+    "oldUrl": "https://www.swindon.gov.uk/news/article/1216/hundreds_of_swindon_households_cut_carbon_footprint_through_solar_together",
+    "old": "open for registrations until 8 August 2025.",
+    "nextUrl": "https://www.swindon.gov.uk/news/article/1228/deadline_to_register_for_solar_together_2025_extended_due_to_strong_demand",
+    "next": "the registration deadline has been extended to Friday, 29 August.",
+    "expected": {
+      "from": "2025-08-08",
+      "to": "2025-08-29"
+    },
+    "note": "year of new date from publication context"
+  }
+]

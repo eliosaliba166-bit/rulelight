@@ -1,0 +1,305 @@
+{
+  "description": "Development-exposed public amendment excerpts, single-document date extraction. Not a blind paired-notice evaluation.",
+  "sha256": "394b34b6c6746f592b4be00536d300f9d18056b7f96899f50f142bccc257cf3b",
+  "total": 15,
+  "truePositives": 14,
+  "falsePositives": 0,
+  "misses": [
+    "PA01"
+  ],
+  "negativeControls": 0,
+  "rows": [
+    {
+      "id": "PA01",
+      "source": "CPUC",
+      "expected": {
+        "from": "2025-02-12",
+        "to": "2025-05-30"
+      },
+      "found": [],
+      "truePositives": 0,
+      "falsePositives": 0,
+      "missed": true
+    },
+    {
+      "id": "PA02",
+      "source": "WA SCC",
+      "expected": {
+        "from": "2025-06-13",
+        "to": "2025-06-20"
+      },
+      "found": [
+        {
+          "from": "2025-06-13",
+          "to": "2025-06-20",
+          "quote": "The RGP application deadline has been extended from June 13 to June 20, 2025",
+          "fromYearSource": "shared-year inference",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA03",
+      "source": "LA County",
+      "expected": {
+        "from": "2026-10-02",
+        "to": "2026-10-09"
+      },
+      "found": [
+        {
+          "from": "2026-10-02",
+          "to": "2026-10-09",
+          "quote": "The application deadline has been extended from October 2 to Friday, October 9, 2026",
+          "fromYearSource": "shared-year inference",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA04",
+      "source": "Missouri SEMA",
+      "expected": {
+        "from": "2020-03-31",
+        "to": "2020-04-30"
+      },
+      "found": [
+        {
+          "from": "2020-03-31",
+          "to": "2020-04-30",
+          "quote": "THE GRANT APPLICATION DEADLINE HAS BEEN EXTENDED FROM MARCH 31 TO APRIL 30, 2020",
+          "fromYearSource": "shared-year inference",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA05",
+      "source": "New Mexico OBAE",
+      "expected": {
+        "from": "2024-11-01",
+        "to": "2024-11-15"
+      },
+      "found": [
+        {
+          "from": "2024-11-01",
+          "to": "2024-11-15",
+          "quote": "final deadline to submit was extended from November 1 to November 15, 2024",
+          "fromYearSource": "shared-year inference",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA06",
+      "source": "CDC",
+      "expected": {
+        "from": "2026-12-08",
+        "to": "2027-01-05"
+      },
+      "found": [
+        {
+          "from": "2026-12-08",
+          "to": "2027-01-05",
+          "quote": "The deadline for FY2027 U01 applications has been extended from December 8, 2026, to January 5, 2027",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA07",
+      "source": "NJ CCRC",
+      "expected": {
+        "from": "2026-02-06",
+        "to": "2026-02-20"
+      },
+      "found": [
+        {
+          "from": "2026-02-06",
+          "to": "2026-02-20",
+          "quote": "The deadline for submitting applications has been extended from Friday, February 6th, 2026 to Friday, February 20th, 2026",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA08",
+      "source": "US DOE",
+      "expected": {
+        "from": "2024-10-10",
+        "to": "2024-10-16"
+      },
+      "found": [
+        {
+          "from": "2024-10-10",
+          "to": "2024-10-16",
+          "quote": "Application deadline is extended from October 10, 2024 to October 16, 2024",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA09",
+      "source": "Louisiana Housing",
+      "expected": {
+        "from": "2023-11-30",
+        "to": "2024-01-05"
+      },
+      "found": [
+        {
+          "from": "2023-11-30",
+          "to": "2024-01-05",
+          "quote": "Full Application Deadline has been extended from November 30, 2023 to January 5, 2024",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA10",
+      "source": "San Francisco",
+      "expected": {
+        "from": "2024-03-28",
+        "to": "2024-04-01"
+      },
+      "found": [
+        {
+          "from": "2024-03-28",
+          "to": "2024-04-01",
+          "quote": "application deadline has been extended from 5:00pm, Thursday, March 28, 2024 to 5:00pm, Monday, April 1, 2024",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA11",
+      "source": "Federal Register",
+      "expected": {
+        "from": "2024-01-12",
+        "to": "2024-01-31"
+      },
+      "found": [
+        {
+          "from": "2024-01-12",
+          "to": "2024-01-31",
+          "quote": "the application deadline has been extended from January 12, 2024, to January 31, 2024",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA13",
+      "source": "South Coast AQMD",
+      "expected": {
+        "from": "2025-09-30",
+        "to": "2025-12-16"
+      },
+      "found": [
+        {
+          "from": "2025-09-30",
+          "to": "2025-12-16",
+          "quote": "Application deadline extended from September 30, 2025 to December 16, 2025",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA14",
+      "source": "New Rochelle",
+      "expected": {
+        "from": "2023-09-28",
+        "to": "2023-10-16"
+      },
+      "found": [
+        {
+          "from": "2023-09-28",
+          "to": "2023-10-16",
+          "quote": "The Atelier at Westchester Place housing application deadline has been extended from Thursday, September 28  to Monday, October 16, 2023",
+          "fromYearSource": "shared-year inference",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA15",
+      "source": "NYSED",
+      "expected": {
+        "from": "2025-07-15",
+        "to": "2025-07-25"
+      },
+      "found": [
+        {
+          "from": "2025-07-15",
+          "to": "2025-07-25",
+          "quote": "Application Deadline Extended from July 15, 2025 to July 25, 2025",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    },
+    {
+      "id": "PA16",
+      "source": "NH DES",
+      "expected": {
+        "from": "2024-05-31",
+        "to": "2024-06-21"
+      },
+      "found": [
+        {
+          "from": "2024-05-31",
+          "to": "2024-06-21",
+          "quote": "application deadline has been EXTENDED to no later than 4:00 P.M. EDT on Friday, June 21, 2024 (formerly Friday, May 31, 2024)",
+          "fromYearSource": "stated",
+          "toYearSource": "stated"
+        }
+      ],
+      "truePositives": 1,
+      "falsePositives": 0,
+      "missed": false
+    }
+  ]
+}

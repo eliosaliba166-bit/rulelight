@@ -1,0 +1,178 @@
+{
+  "description": "Author-created development challenge, not blind. Fixed before implementation.",
+  "sha256": "e0675254b864f742ecb41cb471d437122e61642cad4e83b3bf2fd0ab2982b15d",
+  "positives": 16,
+  "detected": 1,
+  "controls": 7,
+  "falseAlerts": 0,
+  "rows": [
+    {
+      "id": "F01",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F02",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F03",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F04",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F05",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F06",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F07",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F08",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F09",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F10",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F11",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F12",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F13",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F14",
+      "expected": "changed",
+      "exact": true,
+      "changes": [
+        {
+          "scope": "travel passes",
+          "field": "fee USD",
+          "old": 30,
+          "next": 45
+        }
+      ],
+      "correct": true
+    },
+    {
+      "id": "F15",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "F16",
+      "expected": "changed",
+      "exact": false,
+      "changes": [],
+      "correct": false
+    },
+    {
+      "id": "N2",
+      "expected": "no-change",
+      "exact": false,
+      "changes": [],
+      "correct": true
+    },
+    {
+      "id": "N3",
+      "expected": "no-change",
+      "exact": false,
+      "changes": [],
+      "correct": true
+    },
+    {
+      "id": "N4",
+      "expected": "no-change",
+      "exact": false,
+      "changes": [],
+      "correct": true
+    },
+    {
+      "id": "N5",
+      "expected": "no-change",
+      "exact": false,
+      "changes": [],
+      "correct": true
+    },
+    {
+      "id": "N6",
+      "expected": "no-change",
+      "exact": false,
+      "changes": [],
+      "correct": true
+    },
+    {
+      "id": "N7",
+      "expected": "no-change",
+      "exact": false,
+      "changes": [],
+      "correct": true
+    },
+    {
+      "id": "N8",
+      "expected": "no-change",
+      "exact": false,
+      "changes": [],
+      "correct": true
+    }
+  ]
+}

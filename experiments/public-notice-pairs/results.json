@@ -1,0 +1,169 @@
+{
+  "description": "Purposefully selected source excerpts, development-exposed. Gold-assisted endpoint selection and reviewer-supplied scope. Not blind or end-to-end accuracy.",
+  "sha256": "ed9ec3c11292f587f029dc4358e1e257cef59b66090171f6c443f51526ef7149",
+  "productFingerprint": "297238c188899e2cdff3f9f8f5a28137abbad352266e46febb36288936a227c9",
+  "pairs": 9,
+  "comparisonExact": 4,
+  "reviewerYearExact": 5,
+  "proposedTransitionExact": 5,
+  "rows": [
+    {
+      "id": "ca-round1",
+      "expected": {
+        "from": "2021-01-08",
+        "to": "2021-01-13"
+      },
+      "previousCandidates": [
+        "2021-01-08"
+      ],
+      "proposedCandidates": [
+        "2021-01-13"
+      ],
+      "comparison": {
+        "from": "2021-01-08",
+        "to": "2021-01-13"
+      },
+      "exact": true,
+      "reviewerYearExact": true,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": true
+    },
+    {
+      "id": "cpuc",
+      "expected": {
+        "from": "2025-02-12",
+        "to": "2025-05-30"
+      },
+      "previousCandidates": [],
+      "proposedCandidates": [],
+      "comparison": null,
+      "exact": false,
+      "reviewerYearExact": false,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": false
+    },
+    {
+      "id": "wa-riparian",
+      "expected": {
+        "from": "2025-06-13",
+        "to": "2025-06-20"
+      },
+      "previousCandidates": [
+        "2025-06-13"
+      ],
+      "proposedCandidates": [
+        "2025-06-20"
+      ],
+      "comparison": {
+        "from": "2025-06-13",
+        "to": "2025-06-20"
+      },
+      "exact": true,
+      "reviewerYearExact": true,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": true
+    },
+    {
+      "id": "guam-childcare",
+      "expected": {
+        "from": "2022-12-30",
+        "to": "2023-03-31"
+      },
+      "previousCandidates": [],
+      "proposedCandidates": [],
+      "comparison": null,
+      "exact": false,
+      "reviewerYearExact": false,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": false
+    },
+    {
+      "id": "us-cyber-mission",
+      "expected": {
+        "from": "2023-06-23",
+        "to": "2023-07-21"
+      },
+      "previousCandidates": [],
+      "proposedCandidates": [
+        "2023-07-21"
+      ],
+      "comparison": null,
+      "exact": false,
+      "reviewerYearExact": false,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": true
+    },
+    {
+      "id": "us-clean-edge",
+      "expected": {
+        "from": "2023-10-20",
+        "to": "2023-11-17"
+      },
+      "previousCandidates": [
+        "2023-10-20"
+      ],
+      "proposedCandidates": [
+        "2023-11-17"
+      ],
+      "comparison": {
+        "from": "2023-10-20",
+        "to": "2023-11-17"
+      },
+      "exact": true,
+      "reviewerYearExact": true,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": true
+    },
+    {
+      "id": "ny-atelier",
+      "expected": {
+        "from": "2023-09-28",
+        "to": "2023-10-16"
+      },
+      "previousCandidates": [
+        "2023-09-28"
+      ],
+      "proposedCandidates": [
+        "2023-10-16"
+      ],
+      "comparison": {
+        "from": "2023-09-28",
+        "to": "2023-10-16"
+      },
+      "exact": true,
+      "reviewerYearExact": true,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": true
+    },
+    {
+      "id": "la-rural",
+      "expected": {
+        "from": "2023-11-30",
+        "to": "2024-01-05"
+      },
+      "previousCandidates": [],
+      "proposedCandidates": [],
+      "comparison": null,
+      "exact": false,
+      "reviewerYearExact": false,
+      "reviewerYearUsed": false,
+      "proposedExplicitTransition": false
+    },
+    {
+      "id": "swindon-solar",
+      "expected": {
+        "from": "2025-08-08",
+        "to": "2025-08-29"
+      },
+      "previousCandidates": [
+        "2025-08-08"
+      ],
+      "proposedCandidates": [],
+      "comparison": null,
+      "exact": false,
+      "reviewerYearExact": true,
+      "reviewerYearUsed": true,
+      "proposedExplicitTransition": false
+    }
+  ]
+}

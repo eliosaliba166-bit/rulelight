@@ -1,0 +1,163 @@
+[
+  {
+    "id": "F01",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "An application for travel passes costs 45 USD.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F02",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The application fee for travel passes has been raised to 45 USD.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F03",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "Applicants are charged 45 USD when applying for travel passes.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F04",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "A fee of 45 USD is payable for an application for travel passes.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F05",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The price of an application for travel passes is 45 USD.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F06",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "There is no fee for an application for travel passes.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F07",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "Applications for travel passes are free of charge.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F08",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The application fee for travel passes is waived.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F09",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "We charge 45 USD when you apply for travel passes.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F10",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The fee payable for an application for travel passes is 45 USD.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F11",
+    "old": "For travel passes, the fee is 30 USD.",
+    "next": "For travel passes, a fee of 45 USD is charged.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F12",
+    "old": "For travel passes, the fee is 30 USD.",
+    "next": "A charge of 45 USD applies to travel passes.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F13",
+    "old": "For travel passes, the fee is 30 USD.",
+    "next": "For travel passes, the fee has been raised to 45 USD.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F14",
+    "old": "For travel passes, the fee is 30 USD.",
+    "next": "The fee for travel passes is now 45 USD.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F15",
+    "old": "For travel passes, the fee is 30 USD.",
+    "next": "Travel passes are free of charge.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "F16",
+    "old": "For travel passes, the fee is 30 USD.",
+    "next": "There is no charge for travel passes.",
+    "scope": "travel passes",
+    "kind": "changed"
+  },
+  {
+    "id": "N2",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The application fee for travel passes may increase to 45 USD.",
+    "scope": "travel passes",
+    "kind": "no-change"
+  },
+  {
+    "id": "N3",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The application fee for travel passes has not been raised to 45 USD.",
+    "scope": "travel passes",
+    "kind": "no-change"
+  },
+  {
+    "id": "N4",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The application fee for travel passes is up to 45 USD.",
+    "scope": "travel passes",
+    "kind": "no-change"
+  },
+  {
+    "id": "N5",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The application fee for travel passes is 45 USD if you apply by post.",
+    "scope": "travel passes",
+    "kind": "no-change"
+  },
+  {
+    "id": "N6",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The application fee for parking passes is 45 USD.",
+    "scope": "travel passes",
+    "kind": "no-change"
+  },
+  {
+    "id": "N7",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "Applicants may be charged 45 USD for travel passes.",
+    "scope": "travel passes",
+    "kind": "no-change"
+  },
+  {
+    "id": "N8",
+    "old": "The application fee for travel passes is 30 USD.",
+    "next": "The price of an application for travel passes is between 30 and 45 USD.",
+    "scope": "travel passes",
+    "kind": "no-change"
+  }
+]

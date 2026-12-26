@@ -1,0 +1,145 @@
+{
+  "description": "Development-exposed, authored queries over nine selected public source pairs. Both passage orders are tested, not independent observations. Revised publication is the target, regardless of qualifications. Retrieval only.",
+  "productFingerprint": "297238c188899e2cdff3f9f8f5a28137abbad352266e46febb36288936a227c9",
+  "sourceSha256": "ed9ec3c11292f587f029dc4358e1e257cef59b66090171f6c443f51526ef7149",
+  "modelSha256": "ab0095b770d43e106402e802fd7318dde94ca9b38f741382ef9beb2cd18f2069",
+  "pairs": 9,
+  "bm25": {
+    "top1": 10,
+    "queries": 18,
+    "mrr": 0.7777777777777778
+  },
+  "learned": {
+    "top1": 9,
+    "queries": 18,
+    "mrr": 0.75
+  },
+  "rows": [
+    {
+      "id": "ca-round1",
+      "query": "What is the updated application deadline for California small business grant round 1?",
+      "runs": [
+        {
+          "bm25": 1,
+          "learned": 2
+        },
+        {
+          "bm25": 1,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "cpuc",
+      "query": "What is the updated application deadline for 2025 DDGP application period?",
+      "runs": [
+        {
+          "bm25": 2,
+          "learned": 2
+        },
+        {
+          "bm25": 2,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "wa-riparian",
+      "query": "What is the updated application deadline for Riparian first round, rolling program?",
+      "runs": [
+        {
+          "bm25": 2,
+          "learned": 2
+        },
+        {
+          "bm25": 1,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "guam-childcare",
+      "query": "What is the updated application deadline for Child care capacity grant?",
+      "runs": [
+        {
+          "bm25": 2,
+          "learned": 2
+        },
+        {
+          "bm25": 1,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "us-cyber-mission",
+      "query": "What is the updated application deadline for Cybersecurity trade mission Taiwan Korea Japan?",
+      "runs": [
+        {
+          "bm25": 1,
+          "learned": 2
+        },
+        {
+          "bm25": 1,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "us-clean-edge",
+      "query": "What is the updated application deadline for Clean EDGE India second tranche?",
+      "runs": [
+        {
+          "bm25": 2,
+          "learned": 2
+        },
+        {
+          "bm25": 2,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "ny-atelier",
+      "query": "What is the updated application deadline for Atelier Westchester Place housing?",
+      "runs": [
+        {
+          "bm25": 1,
+          "learned": 2
+        },
+        {
+          "bm25": 1,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "la-rural",
+      "query": "What is the updated application deadline for Louisiana rural rental rehab final application?",
+      "runs": [
+        {
+          "bm25": 2,
+          "learned": 2
+        },
+        {
+          "bm25": 1,
+          "learned": 1
+        }
+      ]
+    },
+    {
+      "id": "swindon-solar",
+      "query": "What is the updated application deadline for Solar Together 2025 registration?",
+      "runs": [
+        {
+          "bm25": 2,
+          "learned": 2
+        },
+        {
+          "bm25": 1,
+          "learned": 1
+        }
+      ]
+    }
+  ]
+}

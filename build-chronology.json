@@ -1,0 +1,137 @@
+{
+  "description": "Local filesystem metadata. Copying or editing files can change timestamps. This does not authenticate authorship or prove event-period creation.",
+  "entries": [
+    {
+      "file": "core.mjs",
+      "createdUtc": "2026-12-25T18:29:57.680Z",
+      "modifiedUtc": "2026-12-26T17:03:57.758Z",
+      "sha256": "80d1cfcba16a2181714c2435e044aee181442fb8d2f3b8586824fa99e632ec46"
+    },
+    {
+      "file": "app.mjs",
+      "createdUtc": "2026-12-25T18:30:50.879Z",
+      "modifiedUtc": "2026-12-26T17:48:33.199Z",
+      "sha256": "a688831b711c9a26c37260d8b04d43e6eb8585edc7a14c78c84c382185c43c7a"
+    },
+    {
+      "file": "server.mjs",
+      "createdUtc": "2026-12-25T18:29:57.687Z",
+      "modifiedUtc": "2026-12-26T17:48:33.810Z",
+      "sha256": "16d73c4e14f7f5508b92f26189e4aa86ca357d9d6f326d9945a5b56c52869660"
+    },
+    {
+      "file": "evidence-ranker.mjs",
+      "createdUtc": "2026-12-26T13:56:23.468Z",
+      "modifiedUtc": "2026-12-26T13:54:54.747Z",
+      "sha256": "03a4dd2e1b62304a2335ff7c90df538c85c25402ed2420ba7e25fff67319ae0b"
+    },
+    {
+      "file": "evidence-ranker-model.mjs",
+      "createdUtc": "2026-12-26T13:56:23.472Z",
+      "modifiedUtc": "2026-12-26T13:56:23.472Z",
+      "sha256": "ab0095b770d43e106402e802fd7318dde94ca9b38f741382ef9beb2cd18f2069"
+    },
+    {
+      "file": "notice-sections.mjs",
+      "createdUtc": "2026-12-26T14:19:32.559Z",
+      "modifiedUtc": "2026-12-26T14:19:32.559Z",
+      "sha256": "b960d1b9152e1c13d1bc6d0cc4fa0348a0b5b7e4ed2d0d261f9fb84e68f7c474"
+    },
+    {
+      "file": "section-provenance.mjs",
+      "createdUtc": "2026-12-26T14:20:12.437Z",
+      "modifiedUtc": "2026-12-26T14:21:19.020Z",
+      "sha256": "cbddcef5b228fe6f52fb589bc8a8957dc928e8594b8d217f2cb3f9ea4516ce96"
+    },
+    {
+      "file": "section-picker-ui.mjs",
+      "createdUtc": "2026-12-26T14:20:54.087Z",
+      "modifiedUtc": "2026-12-26T16:33:11.447Z",
+      "sha256": "4b27c4bc7ef414377bdbce6f90b96f99c5598b9ffdddf0401f1ee41643878b29"
+    },
+    {
+      "file": "evidence-passages.mjs",
+      "createdUtc": "2026-12-26T13:51:10.878Z",
+      "modifiedUtc": "2026-12-26T15:05:16.643Z",
+      "sha256": "116c06863f1ea17bbf1f3dd66abc773df1c03b083f57044d6455c631c4cc2cd9"
+    },
+    {
+      "file": "evidence-finder-ui.mjs",
+      "createdUtc": "2026-12-26T13:52:21.216Z",
+      "modifiedUtc": "2026-12-26T15:05:17.409Z",
+      "sha256": "b2cf93e8964e4b08b4110b956d307fe30467709b7d3266570e14165e43432537"
+    },
+    {
+      "file": "registration-window.mjs",
+      "createdUtc": "2026-12-26T14:41:49.178Z",
+      "modifiedUtc": "2026-12-26T17:05:15.867Z",
+      "sha256": "eb63c802021649ad3010e3b54705130ddd2c7cf51d51fb159c8c00bd39a5af0f"
+    },
+    {
+      "file": "registration-window-ui.mjs",
+      "createdUtc": "2026-12-26T14:42:23.338Z",
+      "modifiedUtc": "2026-12-26T14:57:31.832Z",
+      "sha256": "a62902fb9f446c6770eaaa01e13e3f8e314061da8b4348491fbbf31e50c64653"
+    },
+    {
+      "file": "update-brief.mjs",
+      "createdUtc": "2026-12-26T13:20:18.448Z",
+      "modifiedUtc": "2026-12-26T13:36:10.444Z",
+      "sha256": "41b6448387afe7e16b8a0b80c5901bb7a6726abffa6f0de35c284ee3c6248465"
+    },
+    {
+      "file": "update-brief-ui.mjs",
+      "createdUtc": "2026-12-26T13:20:10.130Z",
+      "modifiedUtc": "2026-12-26T13:33:38.286Z",
+      "sha256": "88ff336ea14405dc640062fde397418d2d287f5209c7e568a2b943fe43516e0a"
+    },
+    {
+      "file": "registration-window.test.mjs",
+      "createdUtc": "2026-12-26T14:45:05.009Z",
+      "modifiedUtc": "2026-12-26T14:57:32.570Z",
+      "sha256": "0a9adc0c7e0dcb8b8a14551f8ab5f5ca93b7f47af634fb62dd3d0f3d97c80155"
+    },
+    {
+      "file": "REGISTRATION-WINDOW.md",
+      "createdUtc": "2026-12-26T14:47:40.600Z",
+      "modifiedUtc": "2026-12-26T17:21:55.970Z",
+      "sha256": "1aaed8a99c9f560071a9bf011b594d9faacff567669e0212f521e22a06fdc6c4"
+    },
+    {
+      "file": "analysis-engine.mjs",
+      "createdUtc": "2026-12-26T17:18:10.973Z",
+      "modifiedUtc": "2026-12-26T17:47:52.853Z",
+      "sha256": "20e798a43d63abcaab4f0d7663e9161ede06b009cc0e45095b517f5cfe3fe3e9"
+    },
+    {
+      "file": "static-config.mjs",
+      "createdUtc": "2026-12-26T17:17:42.428Z",
+      "modifiedUtc": "2026-12-26T17:17:42.429Z",
+      "sha256": "79944970f784743cafef4cf7dbe7a245c46ea185684b728c06e7ad06596c3ff0"
+    },
+    {
+      "file": "exception-review.mjs",
+      "createdUtc": "2026-12-26T17:21:12.659Z",
+      "modifiedUtc": "2026-12-26T17:21:12.659Z",
+      "sha256": "e9d16c30770b7885979fd7b65364ece791d7b80e80363ce92183d759af104ddd"
+    },
+    {
+      "file": "build-static.mjs",
+      "createdUtc": "2026-12-26T17:18:37.940Z",
+      "modifiedUtc": "2026-12-26T17:22:22.795Z",
+      "sha256": "30e36349f2535577522bc321cb93f15fd73313a03bf66f4f56038b47c33415b3"
+    },
+    {
+      "file": "static-browser-check.mjs",
+      "createdUtc": "2026-12-26T17:19:53.637Z",
+      "modifiedUtc": "2026-12-26T17:49:05.172Z",
+      "sha256": "1f97384ec6fb97c61c6697310b08d566581743a3220c00f195a61d03bc731a32"
+    },
+    {
+      "file": "deadline-transitions.mjs",
+      "createdUtc": "2026-12-26T17:46:53.349Z",
+      "modifiedUtc": "2026-12-26T17:47:52.290Z",
+      "sha256": "3bc4cef342988e2f3eadc0b5734d44523173ee630d85e8c0ecd5d74c154d51e1"
+    }
+  ]
+}

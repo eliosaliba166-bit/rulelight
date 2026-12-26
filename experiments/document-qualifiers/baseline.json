@@ -1,0 +1,143 @@
+{
+  "sha256": "74daf10f41225f18ab768197ba9380aaac88a053d8a045a8a9f14b08edf7a721",
+  "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+  "scope": "Author-created, targeted development challenge. Not blind or representative of public notices.",
+  "total": 22,
+  "correct": 7,
+  "incorrect": 0,
+  "abstained": 21,
+  "rows": [
+    {
+      "id": "Q01",
+      "expected": "narrowed",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q02",
+      "expected": "broadened",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q03",
+      "expected": "broadened",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q04",
+      "expected": "same",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q05",
+      "expected": "broadened",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q06",
+      "expected": "narrowed",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q07",
+      "expected": "overlap",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q08",
+      "expected": "overlap",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q09",
+      "expected": "same",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q10",
+      "expected": "same",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q11",
+      "expected": "broadened",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q12",
+      "expected": "incompatible",
+      "actual": "incompatible",
+      "correct": true
+    },
+    {
+      "id": "Q13",
+      "expected": "incompatible",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q14",
+      "expected": "overlap",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q15",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "correct": true
+    },
+    {
+      "id": "Q16",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "correct": true
+    },
+    {
+      "id": "Q17",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "correct": true
+    },
+    {
+      "id": "Q18",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "correct": true
+    },
+    {
+      "id": "Q19",
+      "expected": "broadened",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q20",
+      "expected": "overlap",
+      "actual": "inconclusive",
+      "correct": false
+    },
+    {
+      "id": "Q21",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "correct": true
+    },
+    {
+      "id": "Q22",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "correct": true
+    }
+  ]
+}

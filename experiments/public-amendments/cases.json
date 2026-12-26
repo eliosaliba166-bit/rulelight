@@ -1,0 +1,152 @@
+[
+  {
+    "id": "PA01",
+    "source": "CPUC",
+    "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/communications-division/documents/california-teleconnect-fund/ddgp/2025-02-12-letter-extending-ddgp-application-deadline.pdf",
+    "excerpt": "the current deadline for applications be extended from February 12, 2025, to May 30, 2025",
+    "expected": {
+      "from": "2025-02-12",
+      "to": "2025-05-30"
+    }
+  },
+  {
+    "id": "PA02",
+    "source": "WA SCC",
+    "url": "https://www.scc.wa.gov/news/riparian-grant-program-application-deadline-extended-new-guidance",
+    "excerpt": "The RGP application deadline has been extended from June 13 to June 20, 2025.",
+    "expected": {
+      "from": "2025-06-13",
+      "to": "2025-06-20"
+    }
+  },
+  {
+    "id": "PA03",
+    "source": "LA County",
+    "url": "https://opportunity.lacounty.gov/a-county-deo-extends-small-business-recovery-grant-application-deadline-to-october-9-for-businesses-impacted-by-the-lineage-fire-and-east-los-angeles-oil-spill/",
+    "excerpt": "The application deadline has been extended from October 2 to Friday, October 9, 2026",
+    "expected": {
+      "from": "2026-10-02",
+      "to": "2026-10-09"
+    }
+  },
+  {
+    "id": "PA04",
+    "source": "Missouri SEMA",
+    "url": "https://sema.dps.mo.gov/news/newsitem/uuid/fc507fa2-b130-4005-96c6-af94c10bf4ed",
+    "excerpt": "THE GRANT APPLICATION DEADLINE HAS BEEN EXTENDED FROM MARCH 31 TO APRIL 30, 2020.",
+    "expected": {
+      "from": "2020-03-31",
+      "to": "2020-04-30"
+    }
+  },
+  {
+    "id": "PA05",
+    "source": "New Mexico OBAE",
+    "url": "https://connect.nm.gov/bead-old.html",
+    "excerpt": "The BEAD Prequalification Window opened September 16 and the final deadline to submit was extended from November 1 to November 15, 2024.",
+    "expected": {
+      "from": "2024-11-01",
+      "to": "2024-11-15"
+    }
+  },
+  {
+    "id": "PA06",
+    "source": "CDC",
+    "url": "https://portugues.cdc.gov/wtc/newsNOFOU01Updates_20261130.html",
+    "excerpt": "The deadline for FY2027 U01 applications has been extended from December 8, 2026, to January 5, 2027.",
+    "expected": {
+      "from": "2026-12-08",
+      "to": "2027-01-05"
+    }
+  },
+  {
+    "id": "PA07",
+    "source": "NJ CCRC",
+    "url": "https://nj.gov/ccrc/nofa-downtown.shtml",
+    "excerpt": "The deadline for submitting applications has been extended from Friday, February 6th, 2026 to Friday, February 20th, 2026 at 12:00 pm (noon) EST",
+    "expected": {
+      "from": "2026-02-06",
+      "to": "2026-02-20"
+    }
+  },
+  {
+    "id": "PA08",
+    "source": "US DOE",
+    "url": "https://eere-exchange.energy.gov/FileContent.aspx?FileID=ccc98273-ebad-4ab3-8826-f96a02ef2a1d",
+    "excerpt": "The Full Application deadline is extended from October 10, 2024 to October 16, 2024",
+    "expected": {
+      "from": "2024-10-10",
+      "to": "2024-10-16"
+    }
+  },
+  {
+    "id": "PA09",
+    "source": "Louisiana Housing",
+    "url": "https://www.lhc.la.gov/hubfs/TRRRP%20NOFA%20V3%202023-1109%20FINAL.pdf",
+    "excerpt": "Full Application Deadline has been extended from November 30, 2023 to January 5, 2024.",
+    "expected": {
+      "from": "2023-11-30",
+      "to": "2024-01-05"
+    }
+  },
+  {
+    "id": "PA10",
+    "source": "San Francisco",
+    "url": "https://careers.sf.gov/role/?id=3743990003860548",
+    "excerpt": "The application deadline has been extended from 5:00pm, Thursday, March 28, 2024 to 5:00pm, Monday, April 1, 2024.",
+    "expected": {
+      "from": "2024-03-28",
+      "to": "2024-04-01"
+    }
+  },
+  {
+    "id": "PA11",
+    "source": "Federal Register",
+    "url": "https://public-inspection.federalregister.gov/2024-01298.pdf",
+    "excerpt": "the application deadline has been extended from January 12, 2024, to January 31, 2024.",
+    "expected": {
+      "from": "2024-01-12",
+      "to": "2024-01-31"
+    }
+  },
+  {
+    "id": "PA13",
+    "source": "South Coast AQMD",
+    "url": "https://www.aqmd.gov/docs/default-source/publications/aqmd-advisor/2025-advisor-oct-nov-dec-web-2up.pdf?Status=Master",
+    "excerpt": "Application deadline extended from September 30, 2025 to December 16, 2025.",
+    "expected": {
+      "from": "2025-09-30",
+      "to": "2025-12-16"
+    }
+  },
+  {
+    "id": "PA14",
+    "source": "New Rochelle",
+    "url": "https://www.newrochelleny.gov/m/newsflash/Archive/Item/3501?arcId=5341",
+    "excerpt": "The Atelier at Westchester Place housing application deadline has been extended from Thursday, September 28  to Monday, October 16, 2023.",
+    "expected": {
+      "from": "2023-09-28",
+      "to": "2023-10-16"
+    }
+  },
+  {
+    "id": "PA15",
+    "source": "NYSED",
+    "url": "https://www.nysed.gov/funding-opportunities/2025-26-title-i-1003-school-improvement-grant-coaching-excellence",
+    "excerpt": "Application Deadline Extended from July 15, 2025 to July 25, 2025.",
+    "expected": {
+      "from": "2025-07-15",
+      "to": "2025-07-25"
+    }
+  },
+  {
+    "id": "PA16",
+    "source": "NH DES",
+    "url": "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/crg-application-instructions.pdf",
+    "excerpt": "The application deadline has been EXTENDED to no later than 4:00 P.M. EDT on Friday, June 21, 2024 (formerly Friday, May 31, 2024).",
+    "expected": {
+      "from": "2024-05-31",
+      "to": "2024-06-21"
+    }
+  }
+]

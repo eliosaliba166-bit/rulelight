@@ -1,21 +1,21 @@
 {
-  "verifiedAt": "2026-12-27T08:54:49.742Z",
-  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
-  "suiteFingerprint": "ca7563b91e4fe6df8552963c2791fa30ee4838143a0ef8ee770952f9fd04c543",
+  "verifiedAt": "2026-12-27T10:00:29.465Z",
+  "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
+  "suiteFingerprint": "bdf700c3be91f8de747460ce98990d95ba8a61c44410abb36f28a44180100874",
   "checks": {
     "tests": {
       "passed": true,
-      "count": 426
+      "count": 427
     },
     "source": {
       "description": "Author-labeled, source-inspired hypothetical notice pairs used during development. Not independent validation or evidence of actual policy changes. Manual cases include ambiguous inputs and clear changes outside the supported grammar. Missed labeled changes count as false negatives.",
       "cases": 15,
       "exact": 12,
-      "truePositive": 9,
+      "truePositive": 6,
       "falsePositive": 3,
-      "falseNegative": 0,
-      "precision": 0.75,
-      "recall": 1,
+      "falseNegative": 3,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
       "manualFlagged": 5,
       "manualCases": 5,
       "results": [
@@ -26,8 +26,7 @@
             "changed|online gb renewal|application fee gbp"
           ],
           "actual": [
-            "changed|online gb renewal|application",
-            "changed|online gb renewal|application fee gbp"
+            "changed|online gb renewal|application"
           ],
           "exact": false,
           "manualExpected": false,
@@ -41,8 +40,7 @@
             "changed|age 70 renewal|application fee gbp"
           ],
           "actual": [
-            "changed|age 70 renewal|application",
-            "changed|age 70 renewal|application fee gbp"
+            "changed|age 70 renewal|application"
           ],
           "exact": false,
           "manualExpected": false,
@@ -56,8 +54,7 @@
             "changed|postal renewal|application fee gbp"
           ],
           "actual": [
-            "changed|postal renewal|application",
-            "changed|postal renewal|application fee gbp"
+            "changed|postal renewal|application"
           ],
           "exact": false,
           "manualExpected": false,
@@ -4883,15 +4880,15 @@
             "assisted": {
               "attempts": 1750,
               "skipped": 81,
-              "correct": 1145,
-              "accuracyAll": 0.6542857142857142,
-              "accuracyCompleted": 0.6860395446375075,
+              "correct": 1140,
+              "accuracyAll": 0.6514285714285715,
+              "accuracyCompleted": 0.683043738765728,
               "medianSimulatedSeconds": 34.8
             }
           },
           "pairedSimulatedAgents": 100,
           "accuracyChange": {
-            "p10": -0.24836601307189543,
+            "p10": -0.25163398692810457,
             "median": -0.03921568627450989,
             "p90": 0.12745098039215685
           },
@@ -4914,9 +4911,9 @@
               "assisted": {
                 "attempts": 400,
                 "skipped": 7,
-                "correct": 241,
-                "accuracyAll": 0.6025,
-                "accuracyCompleted": 0.6132315521628499,
+                "correct": 236,
+                "accuracyAll": 0.59,
+                "accuracyCompleted": 0.6005089058524173,
                 "medianSimulatedSeconds": 29.9
               }
             },
@@ -7275,7 +7272,7 @@
     },
     "documentQualifiers": {
       "sha256": "74daf10f41225f18ab768197ba9380aaac88a053d8a045a8a9f14b08edf7a721",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "scope": "Author-created, targeted development challenge. Not blind or representative of public notices.",
       "total": 22,
       "correct": 22,
@@ -7286,7 +7283,7 @@
     },
     "realSentenceMutation": {
       "scope": "Development-exposed public sentences with synthetic mutations; no user outcomes.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "corpus.json": "57eac220da50ca2ae0e05d36dbc619ec029b9bdd6f762ea5a0b28771e6b8d061",
         "PLAN.md": "08df5db04df5d05db2190dfa138a16ab200f5f57d5b202bfb55179b07e810199",
@@ -7379,7 +7376,7 @@
     },
     "realSentenceMutationV2": {
       "scope": "Development-exposed US federal sentences with synthetic mutations; no user outcomes.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "corpus.json": "ddc8422d0224edd5a8d0c6db3e5eb71d0d3e1ec53b0e4d9db8c159e8638115f4",
         "PLAN.md": "83d423840b6fb89950ead12fe824f375b1298827f8b87e53b75b254f206336a6",
@@ -7472,7 +7469,7 @@
     },
     "realSentenceMutationV3": {
       "scope": "Development-exposed US federal statutory sentences with hypothetical modality mutations; no user outcomes.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "corpus.json": "a11c637c28e2adce06bd67b9363f1ec735084cc26b35c1326d2fa00f84aa3f9b",
         "PLAN.md": "c2a04c2f3d5e2da6d1938c5e9499c49a2723b671c6e87a2280535b5c713d0356",
@@ -7541,7 +7538,7 @@
     },
     "realGuidanceMutationV4": {
       "scope": "Development-exposed GSA digital-service guidance with hypothetical modality mutations; not service-notice accuracy or user outcomes.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "corpus.json": "0e8a0451e522c1c97833b1f66ff664cd76c4ac38b130327ade200ea62edd66bc",
         "PLAN.md": "6c61d97b157d4d35d2389fae29cfabf743063c4dbd12453cda3b8878b3bface8",
@@ -7614,7 +7611,7 @@
     },
     "loginHelpRevisions": {
       "scope": "Selected actual public help-page revisions; developer-authored labels, gold-assisted excerpts. Not blind or representative.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "modes": {
         "rules": {
           "durationExpected": 1,
@@ -7630,7 +7627,7 @@
     },
     "realLoginMutationV5": {
       "scope": "Development-exposed synthetic changes to public Login.gov help sentences. General help prose often falls outside supported document and duration scope.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "corpus.json": "8de2cb7e0141e5076d3616c62d96d48b032e5979b55ac56e965319443cdd04af",
         "PLAN.md": "42441bcaa1cf9d6cdefbecb1cf0e6c5779ee886fdc2a5000b1f66c1bfdb4b018",
@@ -7681,7 +7678,7 @@
     },
     "section508MutationV6": {
       "scope": "Development-exposed hypothetical edits to public Section508 guidance; not real changes or blind evidence.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "corpus.json": "39f0a6a2b626b061e92908d98afacadf17ca3e00c4c8866af61d2b02efe90f44",
         "PLAN.md": "db63c85855ccf3bca1950f91730c3e68fd66cdb9882f5872c8565da2b5e5bc05",
@@ -7732,7 +7729,7 @@
     },
     "uswdsMutationV7": {
       "scope": "Development-exposed hypothetical edits to public USWDS guidance; not real changes or blind evidence.",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "corpus.json": "1207cfaddcf6302501404ae4b8a735365951f7d46fc0aacb8b8a0198a778f005",
         "PLAN.md": "249d10379e387e6b9d95248f6cf774eb0c3a4634b23e42e67dafacc4b2a2f0f4",
@@ -7976,11 +7973,11 @@
       ]
     },
     "registrationWindowTransfer": {
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "fixtureSha256": "cad706864c58cfefad4ecf928e953c5b5104a169d0c5970322d668beb18213c0",
       "details": {
         "sourceHash": "cad706864c58cfefad4ecf928e953c5b5104a169d0c5970322d668beb18213c0",
-        "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+        "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
         "moduleSha256": "eb63c802021649ad3010e3b54705130ddd2c7cf51d51fb159c8c00bd39a5af0f",
         "fixture": "Frozen excerpts with editorial omissions and authored scope heading",
         "sourceSelection": "Unique role candidate per side, without gold dates. Scope is explicitly confirmed by the evaluator.",
@@ -8247,7 +8244,7 @@
       ]
     },
     "registrationExternal": {
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "fixtureSha256": "3ea5b32b2c5ca398dff35a263cf9d43a6d9784f1f8104430272e0f860a539316",
       "scope": "Development-exposed post-change check. Year supplied from publication as an explicit reviewer declaration. Gold used to identify candidates.",
       "totals": {
@@ -8276,7 +8273,7 @@
     },
     "deadlineTransfer": {
       "fixtureSha256": "bec8cf12b4eca42ceb9acafcf0cb0d2f1db10260dff9fb475eab8d508a8ea790",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "summary": {
         "positives": 15,
         "exactPositives": 15,
@@ -8287,7 +8284,7 @@
       }
     },
     "pairedDeadline": {
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "hashes": {
         "prior": "7444de5ba1a1c5ea3d346ff422b4c22ea86b46ad7880ee9e4df75d871c4e2ca8",
         "transitions": "bec8cf12b4eca42ceb9acafcf0cb0d2f1db10260dff9fb475eab8d508a8ea790",
@@ -8307,7 +8304,7 @@
       }
     },
     "deadlinePhrasing": {
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "fixtureSha256": "aeaf17d2b4073141fc8a3963d5f6102275f30afcac37e122fe3ce2718d428204",
       "summary": {
         "positives": 8,
@@ -8431,12 +8428,12 @@
       ]
     },
     "scriptedReview": {
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "passed": true,
       "kind": "Scripted CLI workflow check, one fictional case. No human participant, no UI timing, no manual baseline."
     },
     "evidenceScopeProbe": {
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "fixtureSha256": "6be04790225e253e87b1f9c38d69ffb7df938d98408c8c4a60d99b2af421e387",
       "scope": "Synthetic, previously inspected cases with oracle-selected headings. Remaining same-family passages are unjudged.",
       "normal": {
@@ -8531,7 +8528,7 @@
     },
     "redlineBaseline": {
       "fixtureSha256": "4a388ee95e54fb7f5b63b6a3772c4a25551d3fde91ae9d8659aa2ba698119db2",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "summary": {
         "documents": 105,
         "changed": 89,
@@ -8601,7 +8598,7 @@
     },
     "realVersionFees": {
       "fixtureSha256": "1c45e4b532caf902b7ea725019d94f0723ba8e6d1e952461f96a75f88e53f646",
-      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "scope": "Normalized historical fee rows. Exact quotation and amount matches; no raw HTML, legal eligibility or user outcome test.",
       "modes": {
         "rules": {
@@ -8627,21 +8624,155 @@
       }
     },
     "video": {
-      "verified": false,
-      "error": "spawn EPERM"
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720
+          }
+        ],
+        "format": {
+          "duration": "78.000000",
+          "size": "808550"
+        }
+      },
+      "sha256": "b72a62df0a0622236374dbce75e4981c53c33c8ae29968cee5439ea7f684afe3",
+      "visual": {
+        "description": "Luminance spread in the UI area at the midpoint of each captioned scene. Detects blank frames, not semantic correctness.",
+        "pass": true,
+        "frames": [
+          {
+            "scene": 1,
+            "min": 30,
+            "max": 249,
+            "pass": true
+          },
+          {
+            "scene": 2,
+            "min": 39,
+            "max": 250,
+            "pass": true
+          },
+          {
+            "scene": 3,
+            "min": 37,
+            "max": 250,
+            "pass": true
+          },
+          {
+            "scene": 4,
+            "min": 35,
+            "max": 245,
+            "pass": true
+          },
+          {
+            "scene": 5,
+            "min": 33,
+            "max": 250,
+            "pass": true
+          },
+          {
+            "scene": 6,
+            "min": 38,
+            "max": 250,
+            "pass": true
+          },
+          {
+            "scene": 7,
+            "min": 39,
+            "max": 250,
+            "pass": true
+          },
+          {
+            "scene": 8,
+            "min": 19,
+            "max": 250,
+            "pass": true
+          },
+          {
+            "scene": 9,
+            "min": 37,
+            "max": 251,
+            "pass": true
+          },
+          {
+            "scene": 10,
+            "min": 33,
+            "max": 247,
+            "pass": true
+          },
+          {
+            "scene": 11,
+            "min": 37,
+            "max": 250,
+            "pass": true
+          },
+          {
+            "scene": 12,
+            "min": 39,
+            "max": 248,
+            "pass": true
+          }
+        ]
+      },
+      "captureMatches": false
     },
     "storyVideo": {
-      "passed": false,
-      "error": "Command failed: C:\\Program Files\\nodejs\\node.exe story-video-check.mjs\nnode:internal/child_process:441\r\n    throw new ErrnoException(err, 'spawn');\r\n          ^\r\n\r\nError: spawn EPERM\r\n    at ChildProcess.spawn (node:internal/child_process:441:11)\r\n    at spawn (node:child_process:796:9)\r\n    at execFile (node:child_process:349:17)\r\n    at execFile (node:child_process:245:21)\r\n    at file:///C:/Users/Admin/Documents/Codex/2026-12-24/competition-workflow-assistant/outputs/rulelight/story-video-check.mjs:14:23 {\r\n  errno: -4048,\r\n  code: 'EPERM',\r\n  syscall: 'spawn'\r\n}\r\n\r\nNode.js v24.16.0\r\n"
+      "passed": true,
+      "sha256": "55941f3c6e79247545bd2abbb56a24db25c6612b8ce1db1de40f9760ec5f9da8",
+      "frames": [
+        {
+          "scene": 1,
+          "min": 30,
+          "max": 249,
+          "pass": true
+        },
+        {
+          "scene": 2,
+          "min": 34,
+          "max": 250,
+          "pass": true
+        },
+        {
+          "scene": 3,
+          "min": 34,
+          "max": 250,
+          "pass": true
+        },
+        {
+          "scene": 4,
+          "min": 37,
+          "max": 243,
+          "pass": true
+        },
+        {
+          "scene": 5,
+          "min": 38,
+          "max": 255,
+          "pass": true
+        },
+        {
+          "scene": 6,
+          "min": 39,
+          "max": 253,
+          "pass": true
+        },
+        {
+          "scene": 7,
+          "min": 36,
+          "max": 252,
+          "pass": true
+        }
+      ]
     },
     "judgeVideo": {
-      "passed": false,
-      "error": "Command failed: C:\\Program Files\\nodejs\\node.exe check-judge-video.mjs\nfile:///C:/Users/Admin/Documents/Codex/2026-12-24/competition-workflow-assistant/outputs/rulelight/check-judge-video.mjs:25\r\n throw Error('Video provenance mismatch');\r\n       ^\r\n\r\nError: Video provenance mismatch\r\n    at file:///C:/Users/Admin/Documents/Codex/2026-12-24/competition-workflow-assistant/outputs/rulelight/check-judge-video.mjs:25:8\r\n\r\nNode.js v24.16.0\r\n"
+      "passed": true,
+      "sha256": "6364fdf5c3d5541dbe74cc7f6d9f84d67bf21c686a740ace714f68f97b3d711c",
+      "duration": 128
     }
   },
-  "releaseFailures": [
-    "demo video",
-    "story video",
-    "judge video"
-  ]
+  "releaseFailures": []
 }

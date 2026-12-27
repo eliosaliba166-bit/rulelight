@@ -1,6 +1,6 @@
 {
   "scope": "Development-exposed US federal sentences with synthetic mutations; no user outcomes.",
-  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
   "hashes": {
     "corpus.json": "ddc8422d0224edd5a8d0c6db3e5eb71d0d3e1ec53b0e4d9db8c159e8638115f4",
     "PLAN.md": "83d423840b6fb89950ead12fe824f375b1298827f8b87e53b75b254f206336a6",

@@ -53,7 +53,12 @@ export function finishAnalysis({old,next,mode,a,b,abstentions=[],currencyContext
    const suggestions=suggestLinks(claims);
    const resolved=resolveLinks(claims,coverage,suggestions);
    const slotFindings=structuredSlotFindings(old,next);
-   const findings=[...resolved.findings,...slotFindings];
+   const findings=[...resolved.findings.filter(f=>!slotFindings.some(slot=>
+    slot.old?.[0]?.feature==='amount'&&f.type==='changed'&&f.scope===slot.scope&&
+    slot.old.length===f.old?.length&&slot.next.length===f.next?.length&&
+    slot.old.every(x=>f.old?.some(y=>y.quote===x.quote))&&
+    slot.next.every(x=>f.next?.some(y=>y.quote===x.quote))
+   )),...slotFindings];
    const {suppressedFindings,withheldForSource,withheldForTerminology}=resolved;
    const exceptionReview=possibleRemovedExceptions(old,next);
    const addedExceptionReview=possibleAddedExceptions(old,next);

@@ -1,6 +1,6 @@
 {
   "label": "development-exposed, task-mismatched evidence proxy",
-  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
   "frozen": {
     "PLAN.md": "e11cab206c33cc2174f9ec1de949350fe08ec92c30e9da6278c24b44c7d65c4a",
     "run.mjs": "3afe0b51c858a31a780d5930b213e63e1b63ce916cf3713b4009b9d1a4db5654",

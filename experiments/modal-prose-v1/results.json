@@ -1,6 +1,6 @@
 {
   "scope": "Development-exposed literal modal edits to ConditionalQA source excerpts; not legal effects or blind results.",
-  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
   "hashes": {
     "PLAN.md": "7b066102926510fce0e7ed7422cf2b2845de4687d0f0eedd9fae089ecc9ba156",
     "prepare.mjs": "24af93c30eedd5a08fe87b084dcbff0cad5b95c6afdd4bc59170114c16dbe5b3",

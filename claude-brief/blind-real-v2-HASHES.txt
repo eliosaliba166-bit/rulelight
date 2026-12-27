@@ -1,0 +1,7 @@
+blind-real-v2 (held out by the independent reviewer; contents NOT shared with the builder)
+UTC 2026-12-27T07:30:13.771Z
+public2.json fa39715356c4f1b676bf209f01f5b0f33ffa3cceafc136095fc85e7dc09d560a
+gold2.json e92fb5d103c2e98fa2d4ca31ab995faf30e4c818a896fb4b66525d3078107e97
+pairs 66
+kinds {"amount_other":8,"structural_other":16,"threshold":1,"date":2,"modal":1,"wording_only":8,"control_unchanged":30}
+Source: same GOV.UK pages family as v1 but older archive window (2019-2021) and sentences not present in v1. AI-labelled, no human check.

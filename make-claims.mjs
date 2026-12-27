@@ -7,7 +7,7 @@ const read=async name=>JSON.parse(await fs.readFile(new URL(name,import.meta.url
 const pct=x=>(100*x).toFixed(1)+'%';
 const interval=x=>x.map(pct).join('–');
 export async function renderClaims(){
- const [mutation,mutation2,mutation3,guidance,login,section,uswds,loginRevisions,qualifiers,pairs,retrieval,queue,pairwise,modal,surfacing,slots,ablation,blindBaseline,verifier]=await Promise.all([
+ const [mutation,mutation2,mutation3,guidance,login,section,uswds,loginRevisions,qualifiers,pairs,retrieval,queue,pairwise,modal,surfacing,slots,ablation,blindBaseline,verifier,heldout]=await Promise.all([
   read('experiments/real-sentence-mutation-v1/results.json'),
   read('experiments/real-sentence-mutation-v2/results.json'),
   read('experiments/real-sentence-mutation-v3/results.json'),
@@ -26,7 +26,8 @@ export async function renderClaims(){
   read('experiments/slots-dev-v1/results.json'),
   read('claude-brief/ai-ablation-results-model.json'),
   fs.readFile(new URL('claude-brief/blind-real-v1/RESULTS.txt',import.meta.url),'utf8'),
-  fs.readFile(new URL('experiments/ai-verifier-v3/RESULTS.md',import.meta.url),'utf8')]);
+  fs.readFile(new URL('experiments/ai-verifier-v3/RESULTS.md',import.meta.url),'utf8'),
+  read('claude-brief/heldout-v2-results.json')]);
  const rows=['| Evidence | Result | Interpretation |','| --- | --- | --- |'];
  for(const [version,result] of [['v1',mutation],['v2',mutation2],['v3',mutation3]])for(const mode of ['rules','hybrid']){
   const m=result.modes[mode];
@@ -48,7 +49,7 @@ export async function renderClaims(){
  rows.push('| AI numeric verifier, ai-verifier-v3 | '+verifier.match(/Correct fee-kind accepts: (\d+)/)?.[1]+'/'+verifier.match(/Accepted: (\d+)/)?.[1]+' accepted proposals correct; '+verifier.match(/Wrong accepts: (\d+)/)?.[1]+' wrong accepts | Development-exposed replay; '+ablation.metrics.model.found+'/'+ablation.metrics.model.total+' detected and no measured gain. |');
  const baseline=blindBaseline.match(/all substantive structured (\d+\/\d+)/)?.[1]||'not available';
  rows.push('| blind-real-v1 baseline on previous build | '+baseline+' structured | AI-labelled real GOV.UK sentences; development data from now on. No human adjudication. |');
- rows.push('| Held-out real GOV.UK set scored by an independent reviewer | Result pending | No score is available; do not infer a number from development results. |');
+ rows.push('| Held-out real GOV.UK set scored by an independent reviewer | Surfaced '+heldout.pairLevel.substantiveSurfaced+'/'+heldout.pairLevel.substantiveChanges+' substantive changes; '+heldout.pairLevel.unchangedControlsSurfaced+'/'+heldout.pairLevel.unchangedControls+' unchanged controls surfaced; structured findings '+heldout.pairLevel.substantiveStructuredFindings+'/'+heldout.pairLevel.substantiveChanges+'; notice level changed '+heldout.noticeLevel.changedSurfaced+' and unchanged '+heldout.noticeLevel.unchangedSurfaced+' | AI-labelled, no human check; mostly tax and benefit rates outside the interpreted grammar. |');
  const product=await fingerprint(),score=(await listBlindScores()).find(s=>s.report.productFingerprint===product);
  if(score){
   const m=score.report.conditions['rules-none'].summary;
@@ -61,9 +62,9 @@ export async function renderClaims(){
   '| slots-dev-v1 | '+slots.inScope.structured+'/'+slots.inScope.n+' structured; '+slots.inScope.surfaced+'/'+slots.inScope.n+' structured or surfaced |',
   '| ai-verifier-v3 | 5/20 accepted fee-kind proposals correct; 15 wrong; no measured gain |',
   '| blind-real-v1 baseline, previous build | '+baseline+' structured; AI-labelled real GOV.UK sentences, development data from now on |',
-  '| Held-out real GOV.UK set, independent reviewer | Result pending |',
+  '| Held-out real GOV.UK set, independent reviewer | Surfaced '+heldout.pairLevel.substantiveSurfaced+'/'+heldout.pairLevel.substantiveChanges+' substantive changes; '+heldout.pairLevel.unchangedControlsSurfaced+'/'+heldout.pairLevel.unchangedControls+' unchanged controls surfaced; structured findings '+heldout.pairLevel.substantiveStructuredFindings+'/'+heldout.pairLevel.substantiveChanges+'; notice level changed '+heldout.noticeLevel.changedSurfaced+' and unchanged '+heldout.noticeLevel.unchangedSurfaced+' |',
   '| Editor outcomes | None collected; no user outcomes measured |'].join('\n');
- const contribution='# AI contribution\n\nRulelight combines deterministic extraction with a trained passage ranker and review prioritisation; the optional local model has no measured gain on the cited run. These results describe separate tasks, not a combined accuracy score.\n\n'+table+'\n\nThe two GOV.UK development runs use AI-labelled exposed data without independent adjudication. The held-out real GOV.UK result is pending. No user outcomes have been measured. AI coding assistance was used during development; see [build chronology](BUILD-CHRONOLOGY.md) for the recorded account.\n';
+ const contribution='# AI contribution\n\nRulelight combines deterministic extraction with a trained passage ranker and review prioritisation; the optional local model has no measured gain on the cited run. These results describe separate tasks, not a combined accuracy score.\n\n'+table+'\n\nThe development runs use AI-labelled exposed data without independent adjudication. The held-out set is also AI-labelled with no human or expert check; most substantive changes are tax or benefit rates outside the interpreted grammar. Surfacing is not interpretation. Selection was reviewer-biased, and pairing used token overlap rather than Rulelight. The separate unseen-wording check found 9 of 15 new fee wordings. No editor outcomes measured. AI coding assistance was used during development; see [build chronology](BUILD-CHRONOLOGY.md) for the recorded account.\n';
  return {block:'<!-- EVIDENCE:START -->\n'+summary+'\n<!-- EVIDENCE:END -->',contribution,
   table:'# Evidence table\n\nGenerated by `node make-claims.mjs --write`. Each row measures a different task.\n\n'+table+'\n\nThe mutation intervals resample source sentences with their trials together. Zero-event bootstrap intervals can collapse and cannot bound failures on unseen sources. The convenience sample does not support population accuracy claims. [Login.gov v5 protocol](experiments/real-login-mutation-v5/PLAN.md) and [misses](experiments/real-login-mutation-v5/results.json) record the new source-family check. [USWDS v7 protocol](experiments/uswds-mutation-v7/PLAN.md) and [misses](experiments/uswds-mutation-v7/results.json). [Section508 v6 protocol](experiments/section508-mutation-v6/PLAN.md) and [misses](experiments/section508-mutation-v6/results.json) record a further guidance check. [Selected real revisions](experiments/login-help-revisions/PLAN.md) include before/after results. The [GSA guidance protocol](experiments/real-guidance-mutation-v4/PLAN.md) and [v4 misses](experiments/real-guidance-mutation-v4/results.json) cover a different genre, with overlapping US federal context. See the [v1 protocol](experiments/real-sentence-mutation-v1/PLAN.md), [v1 misses](experiments/real-sentence-mutation-v1/results.json), [v2 frozen hashes](experiments/real-sentence-mutation-v2/FROZEN.md) and [v2 misses](experiments/real-sentence-mutation-v2/results.json), [v3 protocol](experiments/real-sentence-mutation-v3/PLAN.md) and [v3 misses](experiments/real-sentence-mutation-v3/results.json).\n'};
 }

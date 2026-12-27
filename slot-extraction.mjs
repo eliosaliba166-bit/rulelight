@@ -53,3 +53,4 @@ export function structuredSlotFindings(oldText,nextText){
  for(const e of compareExemptionBoundaries(oldText,nextText))out.push({id:'slot-exemption-'+out.length,type:'threshold changed',scope:e.scope,field:e.population,effect:'Fee exemption threshold changed; verify the quoted wording and scope.',old:[{quote:e.old.quote,version:'old',feature:'threshold'}],next:[{quote:e.next.quote,version:'new',feature:'threshold'}],slot:true});
  return out;
 }
+

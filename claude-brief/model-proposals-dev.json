@@ -1,0 +1,1372 @@
+[
+ {
+  "id": "P0000",
+  "kind": "numeric_other",
+  "old": "Passport fees: Child (under 16) 50-page frequent traveller passport",
+  "next": "Passport fees: Child (under 16) 54-page frequent traveller passport",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Passport fees",
+     "field": "Child (under 16)",
+     "oldQuote": "50-page frequent traveller passport",
+     "newQuote": "54-page frequent traveller passport",
+     "oldValue": "50",
+     "newValue": "54"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.729
+ },
+ {
+  "id": "P0001",
+  "kind": "numeric_other",
+  "old": "Passport fees: You must pay a fee if you need to get a passport urgently or if you want a frequent traveller passport (50 pages instead of 34).",
+  "next": "Passport fees: You must pay a fee if you need to get a passport urgently or if you want a frequent traveller passport (54 pages instead of 34).",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "all",
+     "field": "fee",
+     "oldQuote": "50 pages instead of 34",
+     "newQuote": "54 pages instead of 34",
+     "oldValue": "50",
+     "newValue": "54"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.563
+ },
+ {
+  "id": "P0013",
+  "kind": "date",
+  "old": "Income Tax rates and Personal Allowances : The current tax year is from 6 April 2022 to 5 April 2023.",
+  "next": "Income Tax rates and Personal Allowances : The current tax year is from 6 April 2026 to 5 April 2027.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "income_tax",
+     "field": "tax_year",
+     "oldQuote": "from 6 April 2022 to 5 April 2023",
+     "newQuote": "from 6 April 2026 to 5 April 2027",
+     "oldValue": "2022",
+     "newValue": "2026"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.663
+ },
+ {
+  "id": "P0017",
+  "kind": "threshold",
+  "old": "National Minimum Wage and National Living Wage rates: aged 23 to get the National Living Wage - the minimum wage will still apply for workers aged 22 and under",
+  "next": "National Minimum Wage and National Living Wage rates: aged 21 to get the National Living Wage - the minimum wage will still apply for workers aged 20 and under",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "national minimum wage",
+     "field": "age",
+     "oldQuote": "aged 23 to get the National Living Wage",
+     "newQuote": "aged 21 to get the National Living Wage",
+     "oldValue": "23",
+     "newValue": "21"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.921
+ },
+ {
+  "id": "P0018",
+  "kind": "amount_other",
+  "old": "National Minimum Wage and National Living Wage rates: An apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £4.81.",
+  "next": "National Minimum Wage and National Living Wage rates: An apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £8.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "national minimum wage",
+     "field": "minimum hourly rate",
+     "oldQuote": "£4.81",
+     "newQuote": "£8",
+     "oldValue": "£4.81",
+     "newValue": "£8"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 10.307
+ },
+ {
+  "id": "P0019",
+  "kind": "amount_other",
+  "old": "National Minimum Wage and National Living Wage rates: An apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £9.18.",
+  "next": "National Minimum Wage and National Living Wage rates: An apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £12.71.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "National Minimum Wage and National Living Wage rates",
+     "field": "apprentice hourly rate",
+     "oldQuote": "£9.18",
+     "newQuote": "£12.71",
+     "oldValue": "£9.18",
+     "newValue": "£12.71"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.28
+ },
+ {
+  "id": "P0031",
+  "kind": "amount_other",
+  "old": "Statutory Sick Pay (SSP) : You can get £99.35 per week Statutory Sick Pay ( SSP ) if you’re too ill to work.",
+  "next": "Statutory Sick Pay (SSP) : You can get up to £123.25 per week Statutory Sick Pay ( SSP ) if you’re too ill to work.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "statutory sick pay",
+     "field": "weekly amount",
+     "oldQuote": "£99.35 per week",
+     "newQuote": "up to £123.25 per week",
+     "oldValue": "£99.35",
+     "newValue": "up to £123.25"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 13.599
+ },
+ {
+  "id": "P0037",
+  "kind": "amount_other",
+  "old": "Carer's Allowance: You could get £69.70 a week if you care for someone at least 35 hours a week and they get certain benefits .",
+  "next": "Carer's Allowance: You could get £86.45 a week if you care for someone at least 35 hours a week and they get certain benefits .",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Carer's Allowance",
+     "field": "weekly allowance",
+     "oldQuote": "£69.70",
+     "newQuote": "£86.45",
+     "oldValue": "£69.70",
+     "newValue": "£86.45"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.459
+ },
+ {
+  "id": "P0042",
+  "kind": "amount_other",
+  "old": "Attendance Allowance: You could get £61.85 or £92.40 a week to help with personal support if you’re both:",
+  "next": "Attendance Allowance: You could get £76.70 or £114.60 a week to help with personal support if both of the following apply:",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Attendance Allowance",
+     "field": "weekly amount",
+     "oldQuote": "£61.85 or £92.40",
+     "newQuote": "£76.70 or £114.60",
+     "oldValue": "£61.85",
+     "newValue": "£76.70"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.189
+ },
+ {
+  "id": "P0043",
+  "kind": "structural_other",
+  "old": "Personal Independence Payment (PIP): If you get ADP and move from Scotland to England or Wales, you must make a new claim for PIP instead.",
+  "next": "Personal Independence Payment (PIP): If you move from England or Wales to Scotland, you must contact the PIP enquiry line and make a new claim for Adult Disability Payment (ADP) .",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "personal independence payment",
+     "field": "adp",
+     "oldQuote": "If you get ADP and move from Scotland to England or Wales, you must make a new claim for PIP instead.",
+     "newQuote": "If you move from England or Wales to Scotland, you must contact the PIP enquiry line and make a new claim for Adult Disability Payment (ADP).",
+     "oldValue": "ADP",
+     "newValue": "PIP"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "source"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.048
+ },
+ {
+  "id": "P0048",
+  "kind": "amount_other",
+  "old": "The basic State Pension: The full basic State Pension is £141.85 per week.",
+  "next": "The basic State Pension: The full basic State Pension is £184.90 per week.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "basic State Pension",
+     "field": "amount",
+     "oldQuote": "£141.85 per week",
+     "newQuote": "£184.90 per week",
+     "oldValue": "£141.85",
+     "newValue": "£184.90"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.864
+ },
+ {
+  "id": "P0054",
+  "kind": "exception_removed",
+  "old": "Repaying your student loan: You do not need to pay back other student finance, for example grants and bursaries, unless you’ve been paid too much.",
+  "next": "Repaying your student loan: You do not need to pay back other student finance, for example grants and bursaries.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "student loan",
+     "field": "other student finance",
+     "oldQuote": "for example grants and bursaries",
+     "newQuote": "for example grants and bursaries",
+     "oldValue": "unless you've been paid too much",
+     "newValue": "unless you've been paid too much"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.985
+ },
+ {
+  "id": "P0057",
+  "kind": "date",
+  "old": "National Insurance rates and categories: This table shows how much employers deduct from employees’ pay from 6 November 2022 to 5 April 2023.",
+  "next": "National Insurance rates and categories: This table shows how much employers deduct from employees’ pay from 6 April 2026 to 5 April 2027.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "deadline",
+     "scope": "national_insurance",
+     "field": "deadline",
+     "oldQuote": "6 November 2022 to 5 April 2023",
+     "newQuote": "6 April 2026 to 5 April 2027",
+     "oldValue": "2022",
+     "newValue": "2026"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "scope"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.627
+ },
+ {
+  "id": "P0058",
+  "kind": "amount_other",
+  "old": "National Insurance rates and categories: £123 to £242 (£533 to £1,048 a month)",
+  "next": "National Insurance rates and categories: £129 to £242 (£559 to £1,048 a month)",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "National Insurance rates and categories",
+     "field": "rate",
+     "oldQuote": "£123 to £242",
+     "newQuote": "£129 to £242",
+     "oldValue": "£123",
+     "newValue": "£129"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.709
+ },
+ {
+  "id": "P0059",
+  "kind": "amount_other",
+  "old": "National Insurance rates and categories: 12% (£87) on your earnings between £242.01 and £967",
+  "next": "National Insurance rates and categories: 8% (£58) on your earnings between £242.01 and £967",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "national_insurance",
+     "field": "rate",
+     "oldValue": "12%",
+     "newValue": "8%",
+     "oldQuote": "£87",
+     "newQuote": "£58"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 5.584
+ },
+ {
+  "id": "P0060",
+  "kind": "amount_other",
+  "old": "National Insurance rates and categories: This means your National Insurance payment will be £87.66 for the week.",
+  "next": "National Insurance rates and categories: This means your National Insurance payment will be £58.66 for the week.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "National Insurance",
+     "field": "payment",
+     "oldQuote": "£87.66",
+     "newQuote": "£58.66",
+     "oldValue": "£87.66",
+     "newValue": "£58.66"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.353
+ },
+ {
+  "id": "P0061",
+  "kind": "date",
+  "old": "National Insurance rates and categories: This table shows how much employers pay towards employees’ National Insurance from 6 November 2022 to 5 April 2023.",
+  "next": "National Insurance rates and categories: This table shows how much employers pay towards employees’ National Insurance from 6 April 2026 to 5 April 2027.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "document",
+     "scope": "national_insurance",
+     "field": "period",
+     "oldQuote": "6 November 2022 to 5 April 2023",
+     "newQuote": "6 April 2026 to 5 April 2027",
+     "oldValue": "National Insurance rates and categories",
+     "newValue": "National Insurance rates and categories"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.813
+ },
+ {
+  "id": "P0062",
+  "kind": "amount_other",
+  "old": "National Insurance rates and categories: £175.01 to £481 (£758.01 to £2,083 a month)",
+  "next": "National Insurance rates and categories: £96 to £481 (£417 to £2,083 a month)",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "national_insurance",
+     "field": "rates",
+     "oldQuote": "£175.01 to £481 (£758.01 to £2,083 a month)",
+     "newQuote": "£96 to £481 (£417 to £2,083 a month)",
+     "oldValue": "£175.01 to £481",
+     "newValue": "£96 to £481"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.319
+ },
+ {
+  "id": "P0063",
+  "kind": "amount_other",
+  "old": "National Insurance rates and categories: The rate from 6 November 2022 to 5 April 2023 on expenses and benefits is 14.53%.",
+  "next": "National Insurance rates and categories: The rate from 6 April 2026 to 5 April 2027 on expenses and benefits is 15%.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "national insurance",
+     "field": "rate",
+     "oldQuote": "14.53%",
+     "newQuote": "15%",
+     "oldValue": "14.53%",
+     "newValue": "15%"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.015
+ },
+ {
+  "id": "P0067",
+  "kind": "exception_removed",
+  "old": "Capital Gains Tax: what you pay it on, rates and allowances: If you sold a UK residential property on or after 6 April 2020 and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account .",
+  "next": "Capital Gains Tax: what you pay it on, rates and allowances: If you sold a UK residential property and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account .",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "UK residential property",
+     "field": "rates and allowances",
+     "oldQuote": "If you sold a UK residential property on or after 6 April 2020 and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account .",
+     "newQuote": "If you sold a UK residential property and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account .",
+     "oldValue": "on or after 6 April 2020",
+     "newValue": "on or after 6 April 2020"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 11.975
+ },
+ {
+  "id": "P0069",
+  "kind": "amount_other",
+  "old": "Stamp Duty Land Tax: £250,000 for residential properties",
+  "next": "Stamp Duty Land Tax: £125,000 for residential properties",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Stamp Duty Land Tax",
+     "field": "threshold",
+     "oldQuote": "£250,000",
+     "newQuote": "£125,000",
+     "oldValue": "£250,000",
+     "newValue": "£125,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.786
+ },
+ {
+  "id": "P0070",
+  "kind": "amount_other",
+  "old": "Stamp Duty Land Tax: £425,000 for first-time buyers buying a residential property worth £625,000 or less",
+  "next": "Stamp Duty Land Tax: £300,000 for first-time buyers buying a residential property worth £500,000 or less",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Stamp Duty Land Tax",
+     "field": "amount",
+     "oldQuote": "£425,000",
+     "newQuote": "£300,000",
+     "oldValue": "£425,000",
+     "newValue": "£300,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.229
+ },
+ {
+  "id": "P0076",
+  "kind": "structural_other",
+  "old": "Applying for probate: Before applying for probate, estimate the value of the estate of the person who died and find out if you need to pay Inheritance Tax .",
+  "next": "Applying for probate: Before you apply for probate, you need to estimate the value of the estate of the person who died .",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "proceeds",
+     "field": "estimate",
+     "oldQuote": "value of the estate of the person who died",
+     "newQuote": "value of the estate of the person who died",
+     "oldValue": "estimate",
+     "newValue": "estimate"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.457
+ },
+ {
+  "id": "P0081",
+  "kind": "fee",
+  "old": "Make, register or end a lasting power of attorney: It costs £82 to register an LPA unless you get a reduction or exemption .",
+  "next": "Make, register or end a lasting power of attorney: Applying to register an LPA costs £92 unless you get a reduction or exemption .",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "registration",
+     "field": "cost",
+     "oldQuote": "£82",
+     "newQuote": "£92",
+     "oldValue": "£82",
+     "newValue": "£92"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.117
+ },
+ {
+  "id": "P1000",
+  "kind": "fee",
+  "old": "Renew or replace your adult passport: It costs £75.50 to renew or replace your passport if you apply online or £85 if you fill in a paper form.",
+  "next": "Renew or replace your adult passport: It costs £102 to renew or replace your passport if you apply online or £115.50 if you fill in a paper form.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "passport",
+     "field": "cost",
+     "oldQuote": "£75.50",
+     "newQuote": "£102",
+     "oldValue": "£75.50",
+     "newValue": "£102"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.563
+ },
+ {
+  "id": "P1020",
+  "kind": "amount_other",
+  "old": "Get help with funeral costs (Funeral Expenses Payment): You can also get money for any other funeral expenses, such as funeral director’s fees, flowers or the coffin.",
+  "next": "Get help with funeral costs (Funeral Expenses Payment): You can also get up to £1,000 for any other funeral expenses, such as funeral director’s fees, flowers or the coffin.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "funeral",
+     "field": "amount",
+     "oldQuote": "£1,000",
+     "newQuote": "up to £1,000",
+     "oldValue": "£1,000",
+     "newValue": "up to £1,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "source"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.928
+ },
+ {
+  "id": "P1024",
+  "kind": "structural_other",
+  "old": "Bereavement Support Payment: You may be able to get Bereavement Support Payment ( BSP ) if your husband, wife or civil partner died in the last 21 months.",
+  "next": "Bereavement Support Payment: You may be able to get Bereavement Support Payment if your partner has died.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "document",
+     "field": "oldQuote",
+     "oldValue": "21 months",
+     "newValue": "partner"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "source"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 4.533
+ },
+ {
+  "id": "P1025",
+  "kind": "modal",
+  "old": "Bereavement Support Payment: You must claim within 3 months of your partner’s death to get the full amount.",
+  "next": "Bereavement Support Payment: You usually need to make a claim within 3 months of your partner’s death to get the full amount of payments.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Bereavement Support Payment",
+     "field": "claim timeframe",
+     "oldQuote": "You must claim within 3 months of your partner’s death to get the full amount.",
+     "newQuote": "You usually need to make a claim within 3 months of your partner’s death to get the full amount of payments.",
+     "oldValue": "3 months",
+     "newValue": "3 months"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.12
+ },
+ {
+  "id": "P1030",
+  "kind": "amount_other",
+  "old": "Guardian's Allowance: The Guardian’s Allowance rate is £17.90 a week.",
+  "next": "Guardian's Allowance: The Guardian’s Allowance rate is £22.95 a week.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Guardian's Allowance",
+     "field": "rate",
+     "oldQuote": "£17.90 a week",
+     "newQuote": "£22.95 a week",
+     "oldValue": "£17.90",
+     "newValue": "£22.95"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.96
+ },
+ {
+  "id": "P1034",
+  "kind": "structural_other",
+  "old": "Shared Parental Leave and Pay: You and your partner may be able to get Shared Parental Leave ( SPL ) and Statutory Shared Parental Pay ( ShPP ) if you’re having a baby or adopting a child.",
+  "next": "Shared Parental Leave and Pay: You and your partner may be able to get Shared Parental Leave ( SPL ) and Statutory Shared Parental Pay ( ShPP ) if you’re:",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "parental leave",
+     "field": "benefits",
+     "oldQuote": "Shared Parental Leave ( SPL ) and Statutory Shared Parental Pay ( ShPP )",
+     "newQuote": "Shared Parental Leave ( SPL ) and Statutory Shared Parental Pay ( ShPP ) if you’re",
+     "oldValue": "having a baby or adopting a child",
+     "newValue": "having a baby or adopting a child"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.971
+ },
+ {
+  "id": "P1042",
+  "kind": "structural_other",
+  "old": "Visit the UK as a Standard Visitor: If you do not need a visa, you may be asked questions at the UK border about your eligibility and the activities you plan to do.",
+  "next": "Visit the UK as a Standard Visitor: You may be asked questions at the UK border about your eligibility and the activities you plan to do.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "UK",
+     "field": "visa",
+     "oldQuote": "If you do not need a visa, you may be asked questions at the UK border about your eligibility and the activities you plan to do.",
+     "newQuote": "You may be asked questions at the UK border about your eligibility and the activities you plan to do.",
+     "oldValue": "If you do not need a visa, you may be asked questions at the UK border about your eligibility and the activities you plan to do.",
+     "newValue": "You may be asked questions at the UK border about your eligibility and the activities you plan to do."
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 10.846
+ },
+ {
+  "id": "P1043",
+  "kind": "structural_other",
+  "old": "Visit the UK as a Standard Visitor: an academic - you, your partner and your children may be able to stay for up to 12 months",
+  "next": "Visit the UK as a Standard Visitor: Your partner and children can apply to stay with you for up to 12 months.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "exemption",
+     "scope": "partner",
+     "field": "stay",
+     "oldQuote": "You, your partner and your children may be able to stay for up to 12 months",
+     "newQuote": "Your partner and children can apply to stay with you for up to 12 months",
+     "oldValue": "12 months",
+     "newValue": "up to 12 months"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "source"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.774
+ },
+ {
+  "id": "P1048",
+  "kind": "structural_other",
+  "old": "Skilled Worker visa: You can include your partner and children in your application to stay in the UK if they are eligible.",
+  "next": "Skilled Worker visa: The application form will tell you if you can include your partner and children in your application or whether they need to apply separately.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "document",
+     "scope": "application form",
+     "field": "eligibility",
+     "oldQuote": "You can include your partner and children in your application to stay in the UK if they are eligible.",
+     "newQuote": "The application form will tell you if you can include your partner and children in your application or whether they need to apply separately.",
+     "oldValue": "If they are eligible",
+     "newValue": "If you can include your partner and children in your application or whether they need to apply separately"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.129
+ },
+ {
+  "id": "P1053",
+  "kind": "structural_other",
+  "old": "Student visa : If you’re 16 or 17 and you want to study at an independent school in the UK, you may be eligible for a Child Student visa instead.",
+  "next": "Student visa : If you’re 16 or 17, you may be eligible for a Child Student visa instead.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Student visa",
+     "field": "eligibility",
+     "oldQuote": "If you’re 16 or 17 and you want to study at an independent school in the UK, you may be eligible for a Child Student visa instead.",
+     "newQuote": "If you’re 16 or 17, you may be eligible for a Child Student visa instead.",
+     "oldValue": "16 or 17",
+     "newValue": "16 or 17"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 9.985
+ },
+ {
+  "id": "P1054",
+  "kind": "structural_other",
+  "old": "Student visa : Irish citizens do not need to apply for a visa or to the EU Settlement Scheme.",
+  "next": "Student visa : If you have settled or pre-settled status under the EU Settlement Scheme, you do not need to apply for a visa.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "exemption",
+     "scope": "citizens",
+     "field": "Irish citizens",
+     "oldQuote": "Irish citizens do not need to apply for a visa or to the EU Settlement Scheme.",
+     "newQuote": "If you have settled or pre-settled status under the EU Settlement Scheme, you do not need to apply for a visa.",
+     "oldValue": "Irish citizens",
+     "newValue": "Irish citizens or those with settled or pre-settled status under the EU Settlement Scheme"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "exemption"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 13.364
+ },
+ {
+  "id": "P1057",
+  "kind": "fee",
+  "old": "Student visa : £348 to apply for a Student visa from outside the UK",
+  "next": "Student visa : £558 to apply for a Student visa from outside the UK",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Student visa",
+     "field": "£348 to £558",
+     "oldQuote": "£348 to apply for a Student visa from outside the UK",
+     "newQuote": "£558 to apply for a Student visa from outside the UK",
+     "oldValue": "£348",
+     "newValue": "£558"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.001
+ },
+ {
+  "id": "P1058",
+  "kind": "fee",
+  "old": "Student visa : £475 to extend or switch to a Student visa from inside the UK",
+  "next": "Student visa : £558 to extend or switch to a Student visa from inside the UK",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "Student visa",
+     "field": "£475 to £558",
+     "oldQuote": "£475",
+     "newQuote": "£558",
+     "oldValue": "£475",
+     "newValue": "£558"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.565
+ },
+ {
+  "id": "P1065",
+  "kind": "structural_other",
+  "old": "Check if you can become a British citizen: You may be eligible to apply for citizenship if you were born in the UK and are not a British citizen.",
+  "next": "Check if you can become a British citizen: You may be eligible to apply for citizenship if you were born in the UK and are not automatically a British citizen.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "document",
+     "field": "oldQuote",
+     "oldValue": "Check if you can become a British citizen: You may be eligible to apply for citizenship if you were born in the UK and are not automatically a British citizen.",
+     "newValue": "Check if you can become a British citizen: You may be eligible to apply for citizenship if you were born in the UK and are not a British citizen."
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "source"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.522
+ },
+ {
+  "id": "P1070",
+  "kind": "modal",
+  "old": "Life in the UK Test: You need to take the test as part of your application for British citizenship or settlement in the UK.",
+  "next": "Life in the UK Test: You may need to take the test as part of your application for British citizenship or settlement in the UK.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "application",
+     "field": "citizenship or settlement",
+     "oldQuote": "Life in the UK Test: You need to take the test as part of your application for British citizenship or settlement in the UK.",
+     "newQuote": "Life in the UK Test: You may need to take the test as part of your application for British citizenship or settlement in the UK.",
+     "oldValue": "need to take the test",
+     "newValue": "may need to take the test"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 10.547
+ },
+ {
+  "id": "P1076",
+  "kind": "modal",
+  "old": "Pay for UK healthcare as part of your immigration application: You might need to pay a healthcare surcharge (called the ‘immigration health surcharge’ or IHS ) as part of your immigration application.",
+  "next": "Pay for UK healthcare as part of your immigration application: Most people need to pay the immigration health surcharge ( IHS ) as part of their online immigration application.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "online immigration application",
+     "field": "IHS",
+     "oldQuote": "Pay for UK healthcare as part of your immigration application: You might need to pay a healthcare surcharge (called the ‘immigration health surcharge’ or IHS ) as part of your immigration application.",
+     "newQuote": "Pay for UK healthcare as part of your immigration application: Most people need to pay the immigration health surcharge ( IHS ) as part of their online immigration application.",
+     "oldValue": "You might need to pay a healthcare surcharge (called the ‘immigration health surcharge’ or IHS ) as part of your immigration application.",
+     "newValue": "Most people need to pay the immigration health surcharge ( IHS ) as part of their online immigration application."
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 15.474
+ },
+ {
+  "id": "P1080",
+  "kind": "modal",
+  "old": "Marriages and civil partnerships in England and Wales: You must apply for a visa to get married or form a civil partnership in the UK if you:",
+  "next": "Marriages and civil partnerships in England and Wales: You might need to apply for a visa to get married in the UK",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "England and Wales",
+     "field": "visa application",
+     "oldQuote": "You must apply for a visa to get married or form a civil partnership in the UK if you:",
+     "newQuote": "You might need to apply for a visa to get married in the UK",
+     "oldValue": "must apply",
+     "newValue": "might need to apply"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.894
+ },
+ {
+  "id": "P1084",
+  "kind": "fee",
+  "old": "Get a divorce: step by step: Apply for a divorce online or by post £550",
+  "next": "Get a divorce: step by step: Apply for a divorce online or by post £628",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "divorce",
+     "field": "cost",
+     "oldQuote": "£550",
+     "newQuote": "£628",
+     "oldValue": "£550",
+     "newValue": "£628"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 6.987
+ },
+ {
+  "id": "P1092",
+  "kind": "amount_other",
+  "old": "Tax on dividends: You get £3,000 in dividends and earn £29,500 in wages in the 2020 to 2021 tax year.",
+  "next": "Tax on dividends: You get £3,000 in dividends and earn £29,570 in wages in the 2026 to 2027 tax year.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "dividends",
+     "field": "dividend amount",
+     "oldQuote": "£3,000",
+     "newQuote": "£3,000",
+     "oldValue": "£3,000",
+     "newValue": "£3,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   },
+   {
+    "proposal": {
+     "kind": "document",
+     "scope": "dividends",
+     "field": "dividend amount",
+     "oldQuote": "£3,000",
+     "newQuote": "£3,000",
+     "oldValue": "£3,000",
+     "newValue": "£3,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   },
+   {
+    "proposal": {
+     "kind": "exemption",
+     "scope": "dividends",
+     "field": "dividend amount",
+     "oldQuote": "£3,000",
+     "newQuote": "£3,000",
+     "oldValue": "£3,000",
+     "newValue": "£3,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "exemption"
+    }
+   },
+   {
+    "proposal": {
+     "kind": "deadline",
+     "scope": "dividends",
+     "field": "dividend amount",
+     "oldQuote": "£3,000",
+     "newQuote": "£3,000",
+     "oldValue": "£3,000",
+     "newValue": "£3,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "scope"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 25.97
+ },
+ {
+  "id": "P1093",
+  "kind": "amount_other",
+  "old": "Tax on dividends: This gives you a total income of £32,500.",
+  "next": "Tax on dividends: This gives you a total income of £32,570.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "income",
+     "field": "total income",
+     "oldQuote": "£32,500",
+     "newQuote": "£32,570",
+     "oldValue": "£32,500",
+     "newValue": "£32,570"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.064
+ },
+ {
+  "id": "P1094",
+  "kind": "amount_other",
+  "old": "Tax on dividends: You have a Personal Allowance of £12,500.",
+  "next": "Tax on dividends: You have a Personal Allowance of £12,570.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "personal allowance",
+     "field": "amount",
+     "oldQuote": "£12,500",
+     "newQuote": "£12,570",
+     "oldValue": "£12,500",
+     "newValue": "£12,570"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.726
+ },
+ {
+  "id": "P1095",
+  "kind": "amount_other",
+  "old": "Tax on dividends: no tax on £2,000 of dividends, because of the dividend allowance",
+  "next": "Tax on dividends: no tax on £500 of dividends, because of the dividend allowance",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "dividend",
+     "field": "dividend allowance",
+     "oldQuote": "no tax on £2,000 of dividends",
+     "newQuote": "no tax on £500 of dividends",
+     "oldValue": "£2,000",
+     "newValue": "£500"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.808
+ },
+ {
+  "id": "P1096",
+  "kind": "structural_other",
+  "old": "Tax on dividends: Pay tax on up to £10,000 in dividends",
+  "next": "Tax on dividends: Report tax on dividend income up to £10,000",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "individuals",
+     "field": "dividend income",
+     "oldQuote": "Pay tax on up to £10,000 in dividends",
+     "newQuote": "Report tax on dividend income up to £10,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.562
+ },
+ {
+  "id": "P1098",
+  "kind": "structural_other",
+  "old": "Tax on dividends: If you do not usually send a tax return, you need to register by 5 October following the tax year you had the income.",
+  "next": "Tax on dividends: If you do not usually send a tax return, you must tell HMRC that you need to complete a tax return by 5 October after the end of the tax year (5 April) in which you received the income.",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "document",
+     "scope": "tax",
+     "field": "registration",
+     "oldQuote": "You need to register by 5 October following the tax year you had the income.",
+     "newQuote": "You must tell HMRC that you need to complete a tax return by 5 October after the end of the tax year (5 April) in which you received the income.",
+     "oldValue": "5 October following the tax year",
+     "newValue": "5 October after the end of the tax year"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "source"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 11.523
+ },
+ {
+  "id": "P1109",
+  "kind": "amount_other",
+  "old": "Tax on your private pension contributions: £40,000 a year - check your ‘annual allowance’",
+  "next": "Tax on your private pension contributions: £60,000 a year - check your ‘annual allowance’",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "annual allowance",
+     "field": "annual allowance",
+     "oldQuote": "£40,000 a year",
+     "newQuote": "£60,000 a year",
+     "oldValue": "£40,000",
+     "newValue": "£60,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 8.207
+ },
+ {
+  "id": "C000",
+  "kind": "control_unchanged",
+  "old": "Driving test costs: You only need to take 2 of the tests in some cases.",
+  "next": "Driving test costs: You only need to take 2 of the tests in some cases.",
+  "proposals": [],
+  "error": null,
+  "seconds": 6.467
+ },
+ {
+  "id": "C001",
+  "kind": "control_unchanged",
+  "old": "Holiday entitlement: Most workers who work a 5-day week must receive at least 28 days’ paid annual leave a year.",
+  "next": "Holiday entitlement: Most workers who work a 5-day week must receive at least 28 days’ paid annual leave a year.",
+  "proposals": [],
+  "error": null,
+  "seconds": 17.935
+ },
+ {
+  "id": "C002",
+  "kind": "control_unchanged",
+  "old": "Applying for probate: You need to apply to get probate.",
+  "next": "Applying for probate: You need to apply to get probate.",
+  "proposals": [],
+  "error": null,
+  "seconds": 4.253
+ },
+ {
+  "id": "C003",
+  "kind": "control_unchanged",
+  "old": "Check if you can become a British citizen: To apply as the spouse or civil partner of a British citizen you must have lived in the UK for the last 3 years.",
+  "next": "Check if you can become a British citizen: To apply as the spouse or civil partner of a British citizen you must have lived in the UK for the last 3 years.",
+  "proposals": [],
+  "error": null,
+  "seconds": 7.988
+ },
+ {
+  "id": "C004",
+  "kind": "control_unchanged",
+  "old": "Stamp Duty Land Tax: You must pay Stamp Duty Land Tax ( SDLT ) if you buy a property or land over a certain price in England and Northern Ireland.",
+  "next": "Stamp Duty Land Tax: You must pay Stamp Duty Land Tax ( SDLT ) if you buy a property or land over a certain price in England and Northern Ireland.",
+  "proposals": [],
+  "error": null,
+  "seconds": 19.545
+ },
+ {
+  "id": "C005",
+  "kind": "control_unchanged",
+  "old": "Vehicle tax rates: You need to pay tax when the vehicle is first registered, this covers the vehicle for 12 months.",
+  "next": "Vehicle tax rates: You need to pay tax when the vehicle is first registered, this covers the vehicle for 12 months.",
+  "proposals": [],
+  "error": null,
+  "seconds": 5.958
+ },
+ {
+  "id": "C006",
+  "kind": "control_unchanged",
+  "old": "Shared Parental Leave and Pay: You need to share the pay and leave in the first year after your child is born or placed with your family.",
+  "next": "Shared Parental Leave and Pay: You need to share the pay and leave in the first year after your child is born or placed with your family.",
+  "proposals": [],
+  "error": null,
+  "seconds": 18.469
+ },
+ {
+  "id": "C007",
+  "kind": "control_unchanged",
+  "old": "Register a birth: You should do this at the local register office for the area where the baby was born or at the hospital before the mother leaves.",
+  "next": "Register a birth: You should do this at the local register office for the area where the baby was born or at the hospital before the mother leaves.",
+  "proposals": [],
+  "error": null,
+  "seconds": 14.815
+ },
+ {
+  "id": "C008",
+  "kind": "control_unchanged",
+  "old": "Renew your driving licence: You must renew a photocard licence every 10 years - you’ll receive a reminder before your current licence ends.",
+  "next": "Renew your driving licence: You must renew a photocard licence every 10 years - you’ll receive a reminder before your current licence ends.",
+  "proposals": [],
+  "error": null,
+  "seconds": 8.88
+ },
+ {
+  "id": "C009",
+  "kind": "control_unchanged",
+  "old": "Stamp Duty Land Tax: £150,000 for non-residential land and properties",
+  "next": "Stamp Duty Land Tax: £150,000 for non-residential land and properties",
+  "proposals": [
+   {
+    "proposal": {
+     "kind": "fee",
+     "scope": "land",
+     "field": "value",
+     "oldQuote": "£150,000",
+     "newQuote": "£150,000",
+     "oldValue": "£150,000",
+     "newValue": "£150,000"
+    },
+    "verdict": {
+     "accepted": false,
+     "reason": "interpretation"
+    }
+   }
+  ],
+  "error": null,
+  "seconds": 7.797
+ }
+]

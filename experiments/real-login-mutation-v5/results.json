@@ -1,6 +1,6 @@
 {
   "scope": "Development-exposed synthetic changes to public Login.gov help sentences. General help prose often falls outside supported document and duration scope.",
-  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "productFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
   "hashes": {
     "corpus.json": "8de2cb7e0141e5076d3616c62d96d48b032e5979b55ac56e965319443cdd04af",
     "PLAN.md": "42441bcaa1cf9d6cdefbecb1cf0e6c5779ee886fdc2a5000b1f66c1bfdb4b018",

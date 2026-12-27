@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rulelight · Notice review</title><link rel="stylesheet" href="./style.css"></head>
+<body><header><div class="header-inner"><div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M7 7h13l8 8v14H7z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M20 7v8h8M10 20h15M10 24h9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 18 5-3v6z" fill="#d4ef8c"/></svg></span><strong>Rulelight</strong><span class="tag">Notice review</span></div><span class="privacy"><i></i> Local workspace</span></div></header>
+<main><section class="intro"><div class="intro-copy"><p class="eyebrow"><span class="signal"></span> PUBLIC SERVICE / REVIEW DESK</p><h1>See what changed.<br><span>Trace the evidence.</span></h1><p>Compare service notices, inspect the original wording and record a human review before publishing.</p></div>
+<div class="hero-illustration" aria-hidden="true">
+<svg viewBox="0 0 520 286" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <pattern id="hero-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#86aaa0" stroke-opacity=".19" stroke-width="1"/></pattern>
+  <linearGradient id="paper-back" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#31594f"/><stop offset="1" stop-color="#193a34"/></linearGradient>
+  <linearGradient id="paper-front" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#477568"/><stop offset="1" stop-color="#244b40"/></linearGradient>
+  <linearGradient id="beam" x1="0" x2="1"><stop stop-color="#d4ef8c" stop-opacity="0"/><stop offset=".55" stop-color="#d4ef8c" stop-opacity=".36"/><stop offset="1" stop-color="#d4ef8c" stop-opacity="0"/></linearGradient>
+ </defs>
+ <rect width="520" height="286" fill="url(#hero-grid)"/>
+ <path d="M18 34h32m-16-16v32M468 239h32m-16-16v32" stroke="#9bc4b1" stroke-opacity=".6" fill="none"/>
+ <g transform="translate(52 28) rotate(-7 155 106)">
+  <rect x="3" y="6" width="301" height="206" rx="9" fill="#102c25" opacity=".5"/>
+  <rect width="301" height="206" rx="9" fill="url(#paper-back)" stroke="#81ab98" stroke-width="1.2"/>
+  <text x="20" y="29" fill="#c4ddcc" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="2">PREVIOUS</text>
+  <path d="M20 43h260M20 63h145M20 76h236M20 89h194M20 136h220M20 149h177M20 162h234M20 175h120" stroke="#9abaaa" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+  <rect x="15" y="101" width="247" height="22" rx="4" fill="#aac5ad" fill-opacity=".22" stroke="#a6c8ae" stroke-opacity=".6"/>
+  <path d="M22 112h194" stroke="#c3d9c6" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <path d="M38 147 456 98 475 133 43 179z" fill="url(#beam)"/>
+ <g transform="translate(184 66) rotate(5 145 100)">
+  <rect x="4" y="7" width="285" height="193" rx="9" fill="#102a22" opacity=".6"/>
+  <rect width="285" height="193" rx="9" fill="url(#paper-front)" stroke="#a4c7ad" stroke-width="1.4"/>
+  <text x="19" y="27" fill="#e1efd9" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="2">PROPOSED</text>
+  <path d="M19 40h248M19 56h139M19 69h222M19 82h181M19 126h218M19 139h163M19 152h227M19 165h114" stroke="#b5cfba" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+  <rect x="13" y="92" width="258" height="24" rx="4" fill="#d4ef8c"/>
+  <path d="M22 104h177" stroke="#294c32" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m243 103 4 4 8-9" fill="none" stroke="#294c32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M312 235v17H163" stroke="#b8dc91" stroke-width="1.3" fill="none"/>
+ <circle cx="312" cy="235" r="3" fill="#d4ef8c"/>
+ <text x="43" y="268" fill="#c6e598" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="1.7">SOURCE EVIDENCE</text>
+</svg></div></section>
+<section class="workspace"><div class="sectionhead"><div><p class="eyebrow">01 / INPUT</p><h2>Compare notices</h2></div><label>Example <select id="sample"><option value="renewal">Housing renewal</option><option value="publicGrant">California grant deadline</option><option value="registration">Registration window extension</option><option value="lists">Document lists</option><option value="choices">Document choices</option><option value="logic">Document logic preview</option><option value="fees">Fee schedule</option><option value="channels">Application channels</option><option value="schedule">Multi-channel fee evidence</option><option value="changeTable">Published change table</option><option value="conflict">Library conflict</option><option value="checklist">Checklist contradiction</option><option value="terminology">Changed terminology</option><option value="policy">Evidence options awaiting review</option><option value="prose">Review ordinary prose</option><option value="qualified">Qualified requirement</option><option value="stable">Unchanged notice</option></select></label></div>
+<p id="sample-source" class="hint" hidden></p><div id="section-picker"></div>
+<details class="change-table-input"><summary>Compare one published fee-change table</summary><p>Paste a table with Current fee and Fee from date columns. Loading replaces both notice editors.</p><label>Fee-change table<textarea id="change-table" rows="4" maxlength="16000" placeholder="Fees category | Current fee | Fee from 8 October 2026"></textarea></label><button id="load-change-table" type="button" class="secondary">Load table into both notices</button></details><div class="editors"><div><label>Previous notice<textarea id="old" spellcheck="false"></textarea></label><label class="file-load">Load previous .txt or .html<input id="old-file" type="file" accept=".txt,.html,.htm,text/plain,text/html"></label></div><div><label>Proposed notice<textarea id="next" spellcheck="false"></textarea></label><label class="file-load">Load proposed .txt or .html<input id="next-file" type="file" accept=".txt,.html,.htm,text/plain,text/html"></label></div></div>
+<div id="section-status" aria-live="polite"></div>
+<details class="manual-editor"><summary>Record public source references (optional)</summary>
+<p class="hint">Record the public page and publication date for each notice. References are supplied by you and are not fetched or verified. Editing a notice clears its reference.</p>
+<div class="editors"><div><label>Previous source URL<input id="old-source-url" type="url" maxlength="2048" placeholder="https://"></label><label>Previous publication date<input id="old-source-date" type="date"></label></div>
+<div><label>Proposed source URL<input id="next-source-url" type="url" maxlength="2048" placeholder="https://"></label><label>Proposed publication date<input id="next-source-date" type="date"></label></div></div></details>
+<label class="file-load">Restore saved review .json<input id="restore-file" type="file" accept=".json,application/json"></label>
+<p id="file-status" class="hint" role="status" aria-live="polite"></p>
+<details class="manual-editor"><summary>Currency for ambiguous dollar signs</summary><p class="hint">Set a currency only after checking the original notice. An unassigned dollar sign stays for review.</p><div class="controls"><label>Previous notice <select id="old-currency"><option value="">Unspecified</option><option>USD</option><option>CAD</option><option>AUD</option><option>NZD</option><option>SGD</option><option>HKD</option></select></label><label>Proposed notice <select id="next-currency"><option value="">Unspecified</option><option>USD</option><option>CAD</option><option>AUD</option><option>NZD</option><option>SGD</option><option>HKD</option></select></label></div></details>
+<div class="controls"><label>Analysis mode <select id="mode"><option value="hybrid">Offline AI · trained classifier</option><option value="rules">Offline structured rules</option><option value="local-ai">Local AI · Ollama</option><option value="llama">Local AI · llama.cpp</option></select></label><label id="modelwrap" hidden>Local Ollama model <input id="model" value="qwen2.5:3b"></label><button id="analyze">Analyze notices →</button></div>
+<p id="modehint" class="hint">Offline AI combines a trained text classifier with source rules. Structured mode recognizes explicit requirements and fees. Experimental local AI requires a running Ollama model and checks its proposals against the same source rules.</p>
+</section>
+<section class="workspace"><div class="sectionhead"><div><p class="eyebrow">02 / EVIDENCE</p><h2>Review findings</h2></div><div class="export-actions"><button id="report" class="secondary" disabled>Download report</button> <button id="export" class="secondary" disabled>Export review</button></div></div>
+<p id="status" role="status" aria-live="polite">Choose an example or edit the notices, then analyze.</p><div id="findings"></div></section>
+<footer>Rulelight is a review aid. Findings can be incomplete. Verify source scope and exceptions before acting.</footer></main>
+<script type="module" src="./app.mjs"></script></body></html>
+

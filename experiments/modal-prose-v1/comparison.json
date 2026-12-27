@@ -4,9 +4,9 @@
     {
       "name": "real-sentence-mutation-v1",
       "beforeSha256": "5426d9cfc7953d6de7c80bca21aa0aa4f2a4c6620a4c69eb56add87fdc0f133d",
-      "afterSha256": "d809d3e53a13c0461f79c9458a420103f83c228b878531c2b64ebd3438741265",
+      "afterSha256": "b643cc6160b50dfc4a1f202703660bf5da52c29eed95b38da0260c03610b4346",
       "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
-      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "afterFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "before": {
         "rules": {
           "detected": 0,
@@ -47,9 +47,9 @@
     {
       "name": "real-sentence-mutation-v2",
       "beforeSha256": "4949394515d08230ac99225d36a54f8efbd2237ffef3d2eed3b158e8ee04f5fc",
-      "afterSha256": "bbbc0dc06cf9baf26a2ec55fc8fbe46bca8ccb6c5ae70c33f77518c0223b49f2",
+      "afterSha256": "cd3b82f0e9f8da41d2493bd3810ffda49208a2e8060ea83a6a3c0ed19909f559",
       "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
-      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "afterFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "before": {
         "rules": {
           "detected": 1,
@@ -90,9 +90,9 @@
     {
       "name": "real-sentence-mutation-v3",
       "beforeSha256": "e16223e2eeb147ee3a337e51ea2e859d3b8481e07fe25c914e9da4ff55b9789e",
-      "afterSha256": "ceaac5efa015d3b5cbbd6532957cbcacddac6ecc7dfd0e1085d1340a0c7e1758",
+      "afterSha256": "d096da3ffd1119479202c8bfe1b32e5e79f449f8e214436a56fedcaa077bf6cc",
       "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
-      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "afterFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "before": {
         "rules": {
           "detected": 0,
@@ -133,9 +133,9 @@
     {
       "name": "real-guidance-mutation-v4",
       "beforeSha256": "3ba24ebd702feb7a963772c05950e054a0ec59e5ad8f91657c729081cbfbcbb0",
-      "afterSha256": "da18d5850d5c1e4ce4570948e54186142be5443048ec1306ab1b833c746c9ea3",
+      "afterSha256": "535481d4ddb1bcff535913192ef0cc84efbb2af76b2ab4aa55a8c2fd3bcf3f22",
       "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
-      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "afterFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "before": {
         "rules": {
           "detected": 0,
@@ -176,9 +176,9 @@
     {
       "name": "real-login-mutation-v5",
       "beforeSha256": "966e3d25683ddcedfa94f37babad9fb820d5dce34ed6d4748c7759aa9468a11e",
-      "afterSha256": "4fa83ef2df10169720fef8f65fa4afb0bd19daa0be4ca96171b4ee7c143cd686",
+      "afterSha256": "03ab85bc3ae98a4ddcd648096ae908a49066ffd5b17ee81ce61dc366fa335f26",
       "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
-      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "afterFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "before": {
         "rules": {
           "detected": 0,
@@ -219,9 +219,9 @@
     {
       "name": "section508-mutation-v6",
       "beforeSha256": "5a7fdef3d19a9936bc8b5eb5721120dcdb1ad71836de2ac0a0bef8bfe0453a07",
-      "afterSha256": "bd100624d5cf9e02383e1277dc61c2f37321b4845e6036d32e06752fa057c007",
+      "afterSha256": "f4ee7521bb4cb6aaaabbf2844278c306a2c0e357d4a3db16d5516aa2a1b29f3c",
       "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
-      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "afterFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "before": {
         "rules": {
           "detected": 0,
@@ -262,9 +262,9 @@
     {
       "name": "uswds-mutation-v7",
       "beforeSha256": "be7f5c4c64fc6c9d2bdebab93d91566e94e0e7b892e259305ac7ec32a37045f0",
-      "afterSha256": "b2fb898c7cdecd8bb788cff26ef3522751833189769e9c9f3753fdaef6a4c76c",
+      "afterSha256": "e75b2ea81c7264e54536658c9038026cf390d263c5c4ec5d879588e28f4ecc32",
       "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
-      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "afterFingerprint": "a4db0b089ec9286f685cbebd756db446a21344641dfa6bfd6fd660abfe0e6009",
       "before": {
         "rules": {
           "detected": 0,

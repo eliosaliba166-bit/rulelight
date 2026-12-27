@@ -1,0 +1,37 @@
+{
+  "name": "Held-out real GOV.UK sentence set v2",
+  "scoredBy": "independent reviewer (an AI, not the builder), on the final build of 2026-12-27 10:59 (product fingerprint 9c00799796)",
+  "frozen": "sha256 hashes in claude-brief/blind-real-v2-HASHES.txt; contents withheld from the builder until after scoring",
+  "labels": "AI-labelled by the collector; no human or expert check; sentences from older archived captures (2019-2021) of GOV.UK pages versus current text; pages chosen by the AI",
+  "pairLevel": {
+    "pairs": 66,
+    "substantiveChanges": 28,
+    "substantiveSurfaced": 28,
+    "substantiveStructuredFindings": 6,
+    "unchangedControls": 30,
+    "unchangedControlsSurfaced": 0,
+    "unchangedControlsStructured": 0,
+    "editorialRewordings": 8,
+    "editorialSurfaced": 8,
+    "editorialStructured": 2
+  },
+  "noticeLevel": {
+    "notices": 8,
+    "sentencesPerNotice": 12,
+    "changedPerNotice": 3,
+    "changedSurfaced": "24/24",
+    "unchangedSurfaced": "0/72"
+  },
+  "baselineBeforeWaves": {
+    "substantiveSurfaced": "28/28",
+    "structured": "0/28",
+    "unchangedControlsSurfaced": "30/30",
+    "noticeLevelUnchangedSurfaced": "72/72"
+  },
+  "caveats": [
+    "Only about four of the 28 changes are in the grammar Rulelight interprets (fee, modal, date, threshold); most are tax or benefit rates and context-dependent text.",
+    "Surfacing finds changed statements; it does not interpret them.",
+    "Selection bias: pages chosen by the reviewer; pairing by token overlap, not by Rulelight.",
+    "Unseen-wording check by the reviewer (not part of the held-out set): 9 of 15 new fee wordings found, controls and refusals correct, one duplicate finding for a second service."
+  ]
+}

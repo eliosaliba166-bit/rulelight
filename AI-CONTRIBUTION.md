@@ -29,8 +29,8 @@ Rulelight combines deterministic extraction with a trained passage ranker and re
 | Typed slots, slots-dev-v1 | 8/15 in-scope structured; 15/15 structured or surfaced; controls 0/40; wording-only 1/32 structured | development-exposed AI-labelled GOV.UK data; not independently adjudicated. |
 | AI numeric verifier, ai-verifier-v3 | 5/20 accepted proposals correct; 15 wrong accepts | Development-exposed replay; 0/112 detected and no measured gain. |
 | blind-real-v1 baseline on previous build | 0/49 structured | AI-labelled real GOV.UK sentences; development data from now on. No human adjudication. |
-| Held-out real GOV.UK set scored by an independent reviewer | Result pending | No score is available; do not infer a number from development results. |
+| Held-out real GOV.UK set scored by an independent reviewer | Surfaced 28/28 substantive changes; 0/30 unchanged controls surfaced; structured findings 6/28; notice level changed 24/24 and unchanged 0/72 | AI-labelled, no human check; mostly tax and benefit rates outside the interpreted grammar. |
 | Blind real-notice evaluation | No score for this build | Independent labels and scoring are still needed. |
 | Editor outcomes | None collected | No measured time savings or user benefit. |
 
-The two GOV.UK development runs use AI-labelled exposed data without independent adjudication. The held-out real GOV.UK result is pending. No user outcomes have been measured. AI coding assistance was used during development; see [build chronology](BUILD-CHRONOLOGY.md) for the recorded account.
+The development runs use AI-labelled exposed data without independent adjudication. The held-out set is also AI-labelled with no human or expert check; most substantive changes are tax or benefit rates outside the interpreted grammar. Surfacing is not interpretation. Selection was reviewer-biased, and pairing used token overlap rather than Rulelight. The separate unseen-wording check found 9 of 15 new fee wordings. No editor outcomes measured. AI coding assistance was used during development; see [build chronology](BUILD-CHRONOLOGY.md) for the recorded account.

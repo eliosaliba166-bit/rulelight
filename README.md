@@ -29,6 +29,6 @@ snapshot of the full development workspace.
 | slots-dev-v1 | 8/15 structured; 15/15 structured or surfaced |
 | ai-verifier-v3 | 5/20 accepted fee-kind proposals correct; 15 wrong; no measured gain |
 | blind-real-v1 baseline, previous build | 0/49 structured; AI-labelled real GOV.UK sentences, development data from now on |
-| Held-out real GOV.UK set, independent reviewer | Result pending |
+| Held-out real GOV.UK set, independent reviewer | Surfaced 28/28 substantive changes; 0/30 unchanged controls surfaced; structured findings 6/28; notice level changed 24/24 and unchanged 0/72 |
 | Editor outcomes | None collected; no user outcomes measured |
 <!-- EVIDENCE:END -->

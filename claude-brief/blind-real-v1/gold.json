@@ -1,0 +1,607 @@
+{
+ "P0000": {
+  "kind": "numeric_other",
+  "page": "passport-fees",
+  "archive_ts": "20230103131742"
+ },
+ "P0001": {
+  "kind": "numeric_other",
+  "page": "passport-fees",
+  "archive_ts": "20230103131742"
+ },
+ "P0005": {
+  "kind": "wording_only",
+  "page": "vehicle-tax-rate-tables",
+  "archive_ts": "20230111172936"
+ },
+ "P0008": {
+  "kind": "wording_only",
+  "page": "renew-driving-licence",
+  "archive_ts": "20230104145100"
+ },
+ "P0013": {
+  "kind": "date",
+  "page": "income-tax-rates",
+  "archive_ts": "20230101164502"
+ },
+ "P0017": {
+  "kind": "threshold",
+  "page": "national-minimum-wage-rates",
+  "archive_ts": "20230101173718"
+ },
+ "P0018": {
+  "kind": "amount_other",
+  "page": "national-minimum-wage-rates",
+  "archive_ts": "20230101173718"
+ },
+ "P0019": {
+  "kind": "amount_other",
+  "page": "national-minimum-wage-rates",
+  "archive_ts": "20230101173718"
+ },
+ "P0023": {
+  "kind": "wording_only",
+  "page": "child-benefit",
+  "archive_ts": "20230101173348"
+ },
+ "P0027": {
+  "kind": "wording_only",
+  "page": "register-birth",
+  "archive_ts": "20230202212601"
+ },
+ "P0031": {
+  "kind": "amount_other",
+  "page": "statutory-sick-pay",
+  "archive_ts": "20230101122949"
+ },
+ "P0037": {
+  "kind": "amount_other",
+  "page": "carers-allowance",
+  "archive_ts": "20230103105409"
+ },
+ "P0038": {
+  "kind": "wording_only",
+  "page": "carers-allowance",
+  "archive_ts": "20230103105409"
+ },
+ "P0042": {
+  "kind": "amount_other",
+  "page": "attendance-allowance",
+  "archive_ts": "20230102150638"
+ },
+ "P0043": {
+  "kind": "structural_other",
+  "page": "pip",
+  "archive_ts": "20230103053811"
+ },
+ "P0048": {
+  "kind": "amount_other",
+  "page": "state-pension",
+  "archive_ts": "20230103150317"
+ },
+ "P0049": {
+  "kind": "wording_only",
+  "page": "winter-fuel-payment",
+  "archive_ts": "20230101122815"
+ },
+ "P0051": {
+  "kind": "wording_only",
+  "page": "student-finance",
+  "archive_ts": "20230101231205"
+ },
+ "P0054": {
+  "kind": "exception_removed",
+  "page": "repaying-your-student-loan",
+  "archive_ts": "20230119172401"
+ },
+ "P0055": {
+  "kind": "wording_only",
+  "page": "repaying-your-student-loan",
+  "archive_ts": "20230119172401"
+ },
+ "P0056": {
+  "kind": "wording_only",
+  "page": "repaying-your-student-loan",
+  "archive_ts": "20230119172401"
+ },
+ "P0057": {
+  "kind": "date",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "P0058": {
+  "kind": "amount_other",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "P0059": {
+  "kind": "amount_other",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "P0060": {
+  "kind": "amount_other",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "P0061": {
+  "kind": "date",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "P0062": {
+  "kind": "amount_other",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "P0063": {
+  "kind": "amount_other",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "P0067": {
+  "kind": "exception_removed",
+  "page": "capital-gains-tax",
+  "archive_ts": "20230101164456"
+ },
+ "P0069": {
+  "kind": "amount_other",
+  "page": "stamp-duty-land-tax",
+  "archive_ts": "20230107013713"
+ },
+ "P0070": {
+  "kind": "amount_other",
+  "page": "stamp-duty-land-tax",
+  "archive_ts": "20230107013713"
+ },
+ "P0074": {
+  "kind": "wording_only",
+  "page": "legal-aid",
+  "archive_ts": "20230101164608"
+ },
+ "P0076": {
+  "kind": "structural_other",
+  "page": "applying-for-probate",
+  "archive_ts": "20230101170653"
+ },
+ "P0080": {
+  "kind": "wording_only",
+  "page": "power-of-attorney",
+  "archive_ts": "20230106173555"
+ },
+ "P0081": {
+  "kind": "fee",
+  "page": "power-of-attorney",
+  "archive_ts": "20230106173555"
+ },
+ "P1000": {
+  "kind": "fee",
+  "page": "renew-adult-passport",
+  "archive_ts": "20210118083729"
+ },
+ "P1001": {
+  "kind": "wording_only",
+  "page": "renew-adult-passport",
+  "archive_ts": "20210118083729"
+ },
+ "P1009": {
+  "kind": "wording_only",
+  "page": "employment-support-allowance",
+  "archive_ts": "20210101051918"
+ },
+ "P1011": {
+  "kind": "wording_only",
+  "page": "housing-benefit",
+  "archive_ts": "20210124112409"
+ },
+ "P1020": {
+  "kind": "amount_other",
+  "page": "funeral-payments",
+  "archive_ts": "20210113132917"
+ },
+ "P1024": {
+  "kind": "structural_other",
+  "page": "bereavement-support-payment",
+  "archive_ts": "20210126145937"
+ },
+ "P1025": {
+  "kind": "modal",
+  "page": "bereavement-support-payment",
+  "archive_ts": "20210126145937"
+ },
+ "P1026": {
+  "kind": "wording_only",
+  "page": "bereavement-support-payment",
+  "archive_ts": "20210126145937"
+ },
+ "P1027": {
+  "kind": "wording_only",
+  "page": "bereavement-support-payment",
+  "archive_ts": "20210126145937"
+ },
+ "P1028": {
+  "kind": "wording_only",
+  "page": "bereavement-support-payment",
+  "archive_ts": "20210126145937"
+ },
+ "P1029": {
+  "kind": "wording_only",
+  "page": "bereavement-support-payment",
+  "archive_ts": "20210126145937"
+ },
+ "P1030": {
+  "kind": "amount_other",
+  "page": "guardians-allowance",
+  "archive_ts": "20210115210946"
+ },
+ "P1034": {
+  "kind": "structural_other",
+  "page": "shared-parental-leave-and-pay",
+  "archive_ts": "20210123143859"
+ },
+ "P1041": {
+  "kind": "wording_only",
+  "page": "standard-visitor",
+  "archive_ts": "20211006093324"
+ },
+ "P1042": {
+  "kind": "structural_other",
+  "page": "standard-visitor",
+  "archive_ts": "20211006093324"
+ },
+ "P1043": {
+  "kind": "structural_other",
+  "page": "standard-visitor",
+  "archive_ts": "20211006093324"
+ },
+ "P1048": {
+  "kind": "structural_other",
+  "page": "skilled-worker-visa",
+  "archive_ts": "20210101210112"
+ },
+ "P1053": {
+  "kind": "structural_other",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1054": {
+  "kind": "structural_other",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1055": {
+  "kind": "wording_only",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1056": {
+  "kind": "wording_only",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1057": {
+  "kind": "fee",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1058": {
+  "kind": "fee",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1059": {
+  "kind": "wording_only",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1060": {
+  "kind": "wording_only",
+  "page": "student-visa",
+  "archive_ts": "20210101085250"
+ },
+ "P1065": {
+  "kind": "structural_other",
+  "page": "british-citizenship",
+  "archive_ts": "20210111115005"
+ },
+ "P1066": {
+  "kind": "wording_only",
+  "page": "british-citizenship",
+  "archive_ts": "20210111115005"
+ },
+ "P1070": {
+  "kind": "modal",
+  "page": "life-in-the-uk-test",
+  "archive_ts": "20210115135502"
+ },
+ "P1071": {
+  "kind": "wording_only",
+  "page": "life-in-the-uk-test",
+  "archive_ts": "20210115135502"
+ },
+ "P1072": {
+  "kind": "wording_only",
+  "page": "life-in-the-uk-test",
+  "archive_ts": "20210115135502"
+ },
+ "P1076": {
+  "kind": "modal",
+  "page": "healthcare-immigration-application",
+  "archive_ts": "20210103200801"
+ },
+ "P1080": {
+  "kind": "modal",
+  "page": "marriages-civil-partnerships",
+  "archive_ts": "20210113143149"
+ },
+ "P1084": {
+  "kind": "fee",
+  "page": "get-a-divorce",
+  "archive_ts": "20210925112727"
+ },
+ "P1085": {
+  "kind": "wording_only",
+  "page": "get-a-divorce",
+  "archive_ts": "20210925112727"
+ },
+ "P1089": {
+  "kind": "wording_only",
+  "page": "change-name-deed-poll",
+  "archive_ts": "20210105073248"
+ },
+ "P1092": {
+  "kind": "amount_other",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "P1093": {
+  "kind": "amount_other",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "P1094": {
+  "kind": "amount_other",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "P1095": {
+  "kind": "amount_other",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "P1096": {
+  "kind": "structural_other",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "P1097": {
+  "kind": "wording_only",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "P1098": {
+  "kind": "structural_other",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "P1103": {
+  "kind": "wording_only",
+  "page": "self-assessment-tax-returns",
+  "archive_ts": "20210106204931"
+ },
+ "P1104": {
+  "kind": "wording_only",
+  "page": "self-assessment-tax-returns",
+  "archive_ts": "20210106204931"
+ },
+ "P1108": {
+  "kind": "wording_only",
+  "page": "tax-on-your-private-pension",
+  "archive_ts": "20210123140109"
+ },
+ "P1109": {
+  "kind": "amount_other",
+  "page": "tax-on-your-private-pension",
+  "archive_ts": "20210123140109"
+ },
+ "C000": {
+  "kind": "control_unchanged",
+  "page": "driving-test-cost",
+  "archive_ts": "20210223102725"
+ },
+ "C001": {
+  "kind": "control_unchanged",
+  "page": "holiday-entitlement-rights",
+  "archive_ts": "20210102083650"
+ },
+ "C002": {
+  "kind": "control_unchanged",
+  "page": "applying-for-probate",
+  "archive_ts": "20230101170653"
+ },
+ "C003": {
+  "kind": "control_unchanged",
+  "page": "british-citizenship",
+  "archive_ts": "20210111115005"
+ },
+ "C004": {
+  "kind": "control_unchanged",
+  "page": "stamp-duty-land-tax",
+  "archive_ts": "20230107013713"
+ },
+ "C005": {
+  "kind": "control_unchanged",
+  "page": "vehicle-tax-rate-tables",
+  "archive_ts": "20230111172936"
+ },
+ "C006": {
+  "kind": "control_unchanged",
+  "page": "shared-parental-leave-and-pay",
+  "archive_ts": "20210123143859"
+ },
+ "C007": {
+  "kind": "control_unchanged",
+  "page": "register-birth",
+  "archive_ts": "20230202212601"
+ },
+ "C008": {
+  "kind": "control_unchanged",
+  "page": "renew-driving-licence",
+  "archive_ts": "20230104145100"
+ },
+ "C009": {
+  "kind": "control_unchanged",
+  "page": "stamp-duty-land-tax",
+  "archive_ts": "20230107013713"
+ },
+ "C010": {
+  "kind": "control_unchanged",
+  "page": "capital-gains-tax",
+  "archive_ts": "20230101164456"
+ },
+ "C011": {
+  "kind": "control_unchanged",
+  "page": "renew-driving-licence",
+  "archive_ts": "20230104145100"
+ },
+ "C012": {
+  "kind": "control_unchanged",
+  "page": "income-tax-rates",
+  "archive_ts": "20230101164502"
+ },
+ "C013": {
+  "kind": "control_unchanged",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "C014": {
+  "kind": "control_unchanged",
+  "page": "marriages-civil-partnerships",
+  "archive_ts": "20210113143149"
+ },
+ "C015": {
+  "kind": "control_unchanged",
+  "page": "tax-on-dividends",
+  "archive_ts": "20210119071600"
+ },
+ "C016": {
+  "kind": "control_unchanged",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "C017": {
+  "kind": "control_unchanged",
+  "page": "winter-fuel-payment",
+  "archive_ts": "20230101122815"
+ },
+ "C018": {
+  "kind": "control_unchanged",
+  "page": "applying-for-probate",
+  "archive_ts": "20230101170653"
+ },
+ "C019": {
+  "kind": "control_unchanged",
+  "page": "skilled-worker-visa",
+  "archive_ts": "20210101210112"
+ },
+ "C020": {
+  "kind": "control_unchanged",
+  "page": "funeral-payments",
+  "archive_ts": "20210113132917"
+ },
+ "C021": {
+  "kind": "control_unchanged",
+  "page": "standard-visitor",
+  "archive_ts": "20211006093324"
+ },
+ "C022": {
+  "kind": "control_unchanged",
+  "page": "passport-fees",
+  "archive_ts": "20230103131742"
+ },
+ "C023": {
+  "kind": "control_unchanged",
+  "page": "renew-driving-licence",
+  "archive_ts": "20230104145100"
+ },
+ "C024": {
+  "kind": "control_unchanged",
+  "page": "healthcare-immigration-application",
+  "archive_ts": "20210103200801"
+ },
+ "C025": {
+  "kind": "control_unchanged",
+  "page": "holiday-entitlement-rights",
+  "archive_ts": "20210102083650"
+ },
+ "C026": {
+  "kind": "control_unchanged",
+  "page": "change-name-deed-poll",
+  "archive_ts": "20210105073248"
+ },
+ "C027": {
+  "kind": "control_unchanged",
+  "page": "budgeting-help-benefits",
+  "archive_ts": "20210124110526"
+ },
+ "C028": {
+  "kind": "control_unchanged",
+  "page": "register-birth",
+  "archive_ts": "20230202212601"
+ },
+ "C029": {
+  "kind": "control_unchanged",
+  "page": "self-assessment-tax-returns",
+  "archive_ts": "20210106204931"
+ },
+ "C030": {
+  "kind": "control_unchanged",
+  "page": "skilled-worker-visa",
+  "archive_ts": "20210101210112"
+ },
+ "C031": {
+  "kind": "control_unchanged",
+  "page": "driving-test-cost",
+  "archive_ts": "20210223102725"
+ },
+ "C032": {
+  "kind": "control_unchanged",
+  "page": "sure-start-maternity-grant",
+  "archive_ts": "20210124051222"
+ },
+ "C033": {
+  "kind": "control_unchanged",
+  "page": "adoption-pay-leave",
+  "archive_ts": "20210106193344"
+ },
+ "C034": {
+  "kind": "control_unchanged",
+  "page": "applying-for-probate",
+  "archive_ts": "20230101170653"
+ },
+ "C035": {
+  "kind": "control_unchanged",
+  "page": "income-tax-rates",
+  "archive_ts": "20230101164502"
+ },
+ "C036": {
+  "kind": "control_unchanged",
+  "page": "healthcare-immigration-application",
+  "archive_ts": "20210103200801"
+ },
+ "C037": {
+  "kind": "control_unchanged",
+  "page": "national-insurance-rates-letters",
+  "archive_ts": "20230113181950"
+ },
+ "C038": {
+  "kind": "control_unchanged",
+  "page": "guardians-allowance",
+  "archive_ts": "20210115210946"
+ },
+ "C039": {
+  "kind": "control_unchanged",
+  "page": "power-of-attorney",
+  "archive_ts": "20230106173555"
+ }
+}

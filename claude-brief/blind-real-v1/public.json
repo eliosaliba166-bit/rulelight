@@ -1,0 +1,728 @@
+[
+ {
+  "id": "P0000",
+  "title": "Passport fees",
+  "old": "Child (under 16) 50-page frequent traveller passport",
+  "next": "Child (under 16) 54-page frequent traveller passport"
+ },
+ {
+  "id": "P0001",
+  "title": "Passport fees",
+  "old": "You must pay a fee if you need to get a passport urgently or if you want a frequent traveller passport (50 pages instead of 34).",
+  "next": "You must pay a fee if you need to get a passport urgently or if you want a frequent traveller passport (54 pages instead of 34)."
+ },
+ {
+  "id": "P0005",
+  "title": "Vehicle tax rates",
+  "old": "Vehicles with a list price of more than £40,000",
+  "next": "a car or motorhome with a list price of more than £40,000"
+ },
+ {
+  "id": "P0008",
+  "title": "Renew your driving licence",
+  "old": "You cannot apply online if your name or title has changed.",
+  "next": "If your name or title has changed, you can only apply by post."
+ },
+ {
+  "id": "P0013",
+  "title": "Income Tax rates and Personal Allowances ",
+  "old": "The current tax year is from 6 April 2022 to 5 April 2023.",
+  "next": "The current tax year is from 6 April 2026 to 5 April 2027."
+ },
+ {
+  "id": "P0017",
+  "title": "National Minimum Wage and National Living Wage rates",
+  "old": "aged 23 to get the National Living Wage - the minimum wage will still apply for workers aged 22 and under",
+  "next": "aged 21 to get the National Living Wage - the minimum wage will still apply for workers aged 20 and under"
+ },
+ {
+  "id": "P0018",
+  "title": "National Minimum Wage and National Living Wage rates",
+  "old": "An apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £4.81.",
+  "next": "An apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £8."
+ },
+ {
+  "id": "P0019",
+  "title": "National Minimum Wage and National Living Wage rates",
+  "old": "An apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £9.18.",
+  "next": "An apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £12.71."
+ },
+ {
+  "id": "P0023",
+  "title": "Child Benefit",
+  "old": "If you choose not to get Child Benefit payments, you should still fill in and send off the claim form to get the other advantages.",
+  "next": "If you choose not to get Child Benefit payments, you should still make a claim to get the other advantages."
+ },
+ {
+  "id": "P0027",
+  "title": "Register a birth",
+  "old": "You should also take your child’s personal child health record or ‘red book’ as some registrars may ask to see it.",
+  "next": "You should take your child’s personal child health record or ‘red book’ as some registrars may ask to see it."
+ },
+ {
+  "id": "P0031",
+  "title": "Statutory Sick Pay (SSP) ",
+  "old": "You can get £99.35 per week Statutory Sick Pay ( SSP ) if you’re too ill to work.",
+  "next": "You can get up to £123.25 per week Statutory Sick Pay ( SSP ) if you’re too ill to work."
+ },
+ {
+  "id": "P0037",
+  "title": "Carer's Allowance",
+  "old": "You could get £69.70 a week if you care for someone at least 35 hours a week and they get certain benefits .",
+  "next": "You could get £86.45 a week if you care for someone at least 35 hours a week and they get certain benefits ."
+ },
+ {
+  "id": "P0038",
+  "title": "Carer's Allowance",
+  "old": "You can get more help and advice from:",
+  "next": "You can get independent help and advice from:"
+ },
+ {
+  "id": "P0042",
+  "title": "Attendance Allowance",
+  "old": "You could get £61.85 or £92.40 a week to help with personal support if you’re both:",
+  "next": "You could get £76.70 or £114.60 a week to help with personal support if both of the following apply:"
+ },
+ {
+  "id": "P0043",
+  "title": "Personal Independence Payment (PIP)",
+  "old": "If you get ADP and move from Scotland to England or Wales, you must make a new claim for PIP instead.",
+  "next": "If you move from England or Wales to Scotland, you must contact the PIP enquiry line and make a new claim for Adult Disability Payment (ADP) ."
+ },
+ {
+  "id": "P0048",
+  "title": "The basic State Pension",
+  "old": "The full basic State Pension is £141.85 per week.",
+  "next": "The full basic State Pension is £184.90 per week."
+ },
+ {
+  "id": "P0049",
+  "title": "Winter Fuel Payment",
+  "old": "If you do not get a letter but you think you’re eligible, check if you need to make a claim .",
+  "next": "If you do not get a letter but think you’re eligible, check if you need to make a claim ."
+ },
+ {
+  "id": "P0051",
+  "title": "Student finance for undergraduates",
+  "old": "If you’re under 25 and have no contact with your parents, you might be able to apply as an ‘ estranged student ’.",
+  "next": "If you’re under 25 and have no contact with your parents, you might be able to apply through UCAS as an ‘ estranged student ’."
+ },
+ {
+  "id": "P0054",
+  "title": "Repaying your student loan",
+  "old": "You do not need to pay back other student finance, for example grants and bursaries, unless you’ve been paid too much.",
+  "next": "You do not need to pay back other student finance, for example grants and bursaries."
+ },
+ {
+  "id": "P0055",
+  "title": "Repaying your student loan",
+  "old": "Keep your contact details up to date in your student loan repayment account so that you can get messages about your loan.",
+  "next": "Keep your contact details up to date in your online account so that you can get messages about your loan."
+ },
+ {
+  "id": "P0056",
+  "title": "Repaying your student loan",
+  "old": "You can make extra repayments in your online repayment account and by card, bank transfer or cheque.",
+  "next": "You can make extra repayments in your online account and by card, bank transfer or cheque."
+ },
+ {
+  "id": "P0057",
+  "title": "National Insurance rates and categories",
+  "old": "This table shows how much employers deduct from employees’ pay from 6 November 2022 to 5 April 2023.",
+  "next": "This table shows how much employers deduct from employees’ pay from 6 April 2026 to 5 April 2027."
+ },
+ {
+  "id": "P0058",
+  "title": "National Insurance rates and categories",
+  "old": "£123 to £242 (£533 to £1,048 a month)",
+  "next": "£129 to £242 (£559 to £1,048 a month)"
+ },
+ {
+  "id": "P0059",
+  "title": "National Insurance rates and categories",
+  "old": "12% (£87) on your earnings between £242.01 and £967",
+  "next": "8% (£58) on your earnings between £242.01 and £967"
+ },
+ {
+  "id": "P0060",
+  "title": "National Insurance rates and categories",
+  "old": "This means your National Insurance payment will be £87.66 for the week.",
+  "next": "This means your National Insurance payment will be £58.66 for the week."
+ },
+ {
+  "id": "P0061",
+  "title": "National Insurance rates and categories",
+  "old": "This table shows how much employers pay towards employees’ National Insurance from 6 November 2022 to 5 April 2023.",
+  "next": "This table shows how much employers pay towards employees’ National Insurance from 6 April 2026 to 5 April 2027."
+ },
+ {
+  "id": "P0062",
+  "title": "National Insurance rates and categories",
+  "old": "£175.01 to £481 (£758.01 to £2,083 a month)",
+  "next": "£96 to £481 (£417 to £2,083 a month)"
+ },
+ {
+  "id": "P0063",
+  "title": "National Insurance rates and categories",
+  "old": "The rate from 6 November 2022 to 5 April 2023 on expenses and benefits is 14.53%.",
+  "next": "The rate from 6 April 2026 to 5 April 2027 on expenses and benefits is 15%."
+ },
+ {
+  "id": "P0067",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances",
+  "old": "If you sold a UK residential property on or after 6 April 2020 and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account .",
+  "next": "If you sold a UK residential property and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account ."
+ },
+ {
+  "id": "P0069",
+  "title": "Stamp Duty Land Tax",
+  "old": "£250,000 for residential properties",
+  "next": "£125,000 for residential properties"
+ },
+ {
+  "id": "P0070",
+  "title": "Stamp Duty Land Tax",
+  "old": "£425,000 for first-time buyers buying a residential property worth £625,000 or less",
+  "next": "£300,000 for first-time buyers buying a residential property worth £500,000 or less"
+ },
+ {
+  "id": "P0074",
+  "title": "Legal aid",
+  "old": "You’ll usually need to show that:",
+  "next": "To get legal aid, you’ll usually need to show that both:"
+ },
+ {
+  "id": "P0076",
+  "title": "Applying for probate",
+  "old": "Before applying for probate, estimate the value of the estate of the person who died and find out if you need to pay Inheritance Tax .",
+  "next": "Before you apply for probate, you need to estimate the value of the estate of the person who died ."
+ },
+ {
+  "id": "P0080",
+  "title": "Make, register or end a lasting power of attorney",
+  "old": "You must be 18 or over and have mental capacity (the ability to make your own decisions) when you make your LPA.",
+  "next": "You must be 18 or over and have mental capacity (the ability to make your own decisions) when you make your LPA ."
+ },
+ {
+  "id": "P0081",
+  "title": "Make, register or end a lasting power of attorney",
+  "old": "It costs £82 to register an LPA unless you get a reduction or exemption .",
+  "next": "Applying to register an LPA costs £92 unless you get a reduction or exemption ."
+ },
+ {
+  "id": "P1000",
+  "title": "Renew or replace your adult passport",
+  "old": "It costs £75.50 to renew or replace your passport if you apply online or £85 if you fill in a paper form.",
+  "next": "It costs £102 to renew or replace your passport if you apply online or £115.50 if you fill in a paper form."
+ },
+ {
+  "id": "P1001",
+  "title": "Renew or replace your adult passport",
+  "old": "You must be aged 16 or over (or turning 16 in the next 3 weeks) if you want an adult passport.",
+  "next": "You must be aged 16 or over (or turning 16 in the next 3 weeks) to get an adult passport."
+ },
+ {
+  "id": "P1009",
+  "title": "Employment and Support Allowance (ESA)",
+  "old": "You can apply for ESA if you’re employed, self-employed or unemployed.",
+  "next": "You can apply if you’re employed, self-employed or unemployed."
+ },
+ {
+  "id": "P1011",
+  "title": "Housing Benefit",
+  "old": "Use a benefits calculator to check if you can get Housing Benefit before you apply",
+  "next": "Use a benefits calculator to check if you can get Housing Benefit before you apply."
+ },
+ {
+  "id": "P1020",
+  "title": "Get help with funeral costs (Funeral Expenses Payment)",
+  "old": "You can also get money for any other funeral expenses, such as funeral director’s fees, flowers or the coffin.",
+  "next": "You can also get up to £1,000 for any other funeral expenses, such as funeral director’s fees, flowers or the coffin."
+ },
+ {
+  "id": "P1024",
+  "title": "Bereavement Support Payment",
+  "old": "You may be able to get Bereavement Support Payment ( BSP ) if your husband, wife or civil partner died in the last 21 months.",
+  "next": "You may be able to get Bereavement Support Payment if your partner has died."
+ },
+ {
+  "id": "P1025",
+  "title": "Bereavement Support Payment",
+  "old": "You must claim within 3 months of your partner’s death to get the full amount.",
+  "next": "You usually need to make a claim within 3 months of your partner’s death to get the full amount of payments."
+ },
+ {
+  "id": "P1026",
+  "title": "Bereavement Support Payment",
+  "old": "When they died you must have been:",
+  "next": "When your partner died, you must have been:"
+ },
+ {
+  "id": "P1027",
+  "title": "Bereavement Support Payment",
+  "old": "You cannot claim BSP if you’re in prison.",
+  "next": "You cannot claim Bereavement Support Payment if you’re in prison."
+ },
+ {
+  "id": "P1028",
+  "title": "Bereavement Support Payment",
+  "old": "You may still be able to claim BSP if your husband, wife or civil partner’s cause of death was confirmed more than 21 months after the death.",
+  "next": "If it’s been over 21 months since your partner’s death, you may still be able to make a claim if their cause of death was only recently confirmed."
+ },
+ {
+  "id": "P1029",
+  "title": "Bereavement Support Payment",
+  "old": "If your husband, wife or civil partner died before 6 April 2017, you may be able to get Widowed Parent’s Allowance instead.",
+  "next": "If your partner died before 6 April 2017, you may be able to get Widowed Parent’s Allowance instead."
+ },
+ {
+  "id": "P1030",
+  "title": "Guardian's Allowance",
+  "old": "The Guardian’s Allowance rate is £17.90 a week.",
+  "next": "The Guardian’s Allowance rate is £22.95 a week."
+ },
+ {
+  "id": "P1034",
+  "title": "Shared Parental Leave and Pay",
+  "old": "You and your partner may be able to get Shared Parental Leave ( SPL ) and Statutory Shared Parental Pay ( ShPP ) if you’re having a baby or adopting a child.",
+  "next": "You and your partner may be able to get Shared Parental Leave ( SPL ) and Statutory Shared Parental Pay ( ShPP ) if you’re:"
+ },
+ {
+  "id": "P1041",
+  "title": "Visit the UK as a Standard Visitor",
+  "old": "You must meet the eligibility requirements to visit the UK as a Standard Visitor, even if you do not need a visa.",
+  "next": "If you do not need a visa, you must still meet the Standard Visitor eligibility requirements to visit the UK."
+ },
+ {
+  "id": "P1042",
+  "title": "Visit the UK as a Standard Visitor",
+  "old": "If you do not need a visa, you may be asked questions at the UK border about your eligibility and the activities you plan to do.",
+  "next": "You may be asked questions at the UK border about your eligibility and the activities you plan to do."
+ },
+ {
+  "id": "P1043",
+  "title": "Visit the UK as a Standard Visitor",
+  "old": "an academic - you, your partner and your children may be able to stay for up to 12 months",
+  "next": "Your partner and children can apply to stay with you for up to 12 months."
+ },
+ {
+  "id": "P1048",
+  "title": "Skilled Worker visa",
+  "old": "You can include your partner and children in your application to stay in the UK if they are eligible.",
+  "next": "The application form will tell you if you can include your partner and children in your application or whether they need to apply separately."
+ },
+ {
+  "id": "P1053",
+  "title": "Student visa ",
+  "old": "If you’re 16 or 17 and you want to study at an independent school in the UK, you may be eligible for a Child Student visa instead.",
+  "next": "If you’re 16 or 17, you may be eligible for a Child Student visa instead."
+ },
+ {
+  "id": "P1054",
+  "title": "Student visa ",
+  "old": "Irish citizens do not need to apply for a visa or to the EU Settlement Scheme.",
+  "next": "If you have settled or pre-settled status under the EU Settlement Scheme, you do not need to apply for a visa."
+ },
+ {
+  "id": "P1055",
+  "title": "Student visa ",
+  "old": "How long you can stay depends on the length of your course and what study you’ve already completed.",
+  "next": "How long you can stay depends on the length of your course and what study you’ve already completed in the UK."
+ },
+ {
+  "id": "P1056",
+  "title": "Student visa ",
+  "old": "You can arrive in the UK before your course starts.",
+  "next": "You can arrive before your course starts."
+ },
+ {
+  "id": "P1057",
+  "title": "Student visa ",
+  "old": "£348 to apply for a Student visa from outside the UK",
+  "next": "£558 to apply for a Student visa from outside the UK"
+ },
+ {
+  "id": "P1058",
+  "title": "Student visa ",
+  "old": "£475 to extend or switch to a Student visa from inside the UK",
+  "next": "£558 to extend or switch to a Student visa from inside the UK"
+ },
+ {
+  "id": "P1059",
+  "title": "Student visa ",
+  "old": "You'll need to prove your identity as part of your application.",
+  "next": "As part of your application, you’ll need to prove your identity."
+ },
+ {
+  "id": "P1060",
+  "title": "Student visa ",
+  "old": "You may be able to pay more to get a faster decision you’ll be told if you can when you apply",
+  "next": "You may be able to pay to get a faster decision - you’ll be told if you can when you apply."
+ },
+ {
+  "id": "P1065",
+  "title": "Check if you can become a British citizen",
+  "old": "You may be eligible to apply for citizenship if you were born in the UK and are not a British citizen.",
+  "next": "You may be eligible to apply for citizenship if you were born in the UK and are not automatically a British citizen."
+ },
+ {
+  "id": "P1066",
+  "title": "Check if you can become a British citizen",
+  "old": "You’ll also need to have one of the following:",
+  "next": "You’ll also need to have either:"
+ },
+ {
+  "id": "P1070",
+  "title": "Life in the UK Test",
+  "old": "You need to take the test as part of your application for British citizenship or settlement in the UK.",
+  "next": "You may need to take the test as part of your application for British citizenship or settlement in the UK."
+ },
+ {
+  "id": "P1071",
+  "title": "Life in the UK Test",
+  "old": "You must book your Life in the UK Test online at least 3 days in advance.",
+  "next": "You must book your test online at least 3 days in advance."
+ },
+ {
+  "id": "P1072",
+  "title": "Life in the UK Test",
+  "old": "have a long-term physical or mental condition - you must provide either a form or letter from a doctor confirming your physical or mental condition",
+  "next": "have a long-term physical or mental condition - you must provide either an exemption form or a letter from a doctor confirming your physical or mental condition"
+ },
+ {
+  "id": "P1076",
+  "title": "Pay for UK healthcare as part of your immigration application",
+  "old": "You might need to pay a healthcare surcharge (called the ‘immigration health surcharge’ or IHS ) as part of your immigration application.",
+  "next": "Most people need to pay the immigration health surcharge ( IHS ) as part of their online immigration application."
+ },
+ {
+  "id": "P1080",
+  "title": "Marriages and civil partnerships in England and Wales",
+  "old": "You must apply for a visa to get married or form a civil partnership in the UK if you:",
+  "next": "You might need to apply for a visa to get married in the UK"
+ },
+ {
+  "id": "P1084",
+  "title": "Get a divorce: step by step",
+  "old": "Apply for a divorce online or by post £550",
+  "next": "Apply for a divorce online or by post £628"
+ },
+ {
+  "id": "P1085",
+  "title": "Get a divorce: step by step",
+  "old": "Get help if your husband or wife can't make decisions for themselves",
+  "next": "Get help if your husband or wife cannot make decisions for themselves"
+ },
+ {
+  "id": "P1089",
+  "title": "Change your name by deed poll",
+  "old": "You can change any part of your name, add or remove names and hyphens, or change spelling.",
+  "next": "You can change any part of your name, add or remove names or hyphens, or change the spelling."
+ },
+ {
+  "id": "P1092",
+  "title": "Tax on dividends",
+  "old": "You get £3,000 in dividends and earn £29,500 in wages in the 2020 to 2021 tax year.",
+  "next": "You get £3,000 in dividends and earn £29,570 in wages in the 2026 to 2027 tax year."
+ },
+ {
+  "id": "P1093",
+  "title": "Tax on dividends",
+  "old": "This gives you a total income of £32,500.",
+  "next": "This gives you a total income of £32,570."
+ },
+ {
+  "id": "P1094",
+  "title": "Tax on dividends",
+  "old": "You have a Personal Allowance of £12,500.",
+  "next": "You have a Personal Allowance of £12,570."
+ },
+ {
+  "id": "P1095",
+  "title": "Tax on dividends",
+  "old": "no tax on £2,000 of dividends, because of the dividend allowance",
+  "next": "no tax on £500 of dividends, because of the dividend allowance"
+ },
+ {
+  "id": "P1096",
+  "title": "Tax on dividends",
+  "old": "Pay tax on up to £10,000 in dividends",
+  "next": "Report tax on dividend income up to £10,000"
+ },
+ {
+  "id": "P1097",
+  "title": "Tax on dividends",
+  "old": "You’ll need to fill in a Self Assessment tax return .",
+  "next": "You’ll need to fill in a  Self Assessment tax return ."
+ },
+ {
+  "id": "P1098",
+  "title": "Tax on dividends",
+  "old": "If you do not usually send a tax return, you need to register by 5 October following the tax year you had the income.",
+  "next": "If you do not usually send a tax return, you must tell HMRC that you need to complete a tax return by 5 October after the end of the tax year (5 April) in which you received the income."
+ },
+ {
+  "id": "P1103",
+  "title": "Self Assessment tax returns",
+  "old": "People and businesses with other income must report it in a tax return.",
+  "next": "People and businesses with other income must report it in a Self Assessment tax return."
+ },
+ {
+  "id": "P1104",
+  "title": "Self Assessment tax returns",
+  "old": "If you need to send one , you fill it in after the end of the tax year (5 April) it applies to.",
+  "next": "If you need to send a Self Assessment tax return , fill it in after the end of the tax year (5 April) it applies to."
+ },
+ {
+  "id": "P1108",
+  "title": "Tax on your private pension contributions",
+  "old": "Pension schemes must be registered with HMRC to qualify for tax relief.",
+  "next": "Pension schemes must be registered with HM Revenue and Customs ( HMRC ) to qualify for tax relief."
+ },
+ {
+  "id": "P1109",
+  "title": "Tax on your private pension contributions",
+  "old": "£40,000 a year - check your ‘annual allowance’",
+  "next": "£60,000 a year - check your ‘annual allowance’"
+ },
+ {
+  "id": "C000",
+  "title": "Driving test costs",
+  "old": "You only need to take 2 of the tests in some cases.",
+  "next": "You only need to take 2 of the tests in some cases."
+ },
+ {
+  "id": "C001",
+  "title": "Holiday entitlement",
+  "old": "Most workers who work a 5-day week must receive at least 28 days’ paid annual leave a year.",
+  "next": "Most workers who work a 5-day week must receive at least 28 days’ paid annual leave a year."
+ },
+ {
+  "id": "C002",
+  "title": "Applying for probate",
+  "old": "You need to apply to get probate.",
+  "next": "You need to apply to get probate."
+ },
+ {
+  "id": "C003",
+  "title": "Check if you can become a British citizen",
+  "old": "To apply as the spouse or civil partner of a British citizen you must have lived in the UK for the last 3 years.",
+  "next": "To apply as the spouse or civil partner of a British citizen you must have lived in the UK for the last 3 years."
+ },
+ {
+  "id": "C004",
+  "title": "Stamp Duty Land Tax",
+  "old": "You must pay Stamp Duty Land Tax ( SDLT ) if you buy a property or land over a certain price in England and Northern Ireland.",
+  "next": "You must pay Stamp Duty Land Tax ( SDLT ) if you buy a property or land over a certain price in England and Northern Ireland."
+ },
+ {
+  "id": "C005",
+  "title": "Vehicle tax rates",
+  "old": "You need to pay tax when the vehicle is first registered, this covers the vehicle for 12 months.",
+  "next": "You need to pay tax when the vehicle is first registered, this covers the vehicle for 12 months."
+ },
+ {
+  "id": "C006",
+  "title": "Shared Parental Leave and Pay",
+  "old": "You need to share the pay and leave in the first year after your child is born or placed with your family.",
+  "next": "You need to share the pay and leave in the first year after your child is born or placed with your family."
+ },
+ {
+  "id": "C007",
+  "title": "Register a birth",
+  "old": "You should do this at the local register office for the area where the baby was born or at the hospital before the mother leaves.",
+  "next": "You should do this at the local register office for the area where the baby was born or at the hospital before the mother leaves."
+ },
+ {
+  "id": "C008",
+  "title": "Renew your driving licence",
+  "old": "You must renew a photocard licence every 10 years - you’ll receive a reminder before your current licence ends.",
+  "next": "You must renew a photocard licence every 10 years - you’ll receive a reminder before your current licence ends."
+ },
+ {
+  "id": "C009",
+  "title": "Stamp Duty Land Tax",
+  "old": "£150,000 for non-residential land and properties",
+  "next": "£150,000 for non-residential land and properties"
+ },
+ {
+  "id": "C010",
+  "title": "Capital Gains Tax: what you pay it on, rates and allowances",
+  "old": "For example, if you bought a painting for £5,000 and sold it later for £25,000, you’ve made a gain of £20,000 (£25,000 minus £5,000).",
+  "next": "For example, if you bought a painting for £5,000 and sold it later for £25,000, you’ve made a gain of £20,000 (£25,000 minus £5,000)."
+ },
+ {
+  "id": "C011",
+  "title": "Renew your driving licence",
+  "old": "Your driving licence should arrive within a week if you apply online.",
+  "next": "Your driving licence should arrive within a week if you apply online."
+ },
+ {
+  "id": "C012",
+  "title": "Income Tax rates and Personal Allowances ",
+  "old": "The table shows the tax rates you pay in each band if you have a standard Personal Allowance of £12,570.",
+  "next": "The table shows the tax rates you pay in each band if you have a standard Personal Allowance of £12,570."
+ },
+ {
+  "id": "C013",
+  "title": "National Insurance rates and categories",
+  "old": "If you’re in category A and you earn £1,000 in a week you’ll pay:",
+  "next": "If you’re in category A and you earn £1,000 in a week you’ll pay:"
+ },
+ {
+  "id": "C014",
+  "title": "Marriages and civil partnerships in England and Wales",
+  "old": "ask questions about you and your relationship - if this happens you may need to wait up to 70 days before getting married or forming a civil partnership",
+  "next": "ask questions about you and your relationship - if this happens you may need to wait up to 70 days before getting married or forming a civil partnership"
+ },
+ {
+  "id": "C015",
+  "title": "Tax on dividends",
+  "old": "You may get a dividend payment if you own shares in a company.",
+  "next": "You may get a dividend payment if you own shares in a company."
+ },
+ {
+  "id": "C016",
+  "title": "National Insurance rates and categories",
+  "old": "Over £967 a week (£4,189 a month)",
+  "next": "Over £967 a week (£4,189 a month)"
+ },
+ {
+  "id": "C017",
+  "title": "Winter Fuel Payment",
+  "old": "the Warm Home Discount - this is a £150 discount on your bills if you get Pension Credit or live in a low-income household",
+  "next": "the Warm Home Discount - this is a £150 discount on your bills if you get Pension Credit or live in a low-income household"
+ },
+ {
+  "id": "C018",
+  "title": "Applying for probate",
+  "old": "You should not make any financial plans or put property on the market until you’ve got probate.",
+  "next": "You should not make any financial plans or put property on the market until you’ve got probate."
+ },
+ {
+  "id": "C019",
+  "title": "Skilled Worker visa",
+  "old": "To qualify for a Skilled Worker visa, you must:",
+  "next": "To qualify for a Skilled Worker visa, you must:"
+ },
+ {
+  "id": "C020",
+  "title": "Get help with funeral costs (Funeral Expenses Payment)",
+  "old": "If the deceased had a pre-paid funeral plan, you can only get up to £120 to help pay for items not covered by their plan.",
+  "next": "If the deceased had a pre-paid funeral plan, you can only get up to £120 to help pay for items not covered by their plan."
+ },
+ {
+  "id": "C021",
+  "title": "Visit the UK as a Standard Visitor",
+  "old": "The rules on what you’ll need to enter the UK may be different if you’re travelling from Ireland, Jersey, Guernsey or the Isle of Man .",
+  "next": "The rules on what you’ll need to enter the UK may be different if you’re travelling from Ireland, Jersey, Guernsey or the Isle of Man ."
+ },
+ {
+  "id": "C022",
+  "title": "Passport fees",
+  "old": "If you need to get a passport urgently , it costs more.",
+  "next": "If you need to get a passport urgently , it costs more."
+ },
+ {
+  "id": "C023",
+  "title": "Renew your driving licence",
+  "old": "You’ll need to apply for your first provisional licence if:",
+  "next": "You’ll need to apply for your first provisional licence if:"
+ },
+ {
+  "id": "C024",
+  "title": "Pay for UK healthcare as part of your immigration application",
+  "old": "You’ll still need to pay for certain types of services, such as prescriptions, dental treatment, eye tests and assisted conception.",
+  "next": "You’ll still need to pay for certain types of services, such as prescriptions, dental treatment, eye tests and assisted conception."
+ },
+ {
+  "id": "C025",
+  "title": "Holiday entitlement",
+  "old": "For example, if they work 3 days a week, they must get at least 16.8 days’ leave a year (3 × 5.6).",
+  "next": "For example, if they work 3 days a week, they must get at least 16.8 days’ leave a year (3 × 5.6)."
+ },
+ {
+  "id": "C026",
+  "title": "Change your name by deed poll",
+  "old": "You may be able to go back to your original name by showing record-holders either your:",
+  "next": "You may be able to go back to your original name by showing record-holders either your:"
+ },
+ {
+  "id": "C027",
+  "title": "Budgeting Loans",
+  "old": "You may be eligible for a Budgeting Loan if you’ve been on certain benefits for 6 months.",
+  "next": "You may be eligible for a Budgeting Loan if you’ve been on certain benefits for 6 months."
+ },
+ {
+  "id": "C028",
+  "title": "Register a birth",
+  "old": "All births in England, Wales and Northern Ireland must be registered within 42 days of the child being born.",
+  "next": "All births in England, Wales and Northern Ireland must be registered within 42 days of the child being born."
+ },
+ {
+  "id": "C029",
+  "title": "Self Assessment tax returns",
+  "old": "You need to keep records (for example bank statements or receipts) so you can fill in your tax return correctly.",
+  "next": "You need to keep records (for example bank statements or receipts) so you can fill in your tax return correctly."
+ },
+ {
+  "id": "C030",
+  "title": "Skilled Worker visa",
+  "old": "You must have a confirmed job offer before you apply for your visa.",
+  "next": "You must have a confirmed job offer before you apply for your visa."
+ },
+ {
+  "id": "C031",
+  "title": "Driving test costs",
+  "old": "To become a lorry or bus driver you usually need to take the 4 Driver Certificate of Professional Competence ( CPC ) tests.",
+  "next": "To become a lorry or bus driver you usually need to take the 4 Driver Certificate of Professional Competence ( CPC ) tests."
+ },
+ {
+  "id": "C032",
+  "title": "Sure Start Maternity Grant",
+  "old": "You could get a one-off payment of £500 to help towards the costs of having a child.",
+  "next": "You could get a one-off payment of £500 to help towards the costs of having a child."
+ },
+ {
+  "id": "C033",
+  "title": "Adoption pay and leave",
+  "old": "You may also be eligible to take Shared Parental Leave and Pay .",
+  "next": "You may also be eligible to take Shared Parental Leave and Pay ."
+ },
+ {
+  "id": "C034",
+  "title": "Applying for probate",
+  "old": "You may not need probate if the person who died:",
+  "next": "You may not need probate if the person who died:"
+ },
+ {
+  "id": "C035",
+  "title": "Income Tax rates and Personal Allowances ",
+  "old": "The standard Personal Allowance is £12,570, which is the amount of income you do not have to pay tax on.",
+  "next": "The standard Personal Allowance is £12,570, which is the amount of income you do not have to pay tax on."
+ },
+ {
+  "id": "C036",
+  "title": "Pay for UK healthcare as part of your immigration application",
+  "old": "Whether you need to pay depends on the immigration status you’re applying for.",
+  "next": "Whether you need to pay depends on the immigration status you’re applying for."
+ },
+ {
+  "id": "C037",
+  "title": "National Insurance rates and categories",
+  "old": "£242.01 to £967 (£1,048.01 to £4,189 a month)",
+  "next": "£242.01 to £967 (£1,048.01 to £4,189 a month)"
+ },
+ {
+  "id": "C038",
+  "title": "Guardian's Allowance",
+  "old": "You must tell the Guardian’s Allowance Unit about certain changes to your circumstances .",
+  "next": "You must tell the Guardian’s Allowance Unit about certain changes to your circumstances ."
+ },
+ {
+  "id": "C039",
+  "title": "Make, register or end a lasting power of attorney",
+  "old": "You do not need to live in the UK or be a British citizen.",
+  "next": "You do not need to live in the UK or be a British citizen."
+ }
+]

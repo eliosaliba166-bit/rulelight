@@ -1,0 +1,1338 @@
+[
+  {
+    "id": "U001",
+    "url": "https://www.uscis.gov/sites/default/files/document/guides/M-618.pdf",
+    "sourceLine": 2075,
+    "license": "US federal government web content",
+    "quote": "You must submit Form N-426 with your application forms.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U002",
+    "url": "https://www.uscis.gov/sites/default/files/document/guides/M-618.pdf",
+    "sourceLine": 2044,
+    "license": "US federal government web content",
+    "quote": "You should apply for this re-entry permit before you depart the United States.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "U003",
+    "url": "https://www.uscis.gov/sites/default/files/document/fact-sheets/OoC_FactSheetOnNatzFees_V3_508.pdf",
+    "sourceLine": 14,
+    "license": "US federal government web content",
+    "quote": "There is a $50 discount for filing online.",
+    "mutation": {
+      "kind": "fee",
+      "from": "$50",
+      "to": "$55"
+    }
+  },
+  {
+    "id": "U004",
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/i-589instr-aead.pdf",
+    "sourceLine": 528,
+    "license": "US federal government web content",
+    "quote": "All documents must be submitted in triplicate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U005",
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/i-589instr-aead.pdf",
+    "sourceLine": 521,
+    "license": "US federal government web content",
+    "quote": "Your interpreter must be at least 18 years of age.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "18 years",
+      "to": "19 years"
+    }
+  },
+  {
+    "id": "U006",
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/I765instr.pdf",
+    "sourceLine": 358,
+    "license": "US federal government web content",
+    "quote": "You must submit a copy of your passport with your U nonimmigrant visa.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U007",
+    "url": "https://www.usa.gov/FAFSA",
+    "sourceLine": 32,
+    "license": "US federal government web content",
+    "quote": "You must submit your FAFSA on time to be considered for federal student aid.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U008",
+    "url": "https://www.ssa.gov/benefits/retirement/planner/stopwork.html",
+    "sourceLine": 54,
+    "license": "US federal government web content",
+    "quote": "We base your retirement benefit on your highest 35 years of earnings and the age you start receiving benefits.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "35 years",
+      "to": "36 years"
+    }
+  },
+  {
+    "id": "U009",
+    "url": "https://www.irs.gov/instructions/i1040gi",
+    "sourceLine": 842,
+    "license": "US federal government web content",
+    "quote": "You should receive Form 1095-C by early March 2026.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "U010",
+    "url": "https://www.irs.gov/instructions/i1040gi",
+    "sourceLine": 975,
+    "license": "US federal government web content",
+    "quote": "File Form 1040 or 1040-SR by April 15, 2026.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 15",
+      "to": "April 16"
+    }
+  },
+  {
+    "id": "U011",
+    "url": "https://www.ssa.gov/benefits/disability/qualify.html",
+    "sourceLine": 140,
+    "license": "US federal government web content",
+    "quote": "They must have a qualifying disability.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U012",
+    "url": "https://www.ssa.gov/benefits/disability/qualify.html",
+    "sourceLine": 144,
+    "license": "US federal government web content",
+    "quote": "They must have a qualifying disability that started before age 22 and meet the definition of disability for adults.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U013",
+    "url": "https://www.ssa.gov/medicare/plan/when-to-sign-up",
+    "sourceLine": 73,
+    "license": "US federal government web content",
+    "quote": "Within 8 months of the group health plan ending while you or your spouse continue to work.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "8 months",
+      "to": "9 months"
+    }
+  },
+  {
+    "id": "U014",
+    "url": "https://www.ssa.gov/forms/ssa-2000.pdf",
+    "sourceLine": 66,
+    "license": "US federal government web content",
+    "quote": "You must have been in this service after July 25,1941 and before December 31,1946.",
+    "mutation": {
+      "kind": "date",
+      "from": "July 25",
+      "to": "July 26"
+    }
+  },
+  {
+    "id": "U015",
+    "url": "https://www.ssa.gov/blog/en/posts/2025-06-26.html",
+    "sourceLine": 34,
+    "license": "US federal government web content",
+    "quote": "It generally takes 6 to 8 months for a decision.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "8 months",
+      "to": "9 months"
+    }
+  },
+  {
+    "id": "U016",
+    "url": "https://www.ssa.gov/blog/en/posts/2025-06-26.html",
+    "sourceLine": 28,
+    "license": "US federal government web content",
+    "quote": "Before you begin, you must answer the question: Who is completing the application?",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U017",
+    "url": "https://www.usa.gov/naturalization",
+    "sourceLine": 61,
+    "license": "US federal government web content",
+    "quote": "Depending on the date of your naturalization application, you must take either the 2008 or 2025 civics test.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U018",
+    "url": "https://www.irs.gov/newsroom/preparing-for-retirement-know-how-it-can-affect-taxes",
+    "sourceLine": 112,
+    "license": "US federal government web content",
+    "quote": "Generally, taxpayers must begin taking 【68†required minimum distributions】 from traditional IRAs and certain retirement plans when they reach age 73.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U019",
+    "url": "https://www.irs.gov/irm/part3/irm_03-021-263r",
+    "sourceLine": 1021,
+    "license": "US federal government web content",
+    "quote": "A date of entry is required on Line 6d.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "U020",
+    "url": "https://www.irs.gov/irm/part3/irm_03-021-263r",
+    "sourceLine": 3034,
+    "license": "US federal government web content",
+    "quote": "Supporting identification documentation must prove foreign status and identity.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U021",
+    "url": "https://www.ssa.gov/potentialentitlement/",
+    "sourceLine": 41,
+    "license": "US federal government web content",
+    "quote": "Are you currently unmarried but formerly married for 10 years or more?",
+    "mutation": {
+      "kind": "threshold",
+      "from": "10 years",
+      "to": "11 years"
+    }
+  },
+  {
+    "id": "U022",
+    "url": "https://www.ssa.gov/news/en/advocates/2026-11-16.html",
+    "sourceLine": 57,
+    "license": "US federal government web content",
+    "quote": "Medicare Open Enrollment is underway and ends on December 7.",
+    "mutation": {
+      "kind": "date",
+      "from": "December 7",
+      "to": "December 8"
+    }
+  },
+  {
+    "id": "U023",
+    "url": "https://www.ssa.gov/news/en/advocates/2026-11-16.html",
+    "sourceLine": 64,
+    "license": "US federal government web content",
+    "quote": "Any changes made during the Open Enrollment period will take effect on January 1, 2027.",
+    "mutation": {
+      "kind": "date",
+      "from": "January 1",
+      "to": "January 2"
+    }
+  },
+  {
+    "id": "U024",
+    "url": "https://www.ssa.gov/disability/disability.html",
+    "sourceLine": 55,
+    "license": "US federal government web content",
+    "quote": "You should apply as soon as you become disabled.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "U025",
+    "url": "https://www.uscis.gov/USCIS/About%20Us/Electronic%20Reading%20Room/Customer%20Service%20Reference%20Guide/Employment_Authorization.pdf",
+    "sourceLine": 457,
+    "license": "US federal government web content",
+    "quote": "Yes, you must submit two standard passport-style photos.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U026",
+    "url": "https://www.uscis.gov/USCIS/About%20Us/Electronic%20Reading%20Room/Customer%20Service%20Reference%20Guide/Employment_Authorization.pdf",
+    "sourceLine": 323,
+    "license": "US federal government web content",
+    "quote": "You must file Forms I-765 and I-131, concurrently, with the appropriate fees.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U027",
+    "url": "https://www.ssa.gov/benefits/retirement/planner/otherthings.html",
+    "sourceLine": 80,
+    "license": "US federal government web content",
+    "quote": "You must consider your family history and your lifestyle when estimating your life expectancy.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U028",
+    "url": "https://www.irs.gov/irm/part1/irm_01-032-005",
+    "sourceLine": 275,
+    "license": "US federal government web content",
+    "quote": "Travelers must complete Form 1321, Authorization for Official Travel.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U029",
+    "url": "https://www.irs.gov/irm/part1/irm_01-032-005",
+    "sourceLine": 366,
+    "license": "US federal government web content",
+    "quote": "An eCC is required for all foreign official travel.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "U030",
+    "url": "https://www.ssa.gov/privacy/cma/FSA-CMA%20ED%20and%20SSA%20-%20CMA%2018-Mon%20Match%201051%2012.31.20%20%28ED%20and%20SSA%20Agency%20Signatures%29.pdf",
+    "sourceLine": 120,
+    "license": "US federal government web content",
+    "quote": "The applicant has a period of at least 30 days to correct or contest the results of the data match.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "30 days",
+      "to": "31 days"
+    }
+  },
+  {
+    "id": "U031",
+    "url": "https://www.irs.gov/taxtopics/tc505",
+    "sourceLine": 102,
+    "license": "US federal government web content",
+    "quote": "When you prepay interest, you must allocate the interest over the tax years to which the interest applies.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U032",
+    "url": "https://www.irs.gov/pub/irs-pdf/p509.pdf",
+    "sourceLine": 300,
+    "license": "US federal government web content",
+    "quote": "Then, file Form 1040 or Form 1040-SR by October 15.",
+    "mutation": {
+      "kind": "date",
+      "from": "October 15",
+      "to": "October 16"
+    }
+  },
+  {
+    "id": "U033",
+    "url": "https://www.irs.gov/pub/irs-pdf/p509.pdf",
+    "sourceLine": 179,
+    "license": "US federal government web content",
+    "quote": "But you must make any adjustments for statewide legal holidays, as discussed later.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U034",
+    "url": "https://www.usa.gov/disaster-assistance",
+    "sourceLine": 32,
+    "license": "US federal government web content",
+    "quote": "You must live in a presidentially declared disaster area to receive financial assistance from FEMA.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U035",
+    "url": "https://www.ssa.gov/faqs/en/questions/KA-02125.html",
+    "sourceLine": 55,
+    "license": "US federal government web content",
+    "quote": "They must elect this benefit.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U036",
+    "url": "https://www.ssa.gov/faqs/en/questions/KA-02125.html",
+    "sourceLine": 55,
+    "license": "US federal government web content",
+    "quote": "Because you must pay a premium for Part B coverage, you can turn it down.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U037",
+    "url": "https://www.ssa.gov/pubs/EN-05-10101.pdf",
+    "sourceLine": 80,
+    "license": "US federal government web content",
+    "quote": "Households eligible for expedited service get benefits within 7 days.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "7 days",
+      "to": "8 days"
+    }
+  },
+  {
+    "id": "U038",
+    "url": "https://www.ssa.gov/pubs/EN-05-10101.pdf",
+    "sourceLine": 7,
+    "license": "US federal government web content",
+    "quote": "To get SNAP benefits, your household must meet certain conditions and requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U039",
+    "url": "https://www.usa.gov/medicaid-chip-insurance",
+    "sourceLine": 95,
+    "license": "US federal government web content",
+    "quote": "But what is required depends on your state.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "U040",
+    "url": "https://www.usa.gov/medicaid-chip-insurance",
+    "sourceLine": 91,
+    "license": "US federal government web content",
+    "quote": "You must be a resident of the state where you are applying for benefits.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U041",
+    "url": "https://www.ssa.gov/oag/grants/how.do.i.apply.html",
+    "sourceLine": 59,
+    "license": "US federal government web content",
+    "quote": "Most announcements or Request for Applications (RFAs) are open for 45 to 60 days.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "60 days",
+      "to": "61 days"
+    }
+  },
+  {
+    "id": "U042",
+    "url": "https://www.irs.gov/publications/p509",
+    "sourceLine": 356,
+    "license": "US federal government web content",
+    "quote": "January 1—New Year’s Day.",
+    "mutation": {
+      "kind": "date",
+      "from": "January 1",
+      "to": "January 2"
+    }
+  },
+  {
+    "id": "U043",
+    "url": "https://www.irs.gov/publications/p509",
+    "sourceLine": 368,
+    "license": "US federal government web content",
+    "quote": "July 5—Independence Day (observed).",
+    "mutation": {
+      "kind": "date",
+      "from": "July 5",
+      "to": "July 6"
+    }
+  },
+  {
+    "id": "U044",
+    "url": "https://www.irs.gov/publications/p509",
+    "sourceLine": 362,
+    "license": "US federal government web content",
+    "quote": "April 16—District of Columbia Emancipation Day.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 16",
+      "to": "April 17"
+    }
+  },
+  {
+    "id": "U045",
+    "url": "https://www.irs.gov/publications/p509",
+    "sourceLine": 366,
+    "license": "US federal government web content",
+    "quote": "June 18—Juneteenth National Independence Day (observed).",
+    "mutation": {
+      "kind": "date",
+      "from": "June 18",
+      "to": "June 19"
+    }
+  },
+  {
+    "id": "U046",
+    "url": "https://www.ssa.gov/pubs/EN-05-10107.pdf",
+    "sourceLine": 8,
+    "license": "US federal government web content",
+    "quote": "To work in the United States, you must be authorized to work.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U047",
+    "url": "https://www.usa.gov/federal-tax-extensions",
+    "sourceLine": 30,
+    "license": "US federal government web content",
+    "quote": "To avoid possible penalties, you should estimate and pay your federal taxes by the due date.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "U048",
+    "url": "https://www.irs.gov/payments/types-of-payments-available-to-individuals-through-direct-pay",
+    "sourceLine": 131,
+    "license": "US federal government web content",
+    "quote": "Filing your return is a separate process that must be completed.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U049",
+    "url": "https://www.usa.gov/adjustment-of-status",
+    "sourceLine": 27,
+    "license": "US federal government web content",
+    "quote": "Before you can apply for adjustment of status, you or someone else must file an immigration petition for you.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U050",
+    "url": "https://www.ssa.gov/policy/docs/progdesc/sspus/health-insurance-and-health-services.html",
+    "sourceLine": 36,
+    "license": "US federal government web content",
+    "quote": "Enrollment in Part B is required as a condition for “buying into” the HI program.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "U051",
+    "url": "https://www.irs.gov/publications/p970",
+    "sourceLine": 2191,
+    "license": "US federal government web content",
+    "quote": "During 2025, you paid $600 interest on your qualified student loan.",
+    "mutation": {
+      "kind": "fee",
+      "from": "$600",
+      "to": "$605"
+    }
+  },
+  {
+    "id": "U052",
+    "url": "https://www.irs.gov/irm/part9/irm_09-004-004",
+    "sourceLine": 1197,
+    "license": "US federal government web content",
+    "quote": "The selling company must fill out and submit to the bank a supplier certificate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U053",
+    "url": "https://www.ssa.gov/disability",
+    "sourceLine": 79,
+    "license": "US federal government web content",
+    "quote": "You must fill out a report to help us complete the review.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U054",
+    "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260923-DefinitionOfDay.pdf",
+    "sourceLine": 35,
+    "license": "US federal government web content",
+    "quote": "In consideration of such interests, this policy update is effective October 23, 2026.",
+    "mutation": {
+      "kind": "date",
+      "from": "October 23",
+      "to": "October 24"
+    }
+  },
+  {
+    "id": "U055",
+    "url": "https://www.uscis.gov/sites/default/files/document/fact-sheets/OoC_FactSheetOnNatzFees_V3_508.pdf",
+    "sourceLine": 9,
+    "license": "US federal government web content",
+    "quote": "The new fees went into effect on April 1, 2024.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 1",
+      "to": "April 2"
+    }
+  },
+  {
+    "id": "U056",
+    "url": "https://www.irs.gov/payments/pay-taxes-on-time",
+    "sourceLine": 117,
+    "license": "US federal government web content",
+    "quote": "The filing deadline for 2026 tax returns is April 15, 2027.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 15",
+      "to": "April 16"
+    }
+  },
+  {
+    "id": "U057",
+    "url": "https://www.irs.gov/payments/pay-taxes-on-time",
+    "sourceLine": 130,
+    "license": "US federal government web content",
+    "quote": "You must pay taxes as you earn income through the year.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U058",
+    "url": "https://www.ssa.gov/faqs/en/questions/KA-02017.html",
+    "sourceLine": 56,
+    "license": "US federal government web content",
+    "quote": "You are required to provide different documents depending on your citizenship and the type of card you are requesting.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "are required",
+      "to": "are not required"
+    }
+  },
+  {
+    "id": "U059",
+    "url": "https://www.irs.gov/payments/pay-taxes-by-electronic-funds-withdrawal",
+    "sourceLine": 126,
+    "license": "US federal government web content",
+    "quote": "A separate payment record is required for each payment request.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "U060",
+    "url": "https://www.irs.gov/payments/pay-taxes-by-electronic-funds-withdrawal",
+    "sourceLine": 128,
+    "license": "US federal government web content",
+    "quote": "A separate payment record is required for each (business or individual) estimated payment.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "U061",
+    "url": "https://www.ssa.gov/policy/docs/progdesc/sspus/govment.pdf",
+    "sourceLine": 63,
+    "license": "US federal government web content",
+    "quote": "Normally, other workers must meet both age and length of service requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U062",
+    "url": "https://www.usa.gov/military-pensions",
+    "sourceLine": 43,
+    "license": "US federal government web content",
+    "quote": "Before January 1, 2006 - You are in the legacy/high 36 retirement system.",
+    "mutation": {
+      "kind": "date",
+      "from": "January 1",
+      "to": "January 2"
+    }
+  },
+  {
+    "id": "U063",
+    "url": "https://www.irs.gov/payments/failure-to-pay-penalty",
+    "sourceLine": 286,
+    "license": "US federal government web content",
+    "quote": "The penalty you must pay is a percentage of the taxes you didn’t pay.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U064",
+    "url": "https://www.irs.gov/taxtopics/tc757",
+    "sourceLine": 108,
+    "license": "US federal government web content",
+    "quote": "You must make deposits according to one of two deposit schedules—monthly or semiweekly.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U065",
+    "url": "https://www.irs.gov/payments/simple-payment-plans-for-individuals-and-businesses",
+    "sourceLine": 106,
+    "license": "US federal government web content",
+    "quote": "All applicants for a Simple Payment Plan must be current with all filing and payment requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U066",
+    "url": "https://www.usa.gov/work-permit-ead",
+    "sourceLine": 53,
+    "license": "US federal government web content",
+    "quote": "Depending on your immigration category, your EAD work permit will be good for 1 or 2 years.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "2 years",
+      "to": "3 years"
+    }
+  },
+  {
+    "id": "U067",
+    "url": "https://www.ssa.gov/agency/glossary/",
+    "sourceLine": 126,
+    "license": "US federal government web content",
+    "quote": "People 65 years of age or older.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "65 years",
+      "to": "66 years"
+    }
+  },
+  {
+    "id": "U068",
+    "url": "https://www.ssa.gov/agency/glossary/",
+    "sourceLine": 154,
+    "license": "US federal government web content",
+    "quote": "Representative payees are required to maintain complete accounting records and periodically provide reports to Social Security.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "are required",
+      "to": "are not required"
+    }
+  },
+  {
+    "id": "U069",
+    "url": "https://www.uscis.gov/sites/default/files/err/B2%20-%20Aliens%20with%20Extraordinary%20Ability/Decisions_Issued_in_2025/MAY092025_02B2203.pdf",
+    "sourceLine": 30,
+    "license": "US federal government web content",
+    "quote": "The petition’s priority date is September 16, 2024, its filing date.",
+    "mutation": {
+      "kind": "date",
+      "from": "September 16",
+      "to": "September 17"
+    }
+  },
+  {
+    "id": "U070",
+    "url": "https://www.ssa.gov/pubs/EN-05-10012.pdf",
+    "sourceLine": 2,
+    "license": "US federal government web content",
+    "quote": "At age 65, most people in the United States should enroll in Original Medicare (Part A and Part B).",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "U071",
+    "url": "https://www.irs.gov/irm/part13/irm_13-008-001",
+    "sourceLine": 662,
+    "license": "US federal government web content",
+    "quote": "Applicants must receive a score of 50 or greater to advance to the next level of review.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U072",
+    "url": "https://www.ssa.gov/faqs/en/questions/KA-10117.html",
+    "sourceLine": 56,
+    "license": "US federal government web content",
+    "quote": "You must file separate applications for each program.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U073",
+    "url": "https://www.irs.gov/taxtopics/tc653",
+    "sourceLine": 108,
+    "license": "US federal government web content",
+    "quote": "You must file your return and pay your tax by the due date to avoid interest and penalty charges.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U074",
+    "url": "https://www.irs.gov/taxtopics/tc612",
+    "sourceLine": 157,
+    "license": "US federal government web content",
+    "quote": "You must file a tax return to claim the premium tax credit.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U075",
+    "url": "https://www.irs.gov/publications/p970",
+    "sourceLine": 910,
+    "license": "US federal government web content",
+    "quote": "When the credit must be repaid.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U076",
+    "url": "https://www.ssa.gov/ssnumber/ss5doc.htm",
+    "sourceLine": 1207,
+    "license": "US federal government web content",
+    "quote": "You: We also must see proof of your identity.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U077",
+    "url": "https://www.ssa.gov/ssnumber/ss5doc.htm",
+    "sourceLine": 1229,
+    "license": "US federal government web content",
+    "quote": "However, you must provide at least two separate documents.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U078",
+    "url": "https://www.irs.gov/payments/direct-pay-help",
+    "sourceLine": 255,
+    "license": "US federal government web content",
+    "quote": "It’s the same for most taxpayers, usually 6 months.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "6 months",
+      "to": "7 months"
+    }
+  },
+  {
+    "id": "U079",
+    "url": "https://www.irs.gov/payments/direct-pay-help",
+    "sourceLine": 237,
+    "license": "US federal government web content",
+    "quote": "The other spouse must pay their amount in their 【72†Individual Account】 or choose 【21†another payment option】.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U080",
+    "url": "https://www.uscis.gov/sites/default/files/document/guides/resources_for_grantseekers.pdf",
+    "sourceLine": 246,
+    "license": "US federal government web content",
+    "quote": "For those, grantseekers must contact local and state agencies responsible for managing the programs.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U081",
+    "url": "https://www.ssa.gov/faqs/en/questions/KA-01885.html",
+    "sourceLine": 54,
+    "license": "US federal government web content",
+    "quote": "The current full retirement age is 67 years old for people attaining age 62 in 2026.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "67 years",
+      "to": "68 years"
+    }
+  },
+  {
+    "id": "U082",
+    "url": "https://www.ssa.gov/pubs/EN-17-008.pdf",
+    "sourceLine": 2081,
+    "license": "US federal government web content",
+    "quote": "A minimum of six work credits is required, regardless of age.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "U083",
+    "url": "https://www.irs.gov/pub/irs-pdf/p1101.pdf",
+    "sourceLine": 2039,
+    "license": "US federal government web content",
+    "quote": "SAM registration must be renewed annually.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U084",
+    "url": "https://www.ssa.gov/forms/ss-5.pdf",
+    "sourceLine": 42,
+    "license": "US federal government web content",
+    "quote": "In general, you must provide your birth certificate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U085",
+    "url": "https://www.ssa.gov/forms/ss-5.pdf",
+    "sourceLine": 23,
+    "license": "US federal government web content",
+    "quote": "To apply for a replacement card, you must provide one document to prove your identity.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U086",
+    "url": "https://www.usa.gov/welfare-benefits",
+    "sourceLine": 45,
+    "license": "US federal government web content",
+    "quote": "You must be a resident of the state where you are applying.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U087",
+    "url": "https://www.ssa.gov/forms/cms-40b.pdf",
+    "sourceLine": 112,
+    "license": "US federal government web content",
+    "quote": "Your initial enrollment period lasts for 7 months.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "7 months",
+      "to": "8 months"
+    }
+  },
+  {
+    "id": "U088",
+    "url": "https://www.irs.gov/tin/itin/itin-supporting-documents",
+    "sourceLine": 149,
+    "license": "US federal government web content",
+    "quote": "One document must show your photo.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U089",
+    "url": "https://www.irs.gov/tin/itin/itin-supporting-documents",
+    "sourceLine": 201,
+    "license": "US federal government web content",
+    "quote": "It must show applicant name, photo, address and birthdate and card expiration date.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U090",
+    "url": "https://www.ssa.gov/policy/docs/progdesc/sspus/programs-for-specific-groups.html",
+    "sourceLine": 96,
+    "license": "US federal government web content",
+    "quote": "For example, a participant contributes $1,800 over a 36-month period and the Government adds $3,600 ($2 for $1 match).",
+    "mutation": {
+      "kind": "fee",
+      "from": "$2",
+      "to": "$7"
+    }
+  },
+  {
+    "id": "U091",
+    "url": "https://www.ssa.gov/benefits",
+    "sourceLine": 57,
+    "license": "US federal government web content",
+    "quote": "Have worked and paid Social Security taxes for 10 years or more.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "10 years",
+      "to": "11 years"
+    }
+  },
+  {
+    "id": "U092",
+    "url": "https://www.irs.gov/pub/irs-access/p594_accessible.pdf",
+    "sourceLine": 203,
+    "license": "US federal government web content",
+    "quote": "You should pay the full amount you owe immediately.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "U093",
+    "url": "https://www.irs.gov/pub/irs-access/p594_accessible.pdf",
+    "sourceLine": 115,
+    "license": "US federal government web content",
+    "quote": "To be eligible for a payment plan, you must file all required tax returns.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "U094",
+    "url": "https://www.usa.gov/real-id",
+    "sourceLine": 52,
+    "license": "US federal government web content",
+    "quote": "The TSA ConfirmID verification is valid for 10 days from your departure date.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "10 days",
+      "to": "11 days"
+    }
+  },
+  {
+    "id": "U095",
+    "url": "https://www.usa.gov/apply-adult-passport",
+    "sourceLine": 42,
+    "license": "US federal government web content",
+    "quote": "Application - You will need Form DS-11.",
+    "mutation": null
+  },
+  {
+    "id": "U096",
+    "url": "https://www.usa.gov/apply-adult-passport",
+    "sourceLine": 39,
+    "license": "US federal government web content",
+    "quote": "The application process for passport books and passport cards is the same.",
+    "mutation": null
+  },
+  {
+    "id": "U097",
+    "url": "https://www.irs.gov/tin/itin/itin-supporting-documents",
+    "sourceLine": 209,
+    "license": "US federal government web content",
+    "quote": "For dependents under age 6.",
+    "mutation": null
+  },
+  {
+    "id": "U098",
+    "url": "https://www.irs.gov/irm/part1/irm_01-032-005",
+    "sourceLine": 369,
+    "license": "US federal government web content",
+    "quote": "A new eCC will be required.",
+    "mutation": null
+  },
+  {
+    "id": "U099",
+    "url": "https://www.irs.gov/individuals/international-taxpayers/obtaining-an-itin-from-abroad",
+    "sourceLine": 106,
+    "license": "US federal government web content",
+    "quote": "For more information see 【68†Instructions for Form W-7 PDF】.",
+    "mutation": null
+  },
+  {
+    "id": "U100",
+    "url": "https://www.irs.gov/individuals/international-taxpayers/obtaining-an-itin-from-abroad",
+    "sourceLine": 105,
+    "license": "US federal government web content",
+    "quote": "You may also choose to submit certified copies from the issuing agency instead.",
+    "mutation": null
+  },
+  {
+    "id": "U101",
+    "url": "https://www.usa.gov/real-id",
+    "sourceLine": 48,
+    "license": "US federal government web content",
+    "quote": "There is nothing more you need to do.",
+    "mutation": null
+  },
+  {
+    "id": "U102",
+    "url": "https://www.usa.gov/voter-id",
+    "sourceLine": 40,
+    "license": "US federal government web content",
+    "quote": "Or learn 【21†how to get a voter registration card】.",
+    "mutation": null
+  },
+  {
+    "id": "U103",
+    "url": "https://www.usa.gov/voter-id",
+    "sourceLine": 59,
+    "license": "US federal government web content",
+    "quote": "Learn how to 【24†update your voter registration】 when you move or change your name.",
+    "mutation": null
+  },
+  {
+    "id": "U104",
+    "url": "https://www.usa.gov/citizenship-to-us-parent",
+    "sourceLine": 32,
+    "license": "US federal government web content",
+    "quote": "Submit Form N-600 to get a Certificate of Citizenship.",
+    "mutation": null
+  },
+  {
+    "id": "U105",
+    "url": "https://www.ssa.gov/number-card/replace-card",
+    "sourceLine": 74,
+    "license": "US federal government web content",
+    "quote": "Call TTY +1 800-325-0778 if you're deaf or hard of hearing.",
+    "mutation": null
+  },
+  {
+    "id": "U106",
+    "url": "https://www.ssa.gov/number-card/replace-card",
+    "sourceLine": 59,
+    "license": "US federal government web content",
+    "quote": "The fastest way to get a replacement card is to start your application online.",
+    "mutation": null
+  },
+  {
+    "id": "U107",
+    "url": "https://www.ssa.gov/onlineservices/",
+    "sourceLine": 165,
+    "license": "US federal government web content",
+    "quote": "Use 【63†Government to Government Services Online】.",
+    "mutation": null
+  },
+  {
+    "id": "U108",
+    "url": "https://www.ssa.gov/onlineservices/",
+    "sourceLine": 168,
+    "license": "US federal government web content",
+    "quote": "File a 【65†Representative Payee Accounting Report】 as an organization.",
+    "mutation": null
+  },
+  {
+    "id": "U109",
+    "url": "https://www.ssa.gov/ssnumber/ss5doc.htm",
+    "sourceLine": 1474,
+    "license": "US federal government web content",
+    "quote": "I-551 Permanent Resident Card.",
+    "mutation": null
+  },
+  {
+    "id": "U110",
+    "url": "https://www.ssa.gov/number-card",
+    "sourceLine": 64,
+    "license": "US federal government web content",
+    "quote": "Learn about what specific situations may allow you to 【26†request a new number】.",
+    "mutation": null
+  },
+  {
+    "id": "U111",
+    "url": "https://www.ssa.gov/redbook/eng/howtoreachus.htm",
+    "sourceLine": 53,
+    "license": "US federal government web content",
+    "quote": "Complete and submit Representative Accounting Report.",
+    "mutation": null
+  },
+  {
+    "id": "U112",
+    "url": "https://www.ssa.gov/redbook/eng/howtoreachus.htm",
+    "sourceLine": 55,
+    "license": "US federal government web content",
+    "quote": "Receive a receipt for any report you submit.",
+    "mutation": null
+  },
+  {
+    "id": "U113",
+    "url": "https://www.ssa.gov/redbook/eng/howtoreachus.htm",
+    "sourceLine": 33,
+    "license": "US federal government web content",
+    "quote": "Check the status of your benefit application or appeal.",
+    "mutation": null
+  },
+  {
+    "id": "U114",
+    "url": "https://www.ssa.gov/medicare/manage",
+    "sourceLine": 91,
+    "license": "US federal government web content",
+    "quote": "View and pay your Medicare bill.",
+    "mutation": null
+  },
+  {
+    "id": "U115",
+    "url": "https://www.ssa.gov/medicare/manage",
+    "sourceLine": 77,
+    "license": "US federal government web content",
+    "quote": "You can cancel Part A only if you pay a premium for it.",
+    "mutation": null
+  },
+  {
+    "id": "U116",
+    "url": "https://www.ssa.gov/forms/cms-40b.pdf",
+    "sourceLine": 111,
+    "license": "US federal government web content",
+    "quote": "This form is your application for the medical Insurance part of Medicare.",
+    "mutation": null
+  },
+  {
+    "id": "U117",
+    "url": "https://www.usa.gov/FAFSA",
+    "sourceLine": 58,
+    "license": "US federal government web content",
+    "quote": "This includes demonstrating financial need.",
+    "mutation": null
+  },
+  {
+    "id": "U118",
+    "url": "https://www.usa.gov/features/government-benefits-during-any-life-event",
+    "sourceLine": 34,
+    "license": "US federal government web content",
+    "quote": "Apply for financial help toward your education.",
+    "mutation": null
+  },
+  {
+    "id": "U119",
+    "url": "https://www.usa.gov/features/government-benefits-during-any-life-event",
+    "sourceLine": 40,
+    "license": "US federal government web content",
+    "quote": "Your landlord could also apply for mortgage forbearance relief and defer payments.",
+    "mutation": null
+  },
+  {
+    "id": "U120",
+    "url": "https://www.usa.gov/state-taxes",
+    "sourceLine": 27,
+    "license": "US federal government web content",
+    "quote": "Learn more about state taxes and who to contact if you need help.",
+    "mutation": null
+  }
+]

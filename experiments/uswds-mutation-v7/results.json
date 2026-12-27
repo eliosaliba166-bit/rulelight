@@ -1,0 +1,2319 @@
+{
+  "scope": "Development-exposed hypothetical edits to public USWDS guidance; not real changes or blind evidence.",
+  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "hashes": {
+    "corpus.json": "1207cfaddcf6302501404ae4b8a735365951f7d46fc0aacb8b8a0198a778f005",
+    "PLAN.md": "249d10379e387e6b9d95248f6cf774eb0c3a4634b23e42e67dafacc4b2a2f0f4",
+    "evaluate.mjs": "dbcbc3dc02b2cedf4c3d2721fb7318ccb6294e2a3ec0e7bec74da80098bfe98a"
+  },
+  "bootstrapSeed": 20270106,
+  "resamples": 2000,
+  "modes": {
+    "rules": {
+      "sentences": 120,
+      "mutations": 7,
+      "detected": 0,
+      "misses": [
+        "W002",
+        "W013",
+        "W030",
+        "W036",
+        "W075",
+        "W101",
+        "W119"
+      ],
+      "falseControls": [],
+      "unexpected": [
+        "W002",
+        "W013",
+        "W030",
+        "W036",
+        "W075",
+        "W101",
+        "W119"
+      ],
+      "extractedBoth": 0,
+      "queued": 7,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "id": "W001",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W002",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W003",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W004",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W005",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W006",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W007",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W008",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W009",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W010",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W011",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W012",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W013",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W014",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W015",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W016",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W017",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W018",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W019",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W020",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W021",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W022",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W023",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W024",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W025",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W026",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W027",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W028",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W029",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W030",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W031",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W032",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W033",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W034",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W035",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W036",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W037",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W038",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W039",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W040",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W041",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W042",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W043",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W044",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W045",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W046",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W047",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W048",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W049",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W050",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W051",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W052",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W053",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W054",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W055",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W056",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W057",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W058",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W059",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W060",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W061",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W062",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W063",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W064",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W065",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W066",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W067",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W068",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W069",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W070",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W071",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W072",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W073",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W074",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W075",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W076",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W077",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W078",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W079",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W080",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W081",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W082",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W083",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W084",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W085",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W086",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W087",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W088",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W089",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W090",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W091",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W092",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W093",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W094",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W095",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W096",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W097",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W098",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W099",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W100",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W101",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W102",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W103",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W104",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W105",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W106",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W107",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W108",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W109",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W110",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W111",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W112",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W113",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W114",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W115",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W116",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W117",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W118",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W119",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W120",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        }
+      ]
+    },
+    "hybrid": {
+      "sentences": 120,
+      "mutations": 7,
+      "detected": 0,
+      "misses": [
+        "W002",
+        "W013",
+        "W030",
+        "W036",
+        "W075",
+        "W101",
+        "W119"
+      ],
+      "falseControls": [],
+      "unexpected": [
+        "W002",
+        "W013",
+        "W030",
+        "W036",
+        "W075",
+        "W101",
+        "W119"
+      ],
+      "extractedBoth": 0,
+      "queued": 7,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "id": "W001",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W002",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W003",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W004",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W005",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W006",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W007",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W008",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W009",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W010",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W011",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W012",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W013",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W014",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W015",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W016",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W017",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W018",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W019",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W020",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W021",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W022",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W023",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W024",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W025",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W026",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W027",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W028",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W029",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W030",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W031",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W032",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W033",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W034",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W035",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W036",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W037",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W038",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W039",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W040",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W041",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W042",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W043",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W044",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W045",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W046",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W047",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W048",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W049",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W050",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W051",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W052",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W053",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W054",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W055",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W056",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W057",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W058",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W059",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W060",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W061",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W062",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W063",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W064",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W065",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W066",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W067",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W068",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W069",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W070",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W071",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W072",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W073",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W074",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W075",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W076",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W077",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W078",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W079",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W080",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W081",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W082",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W083",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W084",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W085",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W086",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W087",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W088",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W089",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W090",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W091",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W092",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W093",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W094",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W095",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W096",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W097",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W098",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W099",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W100",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W101",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W102",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W103",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W104",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W105",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W106",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W107",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W108",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W109",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W110",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W111",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W112",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W113",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W114",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W115",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W116",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W117",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W118",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "W119",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "W120",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": false
+        }
+      ]
+    }
+  }
+}

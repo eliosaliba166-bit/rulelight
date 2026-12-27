@@ -1,0 +1,9 @@
+{
+  "real-sentence-mutation-v1": "5426d9cfc7953d6de7c80bca21aa0aa4f2a4c6620a4c69eb56add87fdc0f133d",
+  "real-sentence-mutation-v2": "4949394515d08230ac99225d36a54f8efbd2237ffef3d2eed3b158e8ee04f5fc",
+  "real-sentence-mutation-v3": "e16223e2eeb147ee3a337e51ea2e859d3b8481e07fe25c914e9da4ff55b9789e",
+  "real-guidance-mutation-v4": "3ba24ebd702feb7a963772c05950e054a0ec59e5ad8f91657c729081cbfbcbb0",
+  "real-login-mutation-v5": "966e3d25683ddcedfa94f37babad9fb820d5dce34ed6d4748c7759aa9468a11e",
+  "section508-mutation-v6": "5a7fdef3d19a9936bc8b5eb5721120dcdb1ad71836de2ac0a0bef8bfe0453a07",
+  "uswds-mutation-v7": "be7f5c4c64fc6c9d2bdebab93d91566e94e0e7b892e259305ac7ec32a37045f0"
+}

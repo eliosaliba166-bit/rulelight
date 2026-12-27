@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "S001",
+    "url": "https://www.gov.uk/pay-self-assessment-tax-bill/overview",
+    "sourceLine": 104,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need a paying-in slip from HMRC (HM Revenue and Customs) to pay at a bank or building society.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S002",
+    "url": "https://www.gov.uk/government/publications/supporting-documents-for-sponsor-applications-appendix-a/appendix-a-supporting-documents-for-sponsor-licence-application-accessible-version",
+    "sourceLine": 298,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must send proof you have registered.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S003",
+    "url": "https://www.gov.uk/government/publications/supporting-documents-for-sponsor-applications-appendix-a/appendix-a-supporting-documents-for-sponsor-licence-application-accessible-version",
+    "sourceLine": 794,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must send 4 documents with your application.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S004",
+    "url": "https://www.gov.uk/government/publications/hmrc-your-guide-to-making-a-disclosure/your-guide-to-making-a-disclosure",
+    "sourceLine": 255,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must do this before you submit your disclosure.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S005",
+    "url": "https://www.gov.uk/government/publications/hmrc-your-guide-to-making-a-disclosure/your-guide-to-making-a-disclosure",
+    "sourceLine": 353,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must pay back all the Inheritance Tax you owe.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S006",
+    "url": "https://www.gov.uk/government/publications/explanatory-memorandum-revised-guidance-issued-under-s-182-of-licensing-act-2003/revised-guidance-issued-under-section-182-of-the-licensing-act-2003-september-2026-accessible-version",
+    "sourceLine": 1539,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The licensing authority is required to advertise a review application.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "S007",
+    "url": "https://www.gov.uk/theory-test",
+    "sourceLine": 74,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must pass both parts to pass the test.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S008",
+    "url": "https://www.gov.uk/theory-test",
+    "sourceLine": 124,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need a provisional driving licence to take lessons or practise.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S009",
+    "url": "https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk",
+    "sourceLine": 287,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must be over 18.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S010",
+    "url": "https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk",
+    "sourceLine": 249,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You should provide evidence to demonstrate that you are carrying out an Erasmus+ placement in the UK.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S011",
+    "url": "https://www.gov.uk/government/publications/visit-guidance/visit-caseworker-guidance-accessible--2",
+    "sourceLine": 385,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must be satisfied that the applicant is a genuine visitor.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S012",
+    "url": "https://www.gov.uk/government/publications/visit-guidance/visit-caseworker-guidance-accessible--2",
+    "sourceLine": 397,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Supporting documents should back up evidence statements made on the visa application form.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S013",
+    "url": "https://www.gov.uk/government/news/improved-self-assessment-registration-service-launched",
+    "sourceLine": 71,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "More than 640,000 customers registered for Self Assessment in the 12 months to 31 March 2026.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "12 months",
+      "to": "13 months"
+    }
+  },
+  {
+    "id": "S014",
+    "url": "https://www.gov.uk/government/publications/factsheet-childcare-registering-school-based-provision/registering-and-inspecting-school-based-provision",
+    "sourceLine": 141,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The premises must be for the sole use of the provision during the hours of operation.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S015",
+    "url": "https://www.gov.uk/court-fees-what-they-are",
+    "sourceLine": 90,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must pay fees online when you use an online service, for example to 【38†make a court claim for money】.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S016",
+    "url": "https://www.gov.uk/guidance/environment-agency-fees-and-charges",
+    "sourceLine": 232,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Applicants should set up a written agreement with the Environment Agency for the advice services they need.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S017",
+    "url": "https://www.irs.gov/publications/p17",
+    "sourceLine": 904,
+    "license": "US federal government web content",
+    "quote": "Extensions beyond 2 months.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "2 months",
+      "to": "3 months"
+    }
+  },
+  {
+    "id": "S018",
+    "url": "https://www.irs.gov/publications/p17",
+    "sourceLine": 877,
+    "license": "US federal government web content",
+    "quote": "You must request the automatic extension by the due date for your return.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S019",
+    "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+    "sourceLine": 188,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "However, directors must be aware of their legal responsibilities.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S020",
+    "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts",
+    "sourceLine": 206,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Any exemption statements must appear above the director’s signature.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S021",
+    "url": "https://www.gov.uk/register-to-vote",
+    "sourceLine": 82,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must be aged 16 or over to register.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S022",
+    "url": "https://www.gov.uk/register-to-vote",
+    "sourceLine": 92,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must be aged 14 or over to register.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S023",
+    "url": "https://www.gov.uk/tax-vehicle-without-v11-reminder",
+    "sourceLine": 80,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need to contact DVLA (Driver and Vehicle Licensing Agency) to tax by phone.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S024",
+    "url": "https://www.gov.uk/order-copy-birth-death-marriage-certificate",
+    "sourceLine": 118,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You’ll get a reply telling you how to get your copy and the cost - usually £50 plus courier fees.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£50",
+      "to": "£55"
+    }
+  },
+  {
+    "id": "S025",
+    "url": "https://www.gov.uk/government/publications/first-registrations/practice-guide-1-first-registrations",
+    "sourceLine": 381,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must sign and date the form.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S026",
+    "url": "https://www.gov.uk/government/publications/first-registrations/practice-guide-1-first-registrations",
+    "sourceLine": 378,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Evidence of identity for an unrepresented party must be supplied.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S027",
+    "url": "https://www.gov.uk/apply-to-come-to-the-uk/paying-fees-and-proving-your-identity",
+    "sourceLine": 96,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Children under 5 must go to the appointment to have a photograph taken.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S028",
+    "url": "https://www.gov.uk/government/news/new-fees-for-passport-applications",
+    "sourceLine": 79,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Customers are advised that they should apply in good time before travelling.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S029",
+    "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-legal-framework/salf203",
+    "sourceLine": 77,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "This means that a tax return is required for all sources of taxable income.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "is required",
+      "to": "is not required"
+    }
+  },
+  {
+    "id": "S030",
+    "url": "https://www.irs.gov/taxtopics/tc304",
+    "sourceLine": 105,
+    "license": "US federal government web content",
+    "quote": "You should refer to your tax software or tax professional for ways to file Form 4868 electronically.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S031",
+    "url": "https://www.gov.uk/government/publications/environmental-permitting-charges-guidance",
+    "sourceLine": 57,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "How the Environment Agency charges for activities that need an environmental permit and the charges you must pay.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S032",
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/i-130instr.pdf",
+    "sourceLine": 217,
+    "license": "US federal government web content",
+    "quote": "The two identical color passport-style photos must be 2 by 2 inches.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S033",
+    "url": "https://www.gov.uk/government/publications/dealing-with-customer-documents/dealing-with-customer-documents-accessible",
+    "sourceLine": 267,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must only use those listed on Knowledge Base.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S034",
+    "url": "https://www.gov.uk/freshwater-rod-fishing-rules",
+    "sourceLine": 63,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must follow national and local rules (byelaws) when freshwater fishing with a rod and line in England and Wales.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S035",
+    "url": "https://www.gov.uk/government/publications/myhmcts-how-to-apply-for-probate-online/apply-for-probate-with-myhmcts",
+    "sourceLine": 360,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "After you submit your application, extra copies cost £16 each.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£16",
+      "to": "£21"
+    }
+  },
+  {
+    "id": "S036",
+    "url": "https://www.gov.uk/government/publications/gratis-passport-applications-caseworker-guidance/gratis-passport-applications-how-to-apply-for-and-deal-with-them-accessible",
+    "sourceLine": 247,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The customer must send their receipts by email to CSMT.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S037",
+    "url": "https://www.gov.uk/government/news/making-registration-applications-easier-and-more-efficient",
+    "sourceLine": 69,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Organisations applying for registration or continued registration must provide details of all advisers who will be working for them.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S038",
+    "url": "https://www.gov.uk/register-birth",
+    "sourceLine": 63,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "All births in England, Wales and Northern Ireland must be registered within 42 days of the child being born.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "42 days",
+      "to": "43 days"
+    }
+  },
+  {
+    "id": "S039",
+    "url": "https://www.gov.uk/applying-for-probate/if-theres-a-will",
+    "sourceLine": 101,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need to do this in writing.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S040",
+    "url": "https://www.uscis.gov/sites/default/files/document/foia/File_Forms.pdf",
+    "sourceLine": 1714,
+    "license": "US federal government web content",
+    "quote": "You should always receive a receipt when you pay the fee.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S041",
+    "url": "https://www.gov.uk/government/publications/specified-application-forms-and-procedures/validation-variation-voiding-and-withdrawal-of-applications-accessible",
+    "sourceLine": 176,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "All mandatory sections of the application form must be completed.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S042",
+    "url": "https://www.gov.uk/government/publications/specified-application-forms-and-procedures/validation-variation-voiding-and-withdrawal-of-applications-accessible",
+    "sourceLine": 258,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "An automated reminder will also be sent after 5 days.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "5 days",
+      "to": "6 days"
+    }
+  },
+  {
+    "id": "S043",
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/i-912instr-feerule.pdf",
+    "sourceLine": 89,
+    "license": "US federal government web content",
+    "quote": "Each person requesting a fee waiver must submit an individual Form I-912.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S044",
+    "url": "https://www.gov.uk/sold-bought-vehicle",
+    "sourceLine": 96,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must 【27†tax a vehicle you’ve bought】 before you drive it, or 【28†declare it off the road (a SORN)】.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S045",
+    "url": "https://www.gov.uk/government/publications/admission-appeals-for-school-places/advice-for-parents-and-guardians-on-school-admission-appeals",
+    "sourceLine": 243,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You’ll need to explain why you believe the school should admit your child.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S046",
+    "url": "https://www.gov.uk/vehicle-tax-rate-tables",
+    "sourceLine": 91,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "This payment covers your vehicle for 12 months.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "12 months",
+      "to": "13 months"
+    }
+  },
+  {
+    "id": "S047",
+    "url": "https://www.gov.uk/vehicle-tax-rate-tables",
+    "sourceLine": 66,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You’ll then pay vehicle tax every 6 or 12 months at a different rate.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "12 months",
+      "to": "13 months"
+    }
+  },
+  {
+    "id": "S048",
+    "url": "https://www.irs.gov/individual-tax-filing",
+    "sourceLine": 107,
+    "license": "US federal government web content",
+    "quote": "April 15, 2027 is the 【14†deadline to file and pay taxes】.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 15",
+      "to": "April 16"
+    }
+  },
+  {
+    "id": "S049",
+    "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+    "sourceLine": 290,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Application fee of £135 where the applicant is a Chinese national applying in mainland China under the Chinese visa scheme.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£135",
+      "to": "£140"
+    }
+  },
+  {
+    "id": "S050",
+    "url": "https://www.gov.uk/marriage-visa/documents-you-will-need",
+    "sourceLine": 63,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must provide a passport or travel document.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S051",
+    "url": "https://www.gov.uk/marriage-visa/documents-you-will-need",
+    "sourceLine": 100,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You should get a decision within 3 weeks of your appointment.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "3 weeks",
+      "to": "4 weeks"
+    }
+  },
+  {
+    "id": "S052",
+    "url": "https://www.gov.uk/government/publications/pension-credit-technical-guidance/a-detailed-guide-to-pension-credit-for-advisers-and-others",
+    "sourceLine": 455,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "They are away for 5 weeks.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "5 weeks",
+      "to": "6 weeks"
+    }
+  },
+  {
+    "id": "S053",
+    "url": "https://www.gov.uk/driving-licence-fees",
+    "sourceLine": 159,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need a provisional driving licence to book your theory test.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S054",
+    "url": "https://www.gov.uk/become-lorry-bus-driver/applying-for-a-bus-or-lorry-provisional-entitlement",
+    "sourceLine": 111,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You should get your driving licence within 3 weeks of DVLA (Driver and Vehicle Licensing Agency) getting your application.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "3 weeks",
+      "to": "4 weeks"
+    }
+  },
+  {
+    "id": "S055",
+    "url": "https://www.gov.uk/government/publications/making-a-decision-on-an-application-ecb10/ecb10-making-a-decision-on-an-application",
+    "sourceLine": 112,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Any documents provided must be properly held by the applicant.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S056",
+    "url": "https://www.gov.uk/government/publications/confirming-identity-checks/confirming-identity-checks",
+    "sourceLine": 330,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must deal with facial matching checks in line with the Facial Matching guidance.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S057",
+    "url": "https://www.gov.uk/applying-for-probate/fees",
+    "sourceLine": 72,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You can order extra copies of the probate document for £2 each when you submit your application.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£2",
+      "to": "£7"
+    }
+  },
+  {
+    "id": "S058",
+    "url": "https://www.gov.uk/government/publications/permit-process/permit-process",
+    "sourceLine": 221,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The permit process must consider applications from any competent person.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S059",
+    "url": "https://www.gov.uk/government/publications/permit-process/permit-process",
+    "sourceLine": 228,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The Client is the party who must sign the permit terms and conditions.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S060",
+    "url": "https://www.gov.uk/government/news/second-registration-window-now-open-for-tax-advisers",
+    "sourceLine": 90,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The government is investing £36 million to modernise HMRC (HM Revenue and Customs)’s tax adviser services.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£36",
+      "to": "£41"
+    }
+  },
+  {
+    "id": "S061",
+    "url": "https://www.gov.uk/applying-for-probate/apply-for-probate",
+    "sourceLine": 70,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You’ll usually get probate within 12 weeks of submitting your application.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "12 weeks",
+      "to": "13 weeks"
+    }
+  },
+  {
+    "id": "S062",
+    "url": "https://www.gov.uk/find-a-visa-application-centre",
+    "sourceLine": 558,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Check your visa to find out when you must leave the UK.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S063",
+    "url": "https://www.gov.uk/government/publications/applications-for-a-fee-waiver-and-refunds/fee-waiver-human-rights-based-and-other-specified-applications",
+    "sourceLine": 158,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Each case must be considered on its individual merits.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S064",
+    "url": "https://www.gov.uk/government/publications/applications-for-a-fee-waiver-and-refunds/fee-waiver-human-rights-based-and-other-specified-applications",
+    "sourceLine": 494,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Where the impact is significant, you must grant the fee waiver.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S065",
+    "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor",
+    "sourceLine": 266,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The applicant must be aged 18 or over on the date of application.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S066",
+    "url": "https://www.irs.gov/newsroom/if-you-need-more-time-to-file-request-an-extension",
+    "sourceLine": 101,
+    "license": "US federal government web content",
+    "quote": "Taxes owed are still due by April 15.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 15",
+      "to": "April 16"
+    }
+  },
+  {
+    "id": "S067",
+    "url": "https://www.irs.gov/newsroom/if-you-need-more-time-to-file-request-an-extension",
+    "sourceLine": 105,
+    "license": "US federal government web content",
+    "quote": "This automatically generates an extension; no additional forms are required.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "are required",
+      "to": "are not required"
+    }
+  },
+  {
+    "id": "S068",
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/Version_Preliminar_Edicion_12-23-22_USCIS_RECHAZARA_EL_FORMULARIO_SI_SE_PRESENTA_ANTES_DEL_12-23-22_Instrucciones_del_Formulario_I-485.pdf",
+    "sourceLine": 506,
+    "license": "US federal government web content",
+    "quote": "Department of Homeland Security (DHS) filed with the Immigration Court), you should file this application with the appropriate Immigration Court.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S069",
+    "url": "https://www.gov.uk/get-a-passport-urgently",
+    "sourceLine": 69,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The earliest you can get an appointment is 2 days after you apply.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "2 days",
+      "to": "3 days"
+    }
+  },
+  {
+    "id": "S070",
+    "url": "https://www.gov.uk/government/publications/fiscal-events-2026-factsheets/timely-payments-in-income-tax-self-assessment-factsheet--2",
+    "sourceLine": 93,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Taxpayers must still file their tax returns by 31 January each year.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S071",
+    "url": "https://www.gov.uk/government/publications/vehicle-enforcement-policy/vehicle-enforcement-policy",
+    "sourceLine": 98,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The address on the V5C vehicle registration certificate (log book) must be updated separately to the driving licence address.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S072",
+    "url": "https://www.gov.uk/vehicle-tax-direct-debit/renewing",
+    "sourceLine": 86,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Your vehicle must 【33†pass an MOT】 by the time the current one runs out.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S073",
+    "url": "https://www.gov.uk/apply-for-your-full-driving-licence",
+    "sourceLine": 131,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must pass your theory test before you can book your driving test.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S074",
+    "url": "https://www.gov.uk/government/publications/application-fees-and-refunds/passport-fees-accessible",
+    "sourceLine": 272,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Foreign authorities asking for a prisoner to be deported must pay any passport fees that apply.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S075",
+    "url": "https://www.irs.gov/taxtopics/tc301",
+    "sourceLine": 102,
+    "license": "US federal government web content",
+    "quote": "For the 2025 tax return, the due date is April 15, 2026.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 15",
+      "to": "April 16"
+    }
+  },
+  {
+    "id": "S076",
+    "url": "https://www.gov.uk/apply-first-adult-passport/what-documents-you-need-to-apply",
+    "sourceLine": 64,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must send original documents.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S077",
+    "url": "https://www.gov.uk/government/publications/dealing-with-customer-documents",
+    "sourceLine": 75,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "This guidance tells HM Passport Office staff why customers must send documents to support their claim to a British passport.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S078",
+    "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+    "sourceLine": 109,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "This visa lasts 2, 5 or 10 years.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "10 years",
+      "to": "11 years"
+    }
+  },
+  {
+    "id": "S079",
+    "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+    "sourceLine": 101,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need to 【39†apply for a certificate of entitlement】 instead.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S080",
+    "url": "https://www.irs.gov/taxtopics/tc803",
+    "sourceLine": 207,
+    "license": "US federal government web content",
+    "quote": "Any tax due must be paid by the original due date.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S081",
+    "url": "https://www.irs.gov/taxtopics/tc803",
+    "sourceLine": 146,
+    "license": "US federal government web content",
+    "quote": "Submit your request at least 45 days before the return’s due date.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "45 days",
+      "to": "46 days"
+    }
+  },
+  {
+    "id": "S082",
+    "url": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+    "sourceLine": 130,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Your certificate of sponsorship must confirm this.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S083",
+    "url": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+    "sourceLine": 119,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Day 28 must be within 31 days of applying for this visa.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "31 days",
+      "to": "32 days"
+    }
+  },
+  {
+    "id": "S084",
+    "url": "https://www.irs.gov/e-file-providers/line-by-line-instructions-free-file-fillable-forms",
+    "sourceLine": 549,
+    "license": "US federal government web content",
+    "quote": "You must e-file it as an attachment to Form 1040.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S085",
+    "url": "https://www.irs.gov/e-file-providers/line-by-line-instructions-free-file-fillable-forms",
+    "sourceLine": 901,
+    "license": "US federal government web content",
+    "quote": "You must transfer the amount to Schedule 2, line 8.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S086",
+    "url": "https://www.gov.uk/government/publications/applying-for-a-passport/guidance-for-paper-passport-applications-accessible",
+    "sourceLine": 229,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must do this before you make your application.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S087",
+    "url": "https://www.gov.uk/government/publications/applying-for-a-passport/guidance-for-paper-passport-applications-accessible",
+    "sourceLine": 153,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Section 10 must be completed for: all adult and child applications.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S088",
+    "url": "https://www.gov.uk/government/publications/passport-fees/passport-fees-accessible",
+    "sourceLine": 325,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Pigeonhole the application for 1 week.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "1 week",
+      "to": "2 week"
+    }
+  },
+  {
+    "id": "S089",
+    "url": "https://www.gov.uk/government/publications/passport-fees/passport-fees-accessible",
+    "sourceLine": 500,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The counter back office examiner must check the service level on counter applications.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S090",
+    "url": "https://www.gov.uk/renew-driving-licence",
+    "sourceLine": 59,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "It costs £14 when you apply online.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£14",
+      "to": "£19"
+    }
+  },
+  {
+    "id": "S091",
+    "url": "https://www.gov.uk/renew-driving-licence",
+    "sourceLine": 144,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Your driving licence should arrive within 3 weeks.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "3 weeks",
+      "to": "4 weeks"
+    }
+  },
+  {
+    "id": "S092",
+    "url": "https://www.gov.uk/government/publications/application-for-registration-as-a-british-citizen-form-ard/guidance-on-registering-as-a-british-citizen-form-ard-accessible",
+    "sourceLine": 172,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "This means you must observe UK laws and show respect for the rights and freedoms of its citizens.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S093",
+    "url": "https://www.uscis.gov/g-1055",
+    "sourceLine": 294,
+    "license": "US federal government web content",
+    "quote": "Fee-exempt forms and filing categories list $0 as the Filing Fee.",
+    "mutation": {
+      "kind": "fee",
+      "from": "$0",
+      "to": "$5"
+    }
+  },
+  {
+    "id": "S094",
+    "url": "https://www.uscis.gov/g-1055",
+    "sourceLine": 288,
+    "license": "US federal government web content",
+    "quote": "The new filing fees are effective for filings postmarked April 1, 2024, and later.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 1",
+      "to": "April 2"
+    }
+  },
+  {
+    "id": "S095",
+    "url": "https://www.gov.uk/driving-licence-fees",
+    "sourceLine": 179,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must have an insurance policy that allows you to drive without supervision.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S096",
+    "url": "https://www.gov.uk/renew-adult-passport",
+    "sourceLine": 64,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must be aged 16 or over (or turning 16 in the next 3 weeks) to get an adult passport.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "3 weeks",
+      "to": "4 weeks"
+    }
+  },
+  {
+    "id": "S097",
+    "url": "https://www.gov.uk/applying-for-probate",
+    "sourceLine": 75,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need to apply to get probate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S098",
+    "url": "https://www.gov.uk/government/publications/supporting-documents-not-available/supporting-documents-not-available-accessible",
+    "sourceLine": 134,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must consider what else we can do to support the customer.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S099",
+    "url": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company/apply-to-extend-your-accounts-filing-deadline",
+    "sourceLine": 64,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must apply for the extension before your filing deadline.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S100",
+    "url": "https://www.gov.uk/government/publications/how-to-apply-for-help-with-a-court-or-tribunal-fee-ex160a/how-to-apply-for-help-with-fees-ex160a",
+    "sourceLine": 367,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Each person should make a separate application for help with fees.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S101",
+    "url": "https://www.gov.uk/government/publications/how-to-apply-for-help-with-a-court-or-tribunal-fee-ex160a/how-to-apply-for-help-with-fees-ex160a",
+    "sourceLine": 232,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need to give details of any children you (or your partner) support financially.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S102",
+    "url": "https://www.irs.gov/instructions/i8809",
+    "sourceLine": 246,
+    "license": "US federal government web content",
+    "quote": "You must meet at least one of the qualifying conditions.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S103",
+    "url": "https://www.irs.gov/instructions/i8809",
+    "sourceLine": 197,
+    "license": "US federal government web content",
+    "quote": "Form 8809 must be filed by the due date of the returns.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S104",
+    "url": "https://www.gov.uk/apply-first-provisional-driving-licence",
+    "sourceLine": 79,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "It costs £34 to apply online.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£34",
+      "to": "£39"
+    }
+  },
+  {
+    "id": "S105",
+    "url": "https://www.gov.uk/apply-first-provisional-driving-licence",
+    "sourceLine": 60,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "It costs £34 when you apply online.",
+    "mutation": {
+      "kind": "fee",
+      "from": "£34",
+      "to": "£39"
+    }
+  },
+  {
+    "id": "S106",
+    "url": "https://www.gov.uk/apply-blue-badge",
+    "sourceLine": 87,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "They’ll usually make a decision within 12 weeks.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "12 weeks",
+      "to": "13 weeks"
+    }
+  },
+  {
+    "id": "S107",
+    "url": "https://www.gov.uk/apply-blue-badge",
+    "sourceLine": 64,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You must reapply for a Blue Badge before your current one expires.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S108",
+    "url": "https://www.irs.gov/filing/individuals/how-to-file",
+    "sourceLine": 117,
+    "license": "US federal government web content",
+    "quote": "The tax deadline for 2026 tax returns is April 15, 2027.",
+    "mutation": {
+      "kind": "date",
+      "from": "April 15",
+      "to": "April 16"
+    }
+  },
+  {
+    "id": "S109",
+    "url": "https://www.gov.uk/apply-first-adult-passport",
+    "sourceLine": 74,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "An adult passport is valid for 10 years.",
+    "mutation": {
+      "kind": "threshold",
+      "from": "10 years",
+      "to": "11 years"
+    }
+  },
+  {
+    "id": "S110",
+    "url": "https://www.gov.uk/fishing-licences/buy-a-fishing-licence",
+    "sourceLine": 119,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Licences sent by post should arrive within 10 working days.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S111",
+    "url": "https://www.gov.uk/fishing-licences/buy-a-fishing-licence",
+    "sourceLine": 86,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "You need different permissions or licences to 【27†fish in most of Scotland and Northern Ireland】.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "You need",
+      "to": "You do not need"
+    }
+  },
+  {
+    "id": "S112",
+    "url": "https://www.gov.uk/government/publications/code-of-practice-on-eligibility-verification-notices/code-of-practice-on-eligibility-verification-notices",
+    "sourceLine": 418,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "DWP (Department for Work and Pensions) must act in accordance with its existing policies.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S113",
+    "url": "https://www.gov.uk/passport-fees",
+    "sourceLine": 65,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "If you need to 【25†get a passport urgently】, it costs more.",
+    "mutation": null
+  },
+  {
+    "id": "S114",
+    "url": "https://www.gov.uk/passport-fees",
+    "sourceLine": 82,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Choose this option on your application if you want to use it.",
+    "mutation": null
+  },
+  {
+    "id": "S115",
+    "url": "https://www.gov.uk/government/news/new-fees-for-passport-applications",
+    "sourceLine": 76,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "The government does not make any profit from the cost of passport applications.",
+    "mutation": null
+  },
+  {
+    "id": "S116",
+    "url": "https://www.gov.uk/government/publications/passport-fees/passport-fees-accessible",
+    "sourceLine": 441,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Examine the application as normal.",
+    "mutation": null
+  },
+  {
+    "id": "S117",
+    "url": "https://www.gov.uk/apply-first-adult-passport/apply-online",
+    "sourceLine": 75,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Apply and pay for your passport online.",
+    "mutation": null
+  },
+  {
+    "id": "S118",
+    "url": "https://www.gov.uk/apply-first-adult-passport/apply-online",
+    "sourceLine": 91,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "After you apply, you may be asked to 【27†attend an interview】.",
+    "mutation": null
+  },
+  {
+    "id": "S119",
+    "url": "https://www.gov.uk/government/publications/uk-passport-fees-transparency-data/uk-passport-fees-transparency-data-30-june-2026-accessible",
+    "sourceLine": 130,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "This methodology is consistent with the fee-setting powers provided under the Immigration Act 2016.",
+    "mutation": null
+  },
+  {
+    "id": "S120",
+    "url": "https://www.gov.uk/government/publications/authorisation-and-consent-needed-to-issue-a-passport/authorisation-and-consent-needed-to-issue-a-passport-accessible",
+    "sourceLine": 303,
+    "license": "OGL-3.0 (unless otherwise stated)",
+    "quote": "Children are not legally classed as adults until they are 18 years old.",
+    "mutation": null
+  }
+]

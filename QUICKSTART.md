@@ -50,6 +50,10 @@ you can attest and export the record. Any later review change clears the
 attestation. A completed record does not authorize publication. Restored records
 require a fresh attestation.
 
+Review each deadline, exemption and possible added or missing exception prompt
+in its source context. Record a reason and mark any follow-up before completing
+the review. Prompt decisions are included in the export and evidence trail.
+
 For a confirmed changed finding, choose **Prepare guidance update brief**.
 Review the source context, edit the replacement, add an owner role and
 acceptance check, then save the local draft. Open blockers prevent drafting.

@@ -23,3 +23,9 @@ export function possibleRemovedExceptions(previous,proposed){
  }).slice(0,50).map(({quote,id})=>({id:'old:'+id,quote,
   reason:'An exception or waiver is not present verbatim in the same section of the proposed notice. Check for rewording, relocation or removal.'}));
 }
+export function possibleAddedExceptions(previous,proposed){
+ return possibleRemovedExceptions(proposed,previous).map(item=>({
+  id:item.id.replace(/^old:/,'new:'),quote:item.quote,
+  reason:'An exception or waiver appears only in the proposed wording in this section. Check for rewording or relocation.'
+ }));
+}

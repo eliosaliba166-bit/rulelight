@@ -1,0 +1,306 @@
+{
+  "scope": "Retained pre-change and current structured-mutation summaries. Modal review prompts are a separate output type.",
+  "comparisons": [
+    {
+      "name": "real-sentence-mutation-v1",
+      "beforeSha256": "5426d9cfc7953d6de7c80bca21aa0aa4f2a4c6620a4c69eb56add87fdc0f133d",
+      "afterSha256": "d809d3e53a13c0461f79c9458a420103f83c228b878531c2b64ebd3438741265",
+      "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "before": {
+        "rules": {
+          "detected": 0,
+          "mutations": 112,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 112,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        }
+      },
+      "after": {
+        "rules": {
+          "detected": 0,
+          "mutations": 112,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 64
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 112,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 64
+        }
+      }
+    },
+    {
+      "name": "real-sentence-mutation-v2",
+      "beforeSha256": "4949394515d08230ac99225d36a54f8efbd2237ffef3d2eed3b158e8ee04f5fc",
+      "afterSha256": "bbbc0dc06cf9baf26a2ec55fc8fbe46bca8ccb6c5ae70c33f77518c0223b49f2",
+      "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "before": {
+        "rules": {
+          "detected": 1,
+          "mutations": 94,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        },
+        "hybrid": {
+          "detected": 1,
+          "mutations": 94,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        }
+      },
+      "after": {
+        "rules": {
+          "detected": 1,
+          "mutations": 94,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 51
+        },
+        "hybrid": {
+          "detected": 1,
+          "mutations": 94,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 51
+        }
+      }
+    },
+    {
+      "name": "real-sentence-mutation-v3",
+      "beforeSha256": "e16223e2eeb147ee3a337e51ea2e859d3b8481e07fe25c914e9da4ff55b9789e",
+      "afterSha256": "ceaac5efa015d3b5cbbd6532957cbcacddac6ecc7dfd0e1085d1340a0c7e1758",
+      "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "before": {
+        "rules": {
+          "detected": 0,
+          "mutations": 100,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 100,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        }
+      },
+      "after": {
+        "rules": {
+          "detected": 0,
+          "mutations": 100,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 95
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 100,
+          "extractedBoth": null,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 95
+        }
+      }
+    },
+    {
+      "name": "real-guidance-mutation-v4",
+      "beforeSha256": "3ba24ebd702feb7a963772c05950e054a0ec59e5ad8f91657c729081cbfbcbb0",
+      "afterSha256": "da18d5850d5c1e4ce4570948e54186142be5443048ec1306ab1b833c746c9ea3",
+      "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "before": {
+        "rules": {
+          "detected": 0,
+          "mutations": 95,
+          "extractedBoth": 0,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 95,
+          "extractedBoth": 0,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 0
+        }
+      },
+      "after": {
+        "rules": {
+          "detected": 0,
+          "mutations": 95,
+          "extractedBoth": 0,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 93
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 95,
+          "extractedBoth": 0,
+          "queued": null,
+          "falseControls": 0,
+          "unexpected": 93
+        }
+      }
+    },
+    {
+      "name": "real-login-mutation-v5",
+      "beforeSha256": "966e3d25683ddcedfa94f37babad9fb820d5dce34ed6d4748c7759aa9468a11e",
+      "afterSha256": "4fa83ef2df10169720fef8f65fa4afb0bd19daa0be4ca96171b4ee7c143cd686",
+      "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "before": {
+        "rules": {
+          "detected": 0,
+          "mutations": 12,
+          "extractedBoth": 0,
+          "queued": 120,
+          "falseControls": 0,
+          "unexpected": 0
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 12,
+          "extractedBoth": 0,
+          "queued": 120,
+          "falseControls": 0,
+          "unexpected": 0
+        }
+      },
+      "after": {
+        "rules": {
+          "detected": 0,
+          "mutations": 12,
+          "extractedBoth": 0,
+          "queued": 12,
+          "falseControls": 0,
+          "unexpected": 11
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 12,
+          "extractedBoth": 0,
+          "queued": 12,
+          "falseControls": 0,
+          "unexpected": 11
+        }
+      }
+    },
+    {
+      "name": "section508-mutation-v6",
+      "beforeSha256": "5a7fdef3d19a9936bc8b5eb5721120dcdb1ad71836de2ac0a0bef8bfe0453a07",
+      "afterSha256": "bd100624d5cf9e02383e1277dc61c2f37321b4845e6036d32e06752fa057c007",
+      "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "before": {
+        "rules": {
+          "detected": 0,
+          "mutations": 18,
+          "extractedBoth": 0,
+          "queued": 120,
+          "falseControls": 0,
+          "unexpected": 0
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 18,
+          "extractedBoth": 0,
+          "queued": 120,
+          "falseControls": 0,
+          "unexpected": 0
+        }
+      },
+      "after": {
+        "rules": {
+          "detected": 0,
+          "mutations": 18,
+          "extractedBoth": 0,
+          "queued": 18,
+          "falseControls": 0,
+          "unexpected": 16
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 18,
+          "extractedBoth": 0,
+          "queued": 18,
+          "falseControls": 0,
+          "unexpected": 16
+        }
+      }
+    },
+    {
+      "name": "uswds-mutation-v7",
+      "beforeSha256": "be7f5c4c64fc6c9d2bdebab93d91566e94e0e7b892e259305ac7ec32a37045f0",
+      "afterSha256": "b2fb898c7cdecd8bb788cff26ef3522751833189769e9c9f3753fdaef6a4c76c",
+      "beforeFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+      "afterFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "before": {
+        "rules": {
+          "detected": 0,
+          "mutations": 7,
+          "extractedBoth": 0,
+          "queued": 120,
+          "falseControls": 0,
+          "unexpected": 0
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 7,
+          "extractedBoth": 0,
+          "queued": 120,
+          "falseControls": 0,
+          "unexpected": 0
+        }
+      },
+      "after": {
+        "rules": {
+          "detected": 0,
+          "mutations": 7,
+          "extractedBoth": 0,
+          "queued": 7,
+          "falseControls": 0,
+          "unexpected": 7
+        },
+        "hybrid": {
+          "detected": 0,
+          "mutations": 7,
+          "extractedBoth": 0,
+          "queued": 7,
+          "falseControls": 0,
+          "unexpected": 7
+        }
+      }
+    }
+  ]
+}

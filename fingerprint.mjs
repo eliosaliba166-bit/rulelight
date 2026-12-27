@@ -1,6 +1,8 @@
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 export const productFiles=['core.mjs','fee-phrasing.mjs','document-list.mjs','ml.mjs','model.mjs','linking.mjs','term-ranker.mjs','manual.mjs','diff.mjs','scenario.mjs','witness.mjs','server.mjs','app.mjs','index.html','style.css'];
+productFiles.push('scoped-fee-sentence.mjs','application-cost-predicate.mjs');
+productFiles.push('relative-fees.mjs','relative-window.mjs','fee-qualification.mjs');
 productFiles.push('analysis-engine.mjs','static-config.mjs','exception-review.mjs','deadline-transitions.mjs','deadline-comparison.mjs','deadline-comparison-ui.mjs','deadline-phrasing.mjs','calendar-date.mjs','deadline-scope.mjs');
 productFiles.push('exemption-transitions.mjs');
 productFiles.push('restore.mjs');
@@ -10,6 +12,7 @@ productFiles.push('document-delta.mjs');
 productFiles.push('document-alignment.mjs');
 productFiles.push('regression-core.mjs');
 productFiles.push('review-completion.mjs');
+productFiles.push('review-signals.mjs','source-citations.mjs');
 productFiles.push('policy-review.mjs');
 productFiles.push('vendor/diff-match-patch.mjs','vendor/LICENSE.diff-match-patch');
 productFiles.push('evidence-lineage.mjs','verify-lineage.mjs');
@@ -51,6 +54,12 @@ export async function suiteFingerprint(){
   'document-transfer-v9.mjs','independent-probe/document-holdout-v9/cases.json','logic-navigation-evaluate.mjs');
  files.push('document-qualifier-evaluate.mjs','experiments/document-qualifiers/cases.json',
   'experiments/document-qualifiers/baseline.json');
+ files.push('make-claims.mjs','video-exemption-example.mjs',
+  'experiments/real-sentence-mutation-v1/corpus.json','experiments/real-sentence-mutation-v1/PLAN.md',
+  'experiments/real-sentence-mutation-v1/FROZEN.md','experiments/real-sentence-mutation-v1/evaluate.mjs');
+ files.push(...['corpus.json','PLAN.md','FROZEN.md','evaluate.mjs'].map(n=>'experiments/real-sentence-mutation-v3/'+n),
+  ...['corpus.json','PLAN.md','FROZEN.md','evaluate.mjs'].map(n=>'experiments/real-sentence-mutation-v2/'+n),
+  ...['PLAN.md','FROZEN.md','run.mjs','verifier.mjs','verifier.test.mjs'].map(n=>'experiments/ai-ablation-v1/'+n));
  files.push(...['ranker.mjs','model.json','train.mjs','evaluate.mjs','product-transfer.mjs',
   'export-model.mjs','audit-index.mjs','audit-conditionalqa.mjs','ui-flow/driver.mjs','ui-flow/run.mjs',
   'data/dev.json','data/train-subset.json','data/documents-subset.json']
@@ -64,7 +73,7 @@ export async function suiteFingerprint(){
  files.push('experiments/evidence-scope-probe/evaluate.mjs','experiments/evidence-scope-probe/PROTOCOL.md');
  files.push('experiments/evidence-scope-flow/driver.mjs','experiments/evidence-scope-flow/run.mjs');
  files.push('record-story.mjs','story-scenes.mjs','story-video-check.mjs','record-judge.mjs',
-  'judge-scenes.mjs','record-evidence.mjs','assemble-judge.mjs','check-judge-video.mjs');
+  'judge-scenes.mjs','judge-opening.mjs','record-evidence.mjs','assemble-judge.mjs','check-judge-video.mjs');
  files.push('build-chronology.mjs');
  files.push('model-trial-core-snapshot.txt');
  files.push(...['run.mjs','manual-topk.mjs','PROTOCOL.md'].map(n=>'experiments/ranker-cross-notice/'+n));
@@ -81,6 +90,27 @@ export async function suiteFingerprint(){
  files.push('experiments/fee-language-challenge/cases.json','experiments/fee-language-challenge/evaluate.mjs');
  files.push('experiments/public-notice-pairs/cases.json','experiments/public-notice-pairs/evaluate.mjs');
  files.push('experiments/public-pair-retrieval/run.mjs');
+ files.push('blind-score-store.mjs','score-blind-lib.mjs','score-blind-real.mjs','score-review-diagnostics.mjs',
+  'blind-source-audit.mjs','blind-excluded-sources.json','build-blind-exclusions.mjs');
+ files.push(...['PLAN.md','FROZEN.md','run.mjs','verifier.mjs','verifier.test.mjs'].map(n=>'experiments/ai-pair-verifier-v2/'+n));
+ files.push('experiments/source-pair-draft-flow/driver.mjs','experiments/source-pair-draft-flow/run.mjs');
+ files.push('experiments/update-brief-flow/driver.mjs','experiments/update-brief-flow/run.mjs','winner-source-audit.json','make-handoff.mjs','make-comparison.mjs');
+ files.push('experiments/finding-pages-flow/driver.mjs','experiments/finding-pages-flow/run.mjs');
+ files.push(...['corpus.json','PLAN.md','FROZEN.md','evaluate.mjs'].map(n=>'experiments/real-guidance-mutation-v4/'+n));
+ files.push('make-video-excerpt.mjs','video-public-excerpt.json');
+ files.push(...['cases.json','PLAN.md','FROZEN.md','evaluate.mjs','before.json'].map(n=>'experiments/login-help-revisions/'+n),
+  ...['corpus.json','PLAN.md','FROZEN.md','evaluate.mjs'].map(n=>'experiments/real-login-mutation-v5/'+n));
+ files.push(...['corpus.json','PLAN.md','FROZEN.md','evaluate.mjs'].map(n=>'experiments/section508-mutation-v6/'+n));
+ files.push(...['corpus.json','PLAN.md','FROZEN.md','evaluate.mjs'].map(n=>'experiments/uswds-mutation-v7/'+n));
+ files.push('prepare-video-evidence.mjs','release-gates.mjs',...['PLAN.md','FROZEN.md','run.mjs','features.mjs','model.json','results.json'].map(n=>'experiments/pairwise-ranker-v1/'+n));
+ files.push('fee-link-review.test.mjs',...['driver.mjs','run.mjs'].map(n=>'experiments/fee-link-flow/'+n));
+ files.push(...['queue-evidence-proxy','queue-evidence-proxy-v2'].flatMap(v=>
+  ['PLAN.md','FROZEN.json','run.mjs'].map(n=>'experiments/'+v+'/'+n)));
+ files.push(...['PLAN.md','FROZEN.json','run.mjs','model.json','results.json'].map(n=>'experiments/pairwise-retrieval-v1/'+n));
+ files.push(...['PLAN.md','FROZEN.json','prepare.mjs','evaluate.mjs','compare-pre.mjs','corpus.json','results.json','pre-change/manifest.json',
+  ...['real-sentence-mutation-v1','real-sentence-mutation-v2','real-sentence-mutation-v3','real-guidance-mutation-v4',
+   'real-login-mutation-v5','section508-mutation-v6','uswds-mutation-v7'].map(n=>'pre-change/'+n+'.json')]
+  .map(n=>'experiments/modal-prose-v1/'+n));
  const hashes={product:await fingerprint()};
  for(const name of files)hashes[name]=await fileHash(name);
  return crypto.createHash('sha256').update(JSON.stringify(hashes)).digest('hex');

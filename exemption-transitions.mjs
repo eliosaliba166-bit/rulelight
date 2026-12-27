@@ -10,6 +10,15 @@ export function exemptionStatements(text){
  for(const line of text.split('\n')){
   for(const part of sentence.segment(line)){
    const quote=part.segment.trim();if(!quote||quote.length>260)continue;
+   const plain=quote.match(/^([^:]{2,100}):\s*(.+)$/),body=plain?.[2]||quote;
+   const fee=body.match(/^(.+?) (under|over|aged) (\d{1,3})(?: (or younger|or older|and under|and over))? (?:are|remain) exempt from (?:the )?(?:fee|charge|payment)\.?$/i);
+   if(fee&&plain){
+    const [,rawPopulation,relation,number,tail]=fee,n=Number(number),scope=norm(plain[1]),population=norm(rawPopulation);
+    if(n<=120&&/^[a-z][a-z0-9 -]{2,80}$/.test(scope)&&/^[a-z][a-z -]{1,80}$/.test(population)){
+     let operator;if(relation.toLowerCase()==='under'&&!tail)operator='<';else if(relation.toLowerCase()==='over'&&!tail)operator='>';else if(relation.toLowerCase()==='aged'&&tail)operator=/younger|under/i.test(tail)?'<=':'>=';
+     if(operator){out.push({scope,population,document:'fee',operator,age:n,quote});if(out.length>=80)return out;continue;}
+    }
+   }
    const m=quote.match(/^For (.+?), (students|children|applicants|residents|adults|participants|members) (under|over|aged) (\d{1,3})(?: (or younger|or older|and under|and over))? (?:are|remain) exempt from (?:submitting|providing|including) (.+?)\.?$/i);
    if(!m){
     const group=quote.match(/^For (.+?), (.+?) (?:are|remain) exempt from (?:submitting|providing|including) (.+?)\.?$/i);

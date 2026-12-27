@@ -1,0 +1,3624 @@
+{
+  "scope": "Development-exposed hypothetical mutations. Local model trial.",
+  "productFingerprint": "3f47fa0234b55923e97aa7b6bdeb3ff360354dd1ff7cea197c5b809a732de78e",
+  "planSha256": "2af29d71474162778d11a72be4c66f7b9f080357df7ef799f4a8b4544ac6117d",
+  "interval": [
+    0,
+    0
+  ],
+  "decision": "no measured gain",
+  "metrics": {
+    "rules": {
+      "found": 0,
+      "total": 112,
+      "falseControls": 0,
+      "controls": 120
+    },
+    "hybrid": {
+      "found": 0,
+      "total": 112,
+      "falseControls": 0,
+      "controls": 120
+    },
+    "model": {
+      "found": 0,
+      "total": 112,
+      "falseControls": 0,
+      "controls": 120
+    },
+    "union": {
+      "found": 0,
+      "total": 112,
+      "falseControls": 0,
+      "controls": 120
+    }
+  },
+  "rows": [
+    {
+      "id": "S001",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 17.2869847
+    },
+    {
+      "id": "S001",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.9973662
+    },
+    {
+      "id": "S002",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 3.1392776999999987
+    },
+    {
+      "id": "S002",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.210557199999998
+    },
+    {
+      "id": "S003",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.778520799999999
+    },
+    {
+      "id": "S003",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.818012199999997
+    },
+    {
+      "id": "S004",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.2563707
+    },
+    {
+      "id": "S004",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.676979200000002
+    },
+    {
+      "id": "S005",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 3.9095596000000077
+    },
+    {
+      "id": "S005",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.904501399999994
+    },
+    {
+      "id": "S006",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.465926900000007
+    },
+    {
+      "id": "S006",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.008737800000002
+    },
+    {
+      "id": "S007",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.568942500000005
+    },
+    {
+      "id": "S007",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.597011899999997
+    },
+    {
+      "id": "S008",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.075753699999986
+    },
+    {
+      "id": "S008",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 21.6144798
+    },
+    {
+      "id": "S009",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.1849038
+    },
+    {
+      "id": "S009",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.168611899999989
+    },
+    {
+      "id": "S010",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 14.586319499999984
+    },
+    {
+      "id": "S010",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.4808696000000054
+    },
+    {
+      "id": "S011",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.322037500000006
+    },
+    {
+      "id": "S011",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.846436200000025
+    },
+    {
+      "id": "S012",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 13.6428701
+    },
+    {
+      "id": "S012",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.309343200000002
+    },
+    {
+      "id": "S013",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 31.07980230000001
+    },
+    {
+      "id": "S013",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 14.768817600000009
+    },
+    {
+      "id": "S014",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 13.14146470000001
+    },
+    {
+      "id": "S014",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.206997499999998
+    },
+    {
+      "id": "S015",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 7.120649199999986
+    },
+    {
+      "id": "S015",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 17.229426800000017
+    },
+    {
+      "id": "S016",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 23.77262089999998
+    },
+    {
+      "id": "S016",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 18.849909799999963
+    },
+    {
+      "id": "S017",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.2356814
+    },
+    {
+      "id": "S017",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.289670500000008
+    },
+    {
+      "id": "S018",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.059195800000045
+    },
+    {
+      "id": "S018",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.784722300000023
+    },
+    {
+      "id": "S019",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.773317299999995
+    },
+    {
+      "id": "S019",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.418880899999989
+    },
+    {
+      "id": "S020",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 11.718529299999995
+    },
+    {
+      "id": "S020",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.062168800000043
+    },
+    {
+      "id": "S021",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.759199199999973
+    },
+    {
+      "id": "S021",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.8834319000000255
+    },
+    {
+      "id": "S022",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.673407899999991
+    },
+    {
+      "id": "S022",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.777552499999991
+    },
+    {
+      "id": "S023",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.529927599999995
+    },
+    {
+      "id": "S023",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.222968900000037
+    },
+    {
+      "id": "S024",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 11.409445400000026
+    },
+    {
+      "id": "S024",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.906152700000035
+    },
+    {
+      "id": "S025",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 8.256338300000003
+    },
+    {
+      "id": "S025",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.0549265
+    },
+    {
+      "id": "S026",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.904835299999977
+    },
+    {
+      "id": "S026",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.475814799999993
+    },
+    {
+      "id": "S027",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.103695199999958
+    },
+    {
+      "id": "S027",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.224851000000024
+    },
+    {
+      "id": "S028",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 13.486676399999997
+    },
+    {
+      "id": "S028",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.971791800000006
+    },
+    {
+      "id": "S029",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.491613699999987
+    },
+    {
+      "id": "S029",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.684813399999985
+    },
+    {
+      "id": "S030",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 15.61693790000002
+    },
+    {
+      "id": "S030",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 11.482520499999984
+    },
+    {
+      "id": "S031",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 16.34540799999994
+    },
+    {
+      "id": "S031",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 13.029536599999993
+    },
+    {
+      "id": "S032",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 4.649335100000026
+    },
+    {
+      "id": "S032",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.644963800000027
+    },
+    {
+      "id": "S033",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.945640399999917
+    },
+    {
+      "id": "S033",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.461457200000063
+    },
+    {
+      "id": "S034",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.730367199999979
+    },
+    {
+      "id": "S034",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.27137750000006
+    },
+    {
+      "id": "S035",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.44122239999997
+    },
+    {
+      "id": "S035",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.7914290999999505
+    },
+    {
+      "id": "S036",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.329523199999938
+    },
+    {
+      "id": "S036",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.785814699999988
+    },
+    {
+      "id": "S037",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.919292600000045
+    },
+    {
+      "id": "S037",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.10494299999997
+    },
+    {
+      "id": "S038",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.908644800000008
+    },
+    {
+      "id": "S038",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.08572900000005
+    },
+    {
+      "id": "S039",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.725492399999988
+    },
+    {
+      "id": "S039",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.020114899999927
+    },
+    {
+      "id": "S040",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.701515899999999
+    },
+    {
+      "id": "S040",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.80774319999991
+    },
+    {
+      "id": "S041",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.199032800000044
+    },
+    {
+      "id": "S041",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.192220699999947
+    },
+    {
+      "id": "S042",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 11.85860400000005
+    },
+    {
+      "id": "S042",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.00132070000004
+    },
+    {
+      "id": "S043",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 11.872159500000068
+    },
+    {
+      "id": "S043",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.011480799999903
+    },
+    {
+      "id": "S044",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 8.044783500000019
+    },
+    {
+      "id": "S044",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 17.919342199999956
+    },
+    {
+      "id": "S045",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.530081100000068
+    },
+    {
+      "id": "S045",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.30469849999994
+    },
+    {
+      "id": "S046",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.943775800000061
+    },
+    {
+      "id": "S046",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.037161499999929
+    },
+    {
+      "id": "S047",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.257268399999942
+    },
+    {
+      "id": "S047",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.789549499999965
+    },
+    {
+      "id": "S048",
+      "control": true,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 15.245721099999965
+    },
+    {
+      "id": "S048",
+      "control": false,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 11.71798860000004
+    },
+    {
+      "id": "S049",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.239375100000062
+    },
+    {
+      "id": "S049",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.598918900000048
+    },
+    {
+      "id": "S050",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 4.282343400000013
+    },
+    {
+      "id": "S050",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.071722100000013
+    },
+    {
+      "id": "S051",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.414838599999901
+    },
+    {
+      "id": "S051",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.216301199999987
+    },
+    {
+      "id": "S052",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.2357402
+    },
+    {
+      "id": "S052",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.3945821
+    },
+    {
+      "id": "S053",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.149392899999977
+    },
+    {
+      "id": "S053",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 16.2532831
+    },
+    {
+      "id": "S054",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 19.500952099999996
+    },
+    {
+      "id": "S054",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.338886500000139
+    },
+    {
+      "id": "S055",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.717768899999792
+    },
+    {
+      "id": "S055",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.31327509999997
+    },
+    {
+      "id": "S056",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 12.147032200000016
+    },
+    {
+      "id": "S056",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.645783199999947
+    },
+    {
+      "id": "S057",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.306377099999924
+    },
+    {
+      "id": "S057",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.125215099999914
+    },
+    {
+      "id": "S058",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 10.501563199999975
+    },
+    {
+      "id": "S058",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.648002199999988
+    },
+    {
+      "id": "S059",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.024149399999995
+    },
+    {
+      "id": "S059",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 13.721393900000024
+    },
+    {
+      "id": "S060",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 20.847414499999957
+    },
+    {
+      "id": "S060",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.236207799999974
+    },
+    {
+      "id": "S061",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 10.626035000000149
+    },
+    {
+      "id": "S061",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.540605600000126
+    },
+    {
+      "id": "S062",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 12.604423699999927
+    },
+    {
+      "id": "S062",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.091569099999964
+    },
+    {
+      "id": "S063",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 3.65808219999983
+    },
+    {
+      "id": "S063",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.823790700000012
+    },
+    {
+      "id": "S064",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 14.541205599999987
+    },
+    {
+      "id": "S064",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.795835699999937
+    },
+    {
+      "id": "S065",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.561959999999963
+    },
+    {
+      "id": "S065",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.918315900000045
+    },
+    {
+      "id": "S066",
+      "control": true,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 10.3976716
+    },
+    {
+      "id": "S066",
+      "control": false,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.450672500000103
+    },
+    {
+      "id": "S067",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.259760999999941
+    },
+    {
+      "id": "S067",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.556363400000148
+    },
+    {
+      "id": "S068",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 11.338246700000019
+    },
+    {
+      "id": "S068",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.934332999999868
+    },
+    {
+      "id": "S069",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 9.961717799999985
+    },
+    {
+      "id": "S069",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.585897200000007
+    },
+    {
+      "id": "S070",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.075629600000102
+    },
+    {
+      "id": "S070",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.818386200000067
+    },
+    {
+      "id": "S071",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 14.138625599999912
+    },
+    {
+      "id": "S071",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 12.954509400000097
+    },
+    {
+      "id": "S072",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 10.203257199999877
+    },
+    {
+      "id": "S072",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.272272999999812
+    },
+    {
+      "id": "S073",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 14.698991099999985
+    },
+    {
+      "id": "S073",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.137148000000044
+    },
+    {
+      "id": "S074",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 12.88196530000004
+    },
+    {
+      "id": "S074",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.305213299999945
+    },
+    {
+      "id": "S075",
+      "control": true,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 16.744814599999923
+    },
+    {
+      "id": "S075",
+      "control": false,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.47340240000002
+    },
+    {
+      "id": "S076",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.840579600000056
+    },
+    {
+      "id": "S076",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.34361360000004
+    },
+    {
+      "id": "S077",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 14.462754399999977
+    },
+    {
+      "id": "S077",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.323797100000084
+    },
+    {
+      "id": "S078",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.398565600000088
+    },
+    {
+      "id": "S078",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.119925400000065
+    },
+    {
+      "id": "S079",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 4.737983400000027
+    },
+    {
+      "id": "S079",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.58986810000008
+    },
+    {
+      "id": "S080",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 10.39191470000008
+    },
+    {
+      "id": "S080",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.848141000000061
+    },
+    {
+      "id": "S081",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.288478700000094
+    },
+    {
+      "id": "S081",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.035073699999834
+    },
+    {
+      "id": "S082",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.599311800000025
+    },
+    {
+      "id": "S082",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.889658899999922
+    },
+    {
+      "id": "S083",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.483113099999958
+    },
+    {
+      "id": "S083",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.833361799999839
+    },
+    {
+      "id": "S084",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 4.856445199999959
+    },
+    {
+      "id": "S084",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.808655299999984
+    },
+    {
+      "id": "S085",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 4.17674170000013
+    },
+    {
+      "id": "S085",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.192612700000172
+    },
+    {
+      "id": "S086",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.3636111999999265
+    },
+    {
+      "id": "S086",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.316980099999811
+    },
+    {
+      "id": "S087",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.884700700000161
+    },
+    {
+      "id": "S087",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.4065849999999624
+    },
+    {
+      "id": "S088",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.952082099999999
+    },
+    {
+      "id": "S088",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.522460500000045
+    },
+    {
+      "id": "S089",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.026768099999986
+    },
+    {
+      "id": "S089",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.448048600000097
+    },
+    {
+      "id": "S090",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.842737700000172
+    },
+    {
+      "id": "S090",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.771723200000124
+    },
+    {
+      "id": "S091",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 6.219540700000012
+    },
+    {
+      "id": "S091",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.179477399999974
+    },
+    {
+      "id": "S092",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.0861509999998376
+    },
+    {
+      "id": "S092",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.163649899999843
+    },
+    {
+      "id": "S093",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 11.73729190000007
+    },
+    {
+      "id": "S093",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.212521199999843
+    },
+    {
+      "id": "S094",
+      "control": true,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.905940500000026
+    },
+    {
+      "id": "S094",
+      "control": false,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.332963199999883
+    },
+    {
+      "id": "S095",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 4.509846900000004
+    },
+    {
+      "id": "S095",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.761569400000153
+    },
+    {
+      "id": "S096",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.803222999999997
+    },
+    {
+      "id": "S096",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.143793000000064
+    },
+    {
+      "id": "S097",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.147099399999949
+    },
+    {
+      "id": "S097",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "exemption"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.143513299999992
+    },
+    {
+      "id": "S098",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 18.7704543000001
+    },
+    {
+      "id": "S098",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.57045129999984
+    },
+    {
+      "id": "S099",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 3.7026019999999553
+    },
+    {
+      "id": "S099",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.002552200000035
+    },
+    {
+      "id": "S100",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.215925099999877
+    },
+    {
+      "id": "S100",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.849563300000038
+    },
+    {
+      "id": "S101",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 12.385621499999893
+    },
+    {
+      "id": "S101",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 9.591914600000019
+    },
+    {
+      "id": "S102",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.29274410000001
+    },
+    {
+      "id": "S102",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.753411899999948
+    },
+    {
+      "id": "S103",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.369623499999987
+    },
+    {
+      "id": "S103",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.108214700000127
+    },
+    {
+      "id": "S104",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.142407100000186
+    },
+    {
+      "id": "S104",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.949470699999947
+    },
+    {
+      "id": "S105",
+      "control": true,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 5.934309399999911
+    },
+    {
+      "id": "S105",
+      "control": false,
+      "kind": "fee",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.292077700000023
+    },
+    {
+      "id": "S106",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 6.2676474999999625
+    },
+    {
+      "id": "S106",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.101255999999819
+    },
+    {
+      "id": "S107",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 11.913962700000033
+    },
+    {
+      "id": "S107",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.808723499999846
+    },
+    {
+      "id": "S108",
+      "control": true,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 13.57426059999992
+    },
+    {
+      "id": "S108",
+      "control": false,
+      "kind": "date",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "scope"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.217682199999923
+    },
+    {
+      "id": "S109",
+      "control": true,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 7.042894499999937
+    },
+    {
+      "id": "S109",
+      "control": false,
+      "kind": "threshold",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 6.622074199999916
+    },
+    {
+      "id": "S110",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 8.394311500000068
+    },
+    {
+      "id": "S110",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "source"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 4.720331899999874
+    },
+    {
+      "id": "S111",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 14.724571500000078
+    },
+    {
+      "id": "S111",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.621371999999974
+    },
+    {
+      "id": "S112",
+      "control": true,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.313771500000032
+    },
+    {
+      "id": "S112",
+      "control": false,
+      "kind": "obligation",
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 8.364234200000064
+    },
+    {
+      "id": "S113",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.001138299999991
+    },
+    {
+      "id": "S114",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 1,
+      "accepted": 0,
+      "rejected": [
+        "interpretation"
+      ],
+      "acceptedWrong": 0,
+      "seconds": 10.417883300000103
+    },
+    {
+      "id": "S115",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 13.55085440000007
+    },
+    {
+      "id": "S116",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 3.2880512999999336
+    },
+    {
+      "id": "S117",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 8.965755899999989
+    },
+    {
+      "id": "S118",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.204592099999776
+    },
+    {
+      "id": "S119",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 10.962913500000024
+    },
+    {
+      "id": "S120",
+      "control": true,
+      "rules": false,
+      "hybrid": false,
+      "model": false,
+      "union": false,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": [],
+      "acceptedWrong": 0,
+      "seconds": 5.472697399999946
+    }
+  ]
+}

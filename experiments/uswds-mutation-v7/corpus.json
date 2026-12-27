@@ -1,0 +1,990 @@
+[
+  {
+    "id": "W001",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/accessibility.md",
+    "blob": "c17f101f9d6335676efad01cdd292d4d66f65957",
+    "line": 37,
+    "quote": "Messages that provide advisory information but do not have the same urgency as alerts.",
+    "mutation": null
+  },
+  {
+    "id": "W002",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/date-range-picker/guidance/implementation.md",
+    "blob": "e91798501c5f6856a2342605d81ebbe246be0584",
+    "line": 8,
+    "quote": "These properties must be set before the component is initialized in order to have an effect.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "W003",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/radio-buttons/radio-buttons.md",
+    "blob": "5204e4969749c4fd3e18cf14962c370fb5fe7ed1",
+    "line": 30,
+    "quote": "Radio buttons are a common way to allow users to make a single selection from a list of options.",
+    "mutation": null
+  },
+  {
+    "id": "W004",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/usability.md",
+    "blob": "b6cf1529849f3581100cd30c1de4949a1f0112cc",
+    "line": 2,
+    "quote": "Think about how much context to provide with your message.",
+    "mutation": null
+  },
+  {
+    "id": "W005",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/in-page-navigation/in-page-navigation.md",
+    "blob": "3a9f484b167c156e13997b150e9e74da292f2d2b",
+    "line": 55,
+    "quote": "When a user clicks an item on the in-page navigation, the page smoothly scrolls to the target section.",
+    "mutation": null
+  },
+  {
+    "id": "W006",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/character-count/guidance/when-to-use.md",
+    "blob": "11d194fd5b86c16393ff5c821d9526a3edbbc1ed",
+    "line": 1,
+    "quote": "Note: this will likely increase the amount of time it takes users to submit the form because editing requires thinking.",
+    "mutation": null
+  },
+  {
+    "id": "W007",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 7,
+    "quote": "Avoid using Pagination in any context where it would be more than one line long.",
+    "mutation": null
+  },
+  {
+    "id": "W008",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/collection.md",
+    "blob": "d9243af29bc6df09e1719db16fd581c3cdf46870",
+    "line": 29,
+    "quote": "Items in a collection should be related.",
+    "mutation": null
+  },
+  {
+    "id": "W009",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/search/guidance/usability.md",
+    "blob": "c8a7b7b45979139c296f7bb3c5e4b6cf11f0f475",
+    "line": 1,
+    "quote": "Romance languages are about 20% longer than English, so account for text swell on multilingual websites.",
+    "mutation": null
+  },
+  {
+    "id": "W010",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/time-picker/guidance/usability.md",
+    "blob": "0b90d37c0ae6a13b2e37a252cf83e8860c00a5c2",
+    "line": 4,
+    "quote": "Auto-submission is also less accessible.",
+    "mutation": null
+  },
+  {
+    "id": "W011",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/text-input/guidance/accessibility.md",
+    "blob": "afc7909e743691de74b2a330c649bf2883d74700",
+    "line": 4,
+    "quote": "Use read-only behavior when users need to review or copy a value.",
+    "mutation": null
+  },
+  {
+    "id": "W012",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/guidance/usability.md",
+    "blob": "5de3ae092c7f8eb9b3fdbd098a76849e7a973b9f",
+    "line": 3,
+    "quote": "Ensure each heading is clear, concise, and unique so users can quickly understand what the content is about.",
+    "mutation": null
+  },
+  {
+    "id": "W013",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/icon/icon.md",
+    "blob": "b9c9959f474bfe969ec7e062f392064d9715d379",
+    "line": 45,
+    "quote": "Icons must be used consistently across a site or service in order to accomplish their purpose well.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "W014",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/select/guidance/usability.md",
+    "blob": "1367de99809b4c105812977bf0ffff8765554852",
+    "line": 2,
+    "quote": "Users often don’t understand how choosing an item in one impacts another.",
+    "mutation": null
+  },
+  {
+    "id": "W015",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/icon/guidance/usability.md",
+    "blob": "2e59d07269c32a690664aea0b12457bfbdc2e234",
+    "line": 6,
+    "quote": "Combine icons with text to improve clarity, and test your icons for recognition and memorability with your particular audience.",
+    "mutation": null
+  },
+  {
+    "id": "W016",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 39,
+    "quote": "We recommend using the file type rather than a product name.",
+    "mutation": null
+  },
+  {
+    "id": "W017",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/table/table.md",
+    "blob": "dc156d438a4d67d7bbd587c346387c463ce2305c",
+    "line": 54,
+    "quote": "For example, if someone is looking for how much their tax is based on their income for a particular year, it’s much easier to find the intersection of that year and income range than to scan or read an entire paragraph of text.",
+    "mutation": null
+  },
+  {
+    "id": "W018",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/modal/guidance/usability.md",
+    "blob": "2ff2a05e443740a627095b400138efd1045dfc9f",
+    "line": 5,
+    "quote": "The button text should indicate what will happen when selected and avoid ambiguity.",
+    "mutation": null
+  },
+  {
+    "id": "W019",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/checkbox/checkbox.md",
+    "blob": "5e6eee54adfe3944427ea66899fe5e505d8372f5",
+    "line": 32,
+    "quote": "If a checkbox label says “Yes, send me an email,” it’s clear what checking that box (or not checking it) will accomplish.",
+    "mutation": null
+  },
+  {
+    "id": "W020",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 19,
+    "quote": "Icon- or image-only links like social share buttons or logos do not need the same treatment as text links.",
+    "mutation": null
+  },
+  {
+    "id": "W021",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 9,
+    "quote": "Whenever there are pages missing — either between two elements, or at the end of an unbounded sequence — indicate the missing pages with an indicator like a non-selectable ellipsis.",
+    "mutation": null
+  },
+  {
+    "id": "W022",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 23,
+    "quote": "Users need enough information to make that decision - short links without context often don’t provide that.",
+    "mutation": null
+  },
+  {
+    "id": "W023",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/in-page-navigation/guidance/implementation.md",
+    "blob": "cee91358a812f6bb32fa1eae38f20d57f13d4d1f",
+    "line": 22,
+    "quote": "This set of values grows or shrinks the observable area from each side of the root element's bounding box before computing intersections.",
+    "mutation": null
+  },
+  {
+    "id": "W024",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/checkbox/guidance/usability.md",
+    "blob": "e61d3caac6c6f867339256520ee8e10f09e74d55",
+    "line": 4,
+    "quote": "Then both states can have their own clearly marked label.",
+    "mutation": null
+  },
+  {
+    "id": "W025",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/text-input/guidance/usability.md",
+    "blob": "f8911358847cc4e5a6c24e0e5dae2ab07d59891c",
+    "line": 4,
+    "quote": "If placeholder text is no longer visible after a user clicks into the field, users will no longer have that text available when they need to review their entries.",
+    "mutation": null
+  },
+  {
+    "id": "W026",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/radio-buttons/radio-buttons.md",
+    "blob": "5204e4969749c4fd3e18cf14962c370fb5fe7ed1",
+    "line": 32,
+    "quote": "Once a user selects one of the radio buttons in a group, the group can't be easily reset to displaying no radio buttons selected.",
+    "mutation": null
+  },
+  {
+    "id": "W027",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/guidance/usability.md",
+    "blob": "5de3ae092c7f8eb9b3fdbd098a76849e7a973b9f",
+    "line": 3,
+    "quote": "Don’t include additional links that take users to the same place.",
+    "mutation": null
+  },
+  {
+    "id": "W028",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 50,
+    "quote": "In these cases, use the link text like \"jump to\", \"above\" or \"below\" to tell users that the destination is elsewhere on the same page.",
+    "mutation": null
+  },
+  {
+    "id": "W029",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/site-alert/site-alert.md",
+    "blob": "a7a3cfa4c44f24cd42aca138a1269b2f790af126",
+    "line": 34,
+    "quote": "Using the same site alert treatment across agencies helps create a consistent and predictable way for users to find urgent information across all government websites.",
+    "mutation": null
+  },
+  {
+    "id": "W030",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/text-input/guidance/accessibility.md",
+    "blob": "afc7909e743691de74b2a330c649bf2883d74700",
+    "line": 5,
+    "quote": "Your application must enforce the intended behavior and explain why the field is unavailable.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "W031",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/table/table.md",
+    "blob": "dc156d438a4d67d7bbd587c346387c463ce2305c",
+    "line": 52,
+    "quote": "Users read tables one row or column at a time, making it easy to digest and compare information.",
+    "mutation": null
+  },
+  {
+    "id": "W032",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/breadcrumb/breadcrumb.md",
+    "blob": "2c0fbdb40ec588faedb5a271ac56ebb24b1e7179",
+    "line": 28,
+    "quote": "Breadcrumbs allow a user to navigate “up” to a parent section instead of “Back” to the previous page.",
+    "mutation": null
+  },
+  {
+    "id": "W033",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/table/table.md",
+    "blob": "dc156d438a4d67d7bbd587c346387c463ce2305c",
+    "line": 54,
+    "quote": "Tables also help users find specific information within a large data set.",
+    "mutation": null
+  },
+  {
+    "id": "W034",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/site-alert/guidance/usability.md",
+    "blob": "f6cba5462821f02412e6aab5d3d761f6af9a720b",
+    "line": 3,
+    "quote": "However, these colors can produce strong negative emotional reactions such as fear or panic.",
+    "mutation": null
+  },
+  {
+    "id": "W035",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 7,
+    "quote": "Don't split the navigation items over multiple lines.",
+    "mutation": null
+  },
+  {
+    "id": "W036",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/radio-buttons/radio-buttons.md",
+    "blob": "5204e4969749c4fd3e18cf14962c370fb5fe7ed1",
+    "line": 30,
+    "quote": "Since only one radio button can be selected at a time (within the same group), each available choice must be its own item and label.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "W037",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/icon/icon.md",
+    "blob": "b9c9959f474bfe969ec7e062f392064d9715d379",
+    "line": 45,
+    "quote": "Viewers should be able to trust that a certain icon always means the same thing, no matter where it’s used.",
+    "mutation": null
+  },
+  {
+    "id": "W038",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/table/guidance/accessibility.md",
+    "blob": "b7845ab5ce92daa61ad6490673e059c44186f203",
+    "line": 7,
+    "quote": "It places the element in the logical navigation flow.",
+    "mutation": null
+  },
+  {
+    "id": "W039",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/breadcrumb/breadcrumb.md",
+    "blob": "2c0fbdb40ec588faedb5a271ac56ebb24b1e7179",
+    "line": 28,
+    "quote": "Use breadcrumbs to help users navigate and understand the organization of your site.",
+    "mutation": null
+  },
+  {
+    "id": "W040",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 23,
+    "quote": "When possible, use the content of the link text itself to indicate where it goes.",
+    "mutation": null
+  },
+  {
+    "id": "W041",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/radio-buttons/radio-buttons.md",
+    "blob": "5204e4969749c4fd3e18cf14962c370fb5fe7ed1",
+    "line": 32,
+    "quote": "One possible solution would be to add a “none of the above” option to a radio button group, which would allow users to effectively unselect the other radio buttons in that group.",
+    "mutation": null
+  },
+  {
+    "id": "W042",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 1,
+    "quote": "For example, some large search results will not have a \"last\" page.",
+    "mutation": null
+  },
+  {
+    "id": "W043",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/link.md",
+    "blob": "a3cd15be5c914312b09ff8f375ec62dcdedd3526",
+    "line": 44,
+    "quote": "They can be inline or separate from the text flow.",
+    "mutation": null
+  },
+  {
+    "id": "W044",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/icon/icon.md",
+    "blob": "b9c9959f474bfe969ec7e062f392064d9715d379",
+    "line": 43,
+    "quote": "Icons serve as recognizable cues that users can understand easily — typically without thinking too hard.",
+    "mutation": null
+  },
+  {
+    "id": "W045",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/table/guidance/accessibility.md",
+    "blob": "b7845ab5ce92daa61ad6490673e059c44186f203",
+    "line": 7,
+    "quote": "This attribute does not change the tab order.",
+    "mutation": null
+  },
+  {
+    "id": "W046",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/icon-list/guidance/when-to-consider-something-else.md",
+    "blob": "7293f69a765aaa2d8ef55f4600a5a5136d770797",
+    "line": 3,
+    "quote": "The icon should only reinforce the text of the list item.",
+    "mutation": null
+  },
+  {
+    "id": "W047",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/link.md",
+    "blob": "a3cd15be5c914312b09ff8f375ec62dcdedd3526",
+    "line": 44,
+    "quote": "Be judicious with links to better identify necessary calls to action.",
+    "mutation": null
+  },
+  {
+    "id": "W048",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/identifier/guidance/implementation.md",
+    "blob": "e22208811e4a1223f7bc489b7dd40feafb852815",
+    "line": 3,
+    "quote": "Otherwise, use an image that's at least 120 pixels tall.",
+    "mutation": null
+  },
+  {
+    "id": "W049",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 5,
+    "quote": "Screen-reading software collects all page links into a single list, and users typically start with that list.",
+    "mutation": null
+  },
+  {
+    "id": "W050",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/icon/guidance/usability.md",
+    "blob": "2e59d07269c32a690664aea0b12457bfbdc2e234",
+    "line": 8,
+    "quote": "For example, make an icon part of a button or list.",
+    "mutation": null
+  },
+  {
+    "id": "W051",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 19,
+    "quote": "If users learn to associate an external link with the indicator, they will also appropriately expect that text links without an indicator are not external links.",
+    "mutation": null
+  },
+  {
+    "id": "W052",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/accessibility.md",
+    "blob": "bf774f12998e3f4128cf07f1c4205d29b604b0f6",
+    "line": 1,
+    "quote": "They should be able to activate a link by pressing the “Enter” key.",
+    "mutation": null
+  },
+  {
+    "id": "W053",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 7,
+    "quote": "Consider placing links at the beginning or end of sentences to improve readability.",
+    "mutation": null
+  },
+  {
+    "id": "W054",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/search/guidance/usability.md",
+    "blob": "c8a7b7b45979139c296f7bb3c5e4b6cf11f0f475",
+    "line": 5,
+    "quote": "If advanced search is offered, it increases the likelihood of mistakes.",
+    "mutation": null
+  },
+  {
+    "id": "W055",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/guidance/usability.md",
+    "blob": "5de3ae092c7f8eb9b3fdbd098a76849e7a973b9f",
+    "line": 9,
+    "quote": "You can help prevent this by limiting the number of items in the collection to six or fewer.",
+    "mutation": null
+  },
+  {
+    "id": "W056",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 74,
+    "quote": "One approach is to use a group email address to protect individuals.",
+    "mutation": null
+  },
+  {
+    "id": "W057",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/sidenav/guidance/usability.md",
+    "blob": "8ab615883313860c884f797afc0416886a240b96",
+    "line": 1,
+    "quote": "Use the “active” state to show users which page they have navigated to.",
+    "mutation": null
+  },
+  {
+    "id": "W058",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/identifier/guidance/implementation.md",
+    "blob": "e22208811e4a1223f7bc489b7dd40feafb852815",
+    "line": 6,
+    "quote": "Link to the \"About\" page of your parent agency's principal website.",
+    "mutation": null
+  },
+  {
+    "id": "W059",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/checkbox/checkbox.md",
+    "blob": "5e6eee54adfe3944427ea66899fe5e505d8372f5",
+    "line": 34,
+    "quote": "Checkboxes also visibly show users what’s been selected and makes it easy for them to “uncheck” an option, which can be difficult with other selection methods on a form (such as radio buttons or select menus).",
+    "mutation": null
+  },
+  {
+    "id": "W060",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 12,
+    "quote": "Some paginated content benefits from user control over the number of elements to show on each page.",
+    "mutation": null
+  },
+  {
+    "id": "W061",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/guidance/usability.md",
+    "blob": "5de3ae092c7f8eb9b3fdbd098a76849e7a973b9f",
+    "line": 1,
+    "quote": "Ensure icons or illustrations have clear meaning that add value or context to the content.",
+    "mutation": null
+  },
+  {
+    "id": "W062",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/range-slider/guidance/usability.md",
+    "blob": "f8bb5006d058705d2430c39650214dfb67fac6d4",
+    "line": 4,
+    "quote": "By setting the step to a value of 10-20% of the total range you prevent unnecessary precision and cognitive strain in your users.",
+    "mutation": null
+  },
+  {
+    "id": "W063",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/table/guidance/accessibility.md",
+    "blob": "b7845ab5ce92daa61ad6490673e059c44186f203",
+    "line": 7,
+    "quote": "This attribute assures that users navigating with a keyboard are able to select and scroll the table.",
+    "mutation": null
+  },
+  {
+    "id": "W064",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/collection.md",
+    "blob": "d9243af29bc6df09e1719db16fd581c3cdf46870",
+    "line": 29,
+    "quote": "Consider limiting the number of items in each collection to six or fewer.",
+    "mutation": null
+  },
+  {
+    "id": "W065",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/usability.md",
+    "blob": "b6cf1529849f3581100cd30c1de4949a1f0112cc",
+    "line": 1,
+    "quote": "Add any additional alert details in the body text of the alert.",
+    "mutation": null
+  },
+  {
+    "id": "W066",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/guidance/usability.md",
+    "blob": "5de3ae092c7f8eb9b3fdbd098a76849e7a973b9f",
+    "line": 2,
+    "quote": "This promotes consistent alignment and easy scannability.",
+    "mutation": null
+  },
+  {
+    "id": "W067",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/in-page-navigation/in-page-navigation.md",
+    "blob": "3a9f484b167c156e13997b150e9e74da292f2d2b",
+    "line": 55,
+    "quote": "This component is most suited for lengthy pages.",
+    "mutation": null
+  },
+  {
+    "id": "W068",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/accessibility.md",
+    "blob": "c17f101f9d6335676efad01cdd292d4d66f65957",
+    "line": 1,
+    "quote": "Users should be able to understand the purpose of the alert without relying solely on its color or the shape of its icon.",
+    "mutation": null
+  },
+  {
+    "id": "W069",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/collection.md",
+    "blob": "d9243af29bc6df09e1719db16fd581c3cdf46870",
+    "line": 27,
+    "quote": "Each item in the collection includes a headline that links to another page and (optionally) a small image, descriptive text, and metadata such as date, time, byline, and tags.",
+    "mutation": null
+  },
+  {
+    "id": "W070",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/button/guidance/accessibility.md",
+    "blob": "7528b97c8294c49e12d1891c46526c3a598b4a9d",
+    "line": 3,
+    "quote": "Pressing the Space key triggers a button, but pressing the Enter key triggers a link.",
+    "mutation": null
+  },
+  {
+    "id": "W071",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/checkbox/guidance/usability.md",
+    "blob": "e61d3caac6c6f867339256520ee8e10f09e74d55",
+    "line": 6,
+    "quote": "When mixed, tiles can appear to indicate a bias or preference toward that option.",
+    "mutation": null
+  },
+  {
+    "id": "W072",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/collection.md",
+    "blob": "d9243af29bc6df09e1719db16fd581c3cdf46870",
+    "line": 29,
+    "quote": "Be selective about what content you show in each collection.",
+    "mutation": null
+  },
+  {
+    "id": "W073",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/checkbox/guidance/usability.md",
+    "blob": "e61d3caac6c6f867339256520ee8e10f09e74d55",
+    "line": 5,
+    "quote": "Consider using the tile variant for larger touch targets.",
+    "mutation": null
+  },
+  {
+    "id": "W074",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 74,
+    "quote": "You can also consider using a contact form instead of showing email addresses.",
+    "mutation": null
+  },
+  {
+    "id": "W075",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/modal/guidance/implementation.md",
+    "blob": "ebde50d4fc84adaa97d827373c859602754574ac",
+    "line": 5,
+    "quote": "Closers may have event listeners attached to them.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "W076",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/usability.md",
+    "blob": "b6cf1529849f3581100cd30c1de4949a1f0112cc",
+    "line": 2,
+    "quote": "Write the message in concise, human-readable language; avoid jargon and computer code.",
+    "mutation": null
+  },
+  {
+    "id": "W077",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/link.md",
+    "blob": "a3cd15be5c914312b09ff8f375ec62dcdedd3526",
+    "line": 44,
+    "quote": "Links are navigational elements that direct visitors to other locations, either on the same page or to a different page or site.",
+    "mutation": null
+  },
+  {
+    "id": "W078",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/guidance/usability.md",
+    "blob": "5de3ae092c7f8eb9b3fdbd098a76849e7a973b9f",
+    "line": 5,
+    "quote": "If there's a location that collects more comprehensive results related to the theme, add a link to that location.",
+    "mutation": null
+  },
+  {
+    "id": "W079",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/search/guidance/usability.md",
+    "blob": "c8a7b7b45979139c296f7bb3c5e4b6cf11f0f475",
+    "line": 1,
+    "quote": "This allows users to enter multiple search terms and still be able to see all of them.",
+    "mutation": null
+  },
+  {
+    "id": "W080",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/collection.md",
+    "blob": "d9243af29bc6df09e1719db16fd581c3cdf46870",
+    "line": 29,
+    "quote": "This could be by publication date (for instance, all the content was posted in the last week), by content type (all articles, events, or blog posts), or by subject (all items relate to the same topic or theme).",
+    "mutation": null
+  },
+  {
+    "id": "W081",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 11,
+    "quote": "This includes links behind a login or other authentication like a paywall.",
+    "mutation": null
+  },
+  {
+    "id": "W082",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/modal/guidance/when-to-use.md",
+    "blob": "3b5e79578181f91bbd7f4d5fb27cf030974156a7",
+    "line": 7,
+    "quote": "It also means there needs to be a clear way to accept or reject the content in the modal.",
+    "mutation": null
+  },
+  {
+    "id": "W083",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/breadcrumb/breadcrumb.md",
+    "blob": "2c0fbdb40ec588faedb5a271ac56ebb24b1e7179",
+    "line": 28,
+    "quote": "It's like a path from the current page back to the home page, showing each level of organization in-between.",
+    "mutation": null
+  },
+  {
+    "id": "W084",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/accessibility.md",
+    "blob": "c17f101f9d6335676efad01cdd292d4d66f65957",
+    "line": 3,
+    "quote": "For informative alert types, consider using “Announcement” or a more precise term as the first word.",
+    "mutation": null
+  },
+  {
+    "id": "W085",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/footer/guidance/usability.md",
+    "blob": "fa7ecffa067a373b392b82e6b1a45f76a66f6a7d",
+    "line": 5,
+    "quote": "Physical addresses should live on contact pages users can navigate to from the accordion links.",
+    "mutation": null
+  },
+  {
+    "id": "W086",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/checkbox/checkbox.md",
+    "blob": "5e6eee54adfe3944427ea66899fe5e505d8372f5",
+    "line": 34,
+    "quote": "It’s common to include “check all that apply” instructions with checkboxes to let users know it’s okay to select more than one option at a time.",
+    "mutation": null
+  },
+  {
+    "id": "W087",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 23,
+    "quote": "By itself, an external link indicator (like an icon) can be ambiguous.",
+    "mutation": null
+  },
+  {
+    "id": "W088",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 1,
+    "quote": "Users should also know if the set is unbounded and has no discrete length.",
+    "mutation": null
+  },
+  {
+    "id": "W089",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 1,
+    "quote": "The USWDS Pagination component will always show the last page of the set as a navigable link, or show an ellipsis at the end of the links if the set is unbounded.",
+    "mutation": null
+  },
+  {
+    "id": "W090",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/modal/guidance/usability.md",
+    "blob": "2ff2a05e443740a627095b400138efd1045dfc9f",
+    "line": 7,
+    "quote": "Components such as accordions and form fields often don’t scale well for mobile users and they can easily lose context that they’re viewing a modal.",
+    "mutation": null
+  },
+  {
+    "id": "W091",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/input-prefix-suffix/guidance/when-to-use.md",
+    "blob": "819d69c5602b230c8ac8c6e93a0aab20326a5549",
+    "line": 1,
+    "quote": "Some common examples include units of measurement (like lbs or ft), symbols (like $ or %), or even icons (like showing an eye for password visibility).",
+    "mutation": null
+  },
+  {
+    "id": "W092",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 39,
+    "quote": "For file size, use the number of pages in the document or the size in MB or KB if the document is not paginated.",
+    "mutation": null
+  },
+  {
+    "id": "W093",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/date-range-picker/guidance/implementation.md",
+    "blob": "e91798501c5f6856a2342605d81ebbe246be0584",
+    "line": 1,
+    "quote": "These properties can be set or adjusted at any time before or after initialization in order to have an effect.",
+    "mutation": null
+  },
+  {
+    "id": "W094",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/identifier/guidance/implementation.md",
+    "blob": "e22208811e4a1223f7bc489b7dd40feafb852815",
+    "line": 6,
+    "quote": "If your site includes multiple parents, include only the organization highest in the hierarchy in this link.",
+    "mutation": null
+  },
+  {
+    "id": "W095",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 5,
+    "quote": "When they do so, they will not be able to tell the difference between links with similar wording.",
+    "mutation": null
+  },
+  {
+    "id": "W096",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/sidenav/guidance/usability.md",
+    "blob": "8ab615883313860c884f797afc0416886a240b96",
+    "line": 3,
+    "quote": "Usability test to find the right balance between breadth and depth.",
+    "mutation": null
+  },
+  {
+    "id": "W097",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/input-mask/guidance/implementation.md",
+    "blob": "a94667213ba13562eb0237c32548baaad7867c32",
+    "line": 1,
+    "quote": "The examples in the Preview section, above, are common input masks, but you can adapt the code to meet the needs of your project.",
+    "mutation": null
+  },
+  {
+    "id": "W098",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/text-input/guidance/usability.md",
+    "blob": "f8911358847cc4e5a6c24e0e5dae2ab07d59891c",
+    "line": 1,
+    "quote": "Do not require users to write paragraphs of text into a single-line input box; use a text area instead.",
+    "mutation": null
+  },
+  {
+    "id": "W099",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/file-input/guidance/usability.md",
+    "blob": "565807dddbd8596b1c651c73aa02e780650c03d4",
+    "line": 1,
+    "quote": "Be flexible with file types to avoid unnecessary software requirements.",
+    "mutation": null
+  },
+  {
+    "id": "W100",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/icon/icon.md",
+    "blob": "b9c9959f474bfe969ec7e062f392064d9715d379",
+    "line": 45,
+    "quote": "For example, using an envelope icon for both email and a mailing address would likely confuse people.",
+    "mutation": null
+  },
+  {
+    "id": "W101",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/modal/guidance/usability.md",
+    "blob": "2ff2a05e443740a627095b400138efd1045dfc9f",
+    "line": 11,
+    "quote": "Lengthy content can be problematic because it pushes buttons out of a user’s initial view, which may cause confusion.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "W102",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/accessibility.md",
+    "blob": "c17f101f9d6335676efad01cdd292d4d66f65957",
+    "line": 46,
+    "quote": "Messages that provide information the user would want to be able to easily find, but are not important enough to interrupt user workflow.",
+    "mutation": null
+  },
+  {
+    "id": "W103",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/identifier/guidance/implementation.md",
+    "blob": "e22208811e4a1223f7bc489b7dd40feafb852815",
+    "line": 4,
+    "quote": "If your agency has a version of its logo intended for dark backgrounds, use that version.",
+    "mutation": null
+  },
+  {
+    "id": "W104",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/in-page-navigation/guidance/implementation.md",
+    "blob": "cee91358a812f6bb32fa1eae38f20d57f13d4d1f",
+    "line": 22,
+    "quote": "It can accept values similar to the CSS margin property, and can be percentages.",
+    "mutation": null
+  },
+  {
+    "id": "W105",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/text-input/guidance/accessibility.md",
+    "blob": "afc7909e743691de74b2a330c649bf2883d74700",
+    "line": 3,
+    "quote": "Each field needs to be labeled for a screen reader and the labels for fields broken into segments are often not meaningful.",
+    "mutation": null
+  },
+  {
+    "id": "W106",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 23,
+    "quote": "Plain, straightforward text can be the best way to communicate to users that a link will take them away from your site, which can be useful whether the external link is to either a government or a non-government site.",
+    "mutation": null
+  },
+  {
+    "id": "W107",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 1,
+    "quote": "This is most commonly accomplished by always showing the last page as the last item in the pagination navigation.",
+    "mutation": null
+  },
+  {
+    "id": "W108",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/time-picker/guidance/usability.md",
+    "blob": "0b90d37c0ae6a13b2e37a252cf83e8860c00a5c2",
+    "line": 4,
+    "quote": "Offer a “submit” button at the end of the form instead.",
+    "mutation": null
+  },
+  {
+    "id": "W109",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 35,
+    "quote": "In addition to this site-level notice, consider adding additional non-endorsement statements on individual pages with non-federal links.",
+    "mutation": null
+  },
+  {
+    "id": "W110",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/guidance/usability.md",
+    "blob": "5de3ae092c7f8eb9b3fdbd098a76849e7a973b9f",
+    "line": 1,
+    "quote": "Avoid repeating placeholder images.",
+    "mutation": null
+  },
+  {
+    "id": "W111",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/checkbox/guidance/usability.md",
+    "blob": "e61d3caac6c6f867339256520ee8e10f09e74d55",
+    "line": 7,
+    "quote": "This helps users easily find the option they’re looking for.",
+    "mutation": null
+  },
+  {
+    "id": "W112",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/pagination/guidance/usability.md",
+    "blob": "62b74c31e2011741f9d89e1ba9ecfce75bd07e19",
+    "line": 10,
+    "quote": "Focus on the essential actions and avoid adding more items to Pagination just to fill space.",
+    "mutation": null
+  },
+  {
+    "id": "W113",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/in-page-navigation/in-page-navigation.md",
+    "blob": "3a9f484b167c156e13997b150e9e74da292f2d2b",
+    "line": 55,
+    "quote": "In-page navigation helps users understand the contents of a page and navigate to the section they need to read.",
+    "mutation": null
+  },
+  {
+    "id": "W114",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/site-alert/site-alert.md",
+    "blob": "a7a3cfa4c44f24cd42aca138a1269b2f790af126",
+    "line": 34,
+    "quote": "When your agency has urgent information to share with the public, it’s essential that it stands out from other content on the site.",
+    "mutation": null
+  },
+  {
+    "id": "W115",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/collection/collection.md",
+    "blob": "d9243af29bc6df09e1719db16fd581c3cdf46870",
+    "line": 25,
+    "quote": "The collection component offers users a way to view short descriptions of related content, providing a simple way to access the original source to learn more.",
+    "mutation": null
+  },
+  {
+    "id": "W116",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 5,
+    "quote": "Vague and repetitive text like “click here” or “read more” is unhelpful to those using screen-reading software.",
+    "mutation": null
+  },
+  {
+    "id": "W117",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 63,
+    "quote": "Be sure to include the country code in phone numbers to support international users.",
+    "mutation": null
+  },
+  {
+    "id": "W118",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/link/guidance/usability-should.md",
+    "blob": "57ad0210c86370e21cd153cc67ee5ad9a109819e",
+    "line": 23,
+    "quote": "Adding plain text can help make any link destination more clear.",
+    "mutation": null
+  },
+  {
+    "id": "W119",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/alert/guidance/usability.md",
+    "blob": "b6cf1529849f3581100cd30c1de4949a1f0112cc",
+    "line": 2,
+    "quote": "For example, a system status message may require more contextual information than a validation message.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "W120",
+    "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/_components/modal/guidance/when-to-use.md",
+    "blob": "3b5e79578181f91bbd7f4d5fb27cf030974156a7",
+    "line": 14,
+    "quote": "Typically these modals don’t require a user to take action other than closing it.",
+    "mutation": null
+  }
+]

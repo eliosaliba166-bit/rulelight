@@ -58,6 +58,27 @@ export function suggestLinks(claims,{useModel=true,candidatePolicy='guarded'}={}
    out.push({id,scope:a.scope,oldField:a.field,newField:b.field,score,modelScore,oldQuote:a.quote,newQuote:b.quote,
     ...(identityCandidate?{reason:'Identity wording needs review'}:spellingCandidate?{reason:'Spelling or number needs review'}:{})});
  }
+ // A generic fee can refer to an application, renewal or replacement fee.
+ // The scope and currency must match. The source does not establish the
+ // subtype, so the reviewer must explicitly decide whether to link them.
+ const feeClaims=claims.filter(c=>c.kind==='amount'&&/^(?:(?:application|renewal|replacement) )?fee [A-Z]{3}$/.test(c.field));
+ const feeKey=c=>JSON.stringify([c.version,c.scope,c.field]);
+ const counts=new Map();
+ for(const c of feeClaims)counts.set(feeKey(c),(counts.get(feeKey(c))||0)+1);
+ for(const a of feeClaims.filter(c=>c.version==='old'))for(const b of feeClaims.filter(c=>c.version==='new')){
+  const x=a.field.match(/^(?:(application|renewal|replacement) )?fee ([A-Z]{3})$/);
+  const y=b.field.match(/^(?:(application|renewal|replacement) )?fee ([A-Z]{3})$/);
+  if(a.scope!==b.scope||x[2]!==y[2]||!!x[1]===!!y[1]||
+   counts.get(feeKey(a))!==1||counts.get(feeKey(b))!==1||
+   counts.has(feeKey({...a,version:'new'}))||counts.has(feeKey({...b,version:'old'})))continue;
+  const id=JSON.stringify([a.scope,a.field,b.field]);
+  if(seen.has(id))continue;seen.add(id);
+  const ta=new Set(tokens(a.field)),tb=new Set(tokens(b.field));
+  const common=[...ta].filter(t=>tb.has(t)).length;
+  out.push({id,scope:a.scope,oldField:a.field,newField:b.field,
+   score:common/Math.max(1,new Set([...ta,...tb]).size),modelScore:null,oldQuote:a.quote,newQuote:b.quote,
+   reason:'Generic fee wording needs confirmation of the fee type and basis'});
+ }
  // All candidates must reach the review gate. Truncating this list can turn
  // unresolved terminology into apparent additions or omissions.
  return out.sort((a,b)=>(b.modelScore??b.score)-(a.modelScore??a.score)||b.score-a.score||a.id.localeCompare(b.id));

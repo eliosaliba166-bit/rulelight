@@ -4,6 +4,57 @@ const normalize=s=>String(s??'').toLowerCase().trim().replace(/^(?:an?|the)\s+/,
 const documentWord=/\b(document|evidence|proof|passport|licen[cs]e|certificate|statement|letter|form|card|photo(?:graph)?|copy|copies|record|declaration|permit|transcript|report|attachment|resume|cv|number|contract|proposal|plan|bill|id)\b/i;
 const unsafe=/\b(and|either|both|neither|not|no|only|if|unless|except|when|where|provided|otherwise|but|may|must|should|or|without)\b/i;
 const simple=s=>s.length>=2&&s.length<=100&&/^[a-z0-9][a-z0-9 '’()-]*$/i.test(s)&&!unsafe.test(s);
+// Match only a single explicit modal in an otherwise identical sentence.
+// This reports wording, without inferring legal force or applicability.
+export function modalWording(item){
+ if(!item||typeof item.quote!=='string'||item.quote.length>600||
+  !['old','new'].includes(item.version)||item.contextQuote||item.scopeQuote)return null;
+ const quote=item.quote.trim();
+ const matches=[...quote.matchAll(/\b(?:must not|shall not|should not|may not|must|shall|should|may)\b/g)];
+ if(matches.length!==1)return null;
+ const m=matches[0],before=quote.slice(0,m.index),after=quote.slice(m.index+m[0].length);
+ if(!/[a-z]/i.test(before)||!/^\s+[a-z]/.test(after)||/[\n;!?]/.test(quote))return null;
+ const normalizePart=s=>s.toLowerCase().replace(/\s+/g,' ');
+ const subject=JSON.stringify([normalizePart(before),normalizePart(after)]);
+ return {scope:'matched sentence wording',dimension:'Modal wording',subject,
+  value:m[0],display:m[0],version:item.version,quote:item.quote,sourceId:item.id,
+  scopeHint:item.scopeHint||''};
+}
+function modalWordingReviews(coverage){
+ const groups=new Map();
+ for(const item of coverage){
+  const p=modalWording(item);if(!p)continue;
+  const key=JSON.stringify([p.scopeHint,p.subject]);
+  if(!groups.has(key))groups.set(key,{old:[],new:[]});
+  groups.get(key)[p.version].push(p);
+ }
+ const out=[];
+ for(const [key,sides] of groups){
+  if(sides.old.length!==1||sides.new.length!==1)continue;
+  const a=sides.old[0],b=sides.new[0];if(a.value===b.value)continue;
+  const claim=p=>({scope:p.scope,field:'Modal wording',kind:'policy-wording',
+   version:p.version,quote:p.quote});
+  out.push({id:'modal-review:'+encodeURIComponent(key),type:'policy-review',scope:a.scope,
+   field:'Modal wording',dimension:a.dimension,
+   effect:'The wording changes from “'+a.display+'” to “'+b.display+'”. Check the surrounding context and scope.',
+   policyTarget:{scope:b.scope,dimension:b.dimension,subject:b.subject,value:b.value,display:b.display},
+   sourceIds:[a.sourceId,b.sourceId].filter(Boolean),old:[claim(a)],next:[claim(b)]});
+ }
+ return out;
+}
+// A time limit in a service-scoped requirement is wording for review. An
+// unstated starting event never becomes a calculated calendar deadline.
+export function scopedRequirementTiming(item){
+ if(!item||typeof item.quote!=='string'||!['old','new'].includes(item.version)||item.contextQuote||item.scopeQuote)return null;
+ const m=item.quote.match(/^([a-z][a-z0-9 -]{1,80}):\s*(?:applicants|you) must (?:provide|submit|supply) (.+?)(?: within ([1-9]\d{0,3}) (?:(calendar|business|working) )?days?)?\.?$/i);
+ if(!m)return null;
+ const scope=normalize(m[1]),doc=normalize(m[2]);
+ if(!simple(scope)||!simple(doc)||!documentWord.test(doc)||/\b(?:within|before|after|from|days?|who|their|your)\b/i.test(doc)||
+  /\b(?:this|that|proposed|example)\b/i.test(scope))return null;
+ const timing=m[3]?'within '+m[3]+' '+(m[4]?m[4].toLowerCase()+' ':'')+(Number(m[3])===1?'day':'days'):'no time limit stated in this sentence';
+ return {scope,dimension:'Requirement timing',subject:doc,value:timing,display:timing,
+  version:item.version,quote:item.quote,sourceId:item.id};
+}
 function options(raw){
  const text=raw.trim().replace(/^(?:either|one of)\s+/i,'');
  // An unmarked conjunction can mean a bundle, so never flatten it into choices.
@@ -67,9 +118,20 @@ export function parsePolicyStatement(item){
   const display=(status?'not required':'required')+' '+operator+' '+condition;
   return result('Requirement condition',doc,normalize(display),display);
  }
+ // Active instructions retain the condition and its polarity. Do not infer
+ // which applicants a condition covers beyond the wording supplied.
+ r=body.match(/^(?:you|applicants) (must|need to|do not need to|no longer need to) (?:provide|submit|supply) (.+?) (if|unless|when) (.+)$/i);
+ if(r){
+  const doc=normalize(r[2]),condition=r[4].trim();
+  if(!simple(doc)||!documentWord.test(doc)||!condition||condition.length>140||
+   /[;.!?]|\b(?:except|unless|if|otherwise)\b/i.test(condition))return null;
+  const negative=/^(?:do not|no longer)/i.test(r[1]);
+  const display=(negative?'not required':'required')+' '+r[3].toLowerCase()+' '+condition;
+  return result('Requirement condition',doc,normalize(display),display);
+ }
  // Prefix conditions retain their operator and wording. No implication or
  // equivalence between different conditions is inferred.
- r=body.match(/^(if|unless|when) (.+?),\s*applicants must (?:provide|submit) (.+)$/i);
+ r=body.match(/^(if|unless|when) (.+?),\s*(?:applicants|you) (?:must|need to) (?:provide|submit|supply) (.+)$/i);
  if(r){
   const doc=normalize(r[3]),condition=r[2].trim();
   if(!simple(doc)||!documentWord.test(doc)||!condition||condition.length>140||
@@ -208,7 +270,7 @@ export function policyReviews(coverage,claims=[]){
  const single=['old','new'].every(v=>[...byVersion[v]].filter(q=>q!==sharedContext).length===1);
  for(const item of items){
   const sourceKey=JSON.stringify([item.version,item.quote]);if(seen.has(sourceKey))continue;seen.add(sourceKey);
-  const parsed=parsePolicyStatement(item)||(single&&item.quote!==sharedContext?standaloneConstraint(item):null);if(!parsed)continue;
+  const parsed=parsePolicyStatement(item)||scopedRequirementTiming(item)||(single&&item.quote!==sharedContext?standaloneConstraint(item):null);if(!parsed)continue;
   const key=JSON.stringify([parsed.scope,parsed.dimension,parsed.subject]);
   if(!groups.has(key))groups.set(key,{old:[],new:[]});
   groups.get(key)[parsed.version].push(parsed);
@@ -229,7 +291,8 @@ export function policyReviews(coverage,claims=[]){
     display:b.display,...(contextSources.length?{context:sharedContext}:{})},
    ...(impact?{impact}:{}),sourceIds:[a.sourceId,b.sourceId,...contextSources.map(c=>c.id)].filter(Boolean),old:[claim(a)],next:[claim(b)]});
  }
- return out;
+ const used=new Set(out.flatMap(f=>f.sourceIds));
+ return [...out,...modalWordingReviews(coverage.filter(c=>!used.has(c.id)))];
 }
 
 // Similar references in opposing instructions can be related without being

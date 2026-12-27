@@ -1,0 +1,13 @@
+{
+  "scope": "development-exposed",
+  "hashes": {
+    "experiments/pairwise-retrieval-v1/PLAN.md": "1d310e0e260855741009eac9fdaad6ac91b676792d9a6f7d46cfe68d09cce7ae",
+    "experiments/pairwise-retrieval-v1/run.mjs": "84ee551e4e9f18fab2376bf6f49e2bb7ff88c483b535fa2ead04fe3b0b713206",
+    "experiments/conditionalqa/data/train-subset.json": "bf5023164c4b9525860b0a6e59f05207201f60c306a863ecdcd93a79786d24ea",
+    "experiments/conditionalqa/data/dev.json": "a2e31a681f1e7fa82c0eb951fbb90023beeff38ab2f6c68bf7735f6596e9d4a5",
+    "experiments/conditionalqa/data/documents-subset.json": "50f407cf60fb2ba5dbe9512a86546c2816f1d69a6436292602480be486c653e5",
+    "evidence-ranker.mjs": "03a4dd2e1b62304a2335ff7c90df538c85c25402ed2420ba7e25fff67319ae0b",
+    "evidence-ranker-model.mjs": "ab0095b770d43e106402e802fd7318dde94ca9b38f741382ef9beb2cd18f2069",
+    "evidence-passages.mjs": "116c06863f1ea17bbf1f3dd66abc773df1c03b083f57044d6455c631c4cc2cd9"
+  }
+}

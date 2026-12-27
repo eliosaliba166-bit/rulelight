@@ -1,0 +1,906 @@
+{
+  "label": "development-exposed",
+  "source": "blind-real-v1 public.json + gold.json",
+  "pairs": 121,
+  "inScope": {
+    "n": 15,
+    "structured": 8,
+    "surfaced": 15
+  },
+  "unchangedControls": {
+    "n": 40,
+    "structured": 0
+  },
+  "wordingOnly": {
+    "n": 32,
+    "structured": 1
+  },
+  "rows": [
+    {
+      "id": "P0000",
+      "kind": "numeric_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0001",
+      "kind": "numeric_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "condition added"
+      ]
+    },
+    {
+      "id": "P0005",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0008",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0013",
+      "kind": "date",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "date changed",
+        "date changed"
+      ]
+    },
+    {
+      "id": "P0017",
+      "kind": "threshold",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "threshold changed",
+        "threshold changed"
+      ]
+    },
+    {
+      "id": "P0018",
+      "kind": "amount_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "changed"
+      ]
+    },
+    {
+      "id": "P0019",
+      "kind": "amount_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "changed"
+      ]
+    },
+    {
+      "id": "P0023",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0027",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0031",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0037",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0038",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0042",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0043",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0048",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0049",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0051",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0054",
+      "kind": "exception_removed",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "condition removed"
+      ]
+    },
+    {
+      "id": "P0055",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0056",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0057",
+      "kind": "date",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "date changed",
+        "date changed"
+      ]
+    },
+    {
+      "id": "P0058",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0059",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0060",
+      "kind": "amount_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "changed"
+      ]
+    },
+    {
+      "id": "P0061",
+      "kind": "date",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "date changed",
+        "date changed"
+      ]
+    },
+    {
+      "id": "P0062",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0063",
+      "kind": "amount_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "date changed",
+        "date changed"
+      ]
+    },
+    {
+      "id": "P0067",
+      "kind": "exception_removed",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "condition added"
+      ]
+    },
+    {
+      "id": "P0069",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0070",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0074",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0076",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P0080",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "P0081",
+      "kind": "fee",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1000",
+      "kind": "fee",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1001",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1009",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1011",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "P1020",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1024",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1025",
+      "kind": "modal",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "obligation changed"
+      ]
+    },
+    {
+      "id": "P1026",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1027",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1028",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1029",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1030",
+      "kind": "amount_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "changed"
+      ]
+    },
+    {
+      "id": "P1034",
+      "kind": "structural_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "condition added"
+      ]
+    },
+    {
+      "id": "P1041",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1042",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1043",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1048",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1053",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1054",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1055",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1056",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1057",
+      "kind": "fee",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1058",
+      "kind": "fee",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1059",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1060",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1065",
+      "kind": "structural_other",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "condition added"
+      ]
+    },
+    {
+      "id": "P1066",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1070",
+      "kind": "modal",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "obligation changed"
+      ]
+    },
+    {
+      "id": "P1071",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1072",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1076",
+      "kind": "modal",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1080",
+      "kind": "modal",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1084",
+      "kind": "fee",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1085",
+      "kind": "wording_only",
+      "structured": true,
+      "surfaced": true,
+      "types": [
+        "condition added"
+      ]
+    },
+    {
+      "id": "P1089",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1092",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1093",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1094",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1095",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1096",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1097",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "P1098",
+      "kind": "structural_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1103",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1104",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1108",
+      "kind": "wording_only",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "P1109",
+      "kind": "amount_other",
+      "structured": false,
+      "surfaced": true,
+      "types": []
+    },
+    {
+      "id": "C000",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C001",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C002",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C003",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C004",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C005",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C006",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C007",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C008",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C009",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C010",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C011",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C012",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C013",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C014",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C015",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C016",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C017",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C018",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C019",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C020",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C021",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C022",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C023",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C024",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C025",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C026",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C027",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C028",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C029",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C030",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C031",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C032",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C033",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C034",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C035",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C036",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C037",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C038",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    },
+    {
+      "id": "C039",
+      "kind": "control_unchanged",
+      "structured": false,
+      "surfaced": false,
+      "types": []
+    }
+  ]
+}

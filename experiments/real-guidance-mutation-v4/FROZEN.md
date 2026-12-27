@@ -1,0 +1,7 @@
+# Frozen before first product run
+
+UTC 2026-12-27T02:02:11.933Z
+
+corpus.json 0e8a0451e522c1c97833b1f66ff664cd76c4ac38b130327ade200ea62edd66bc
+PLAN.md 6c61d97b157d4d35d2389fae29cfabf743063c4dbd12453cda3b8878b3bface8
+evaluate.mjs 8bc27b8dd0666ced5e6b215825ec657db71669deeda87c308ccf37718545ff3f

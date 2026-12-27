@@ -27,7 +27,10 @@ items. Inspect the surrounding source and exceptions before acting.
 The model runs in the browser without an account or remote API. Questions
 and scenarios remain in the current page session and are not included in
 review exports. Avoid entering personal information. The BM25 comparison
-offers an alternative ordering. When no search terms match, inspect the full
+offers an alternative ordering. Choose **Compare learned and BM25** to see
+both ranks for each passage in either method's top five. Repeated text remains
+separate by source location. Ranks describe ordering and do not indicate
+correctness. When no search terms match, inspect the full
 notice or rephrase the question. The ranker can miss relevant passages.
 
 The ranker was trained on a subset of ConditionalQA, by Haitian Sun,

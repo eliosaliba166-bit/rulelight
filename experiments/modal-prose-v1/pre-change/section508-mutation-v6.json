@@ -1,0 +1,2255 @@
+{
+  "scope": "Development-exposed hypothetical edits to public Section508 guidance; not real changes or blind evidence.",
+  "productFingerprint": "a493845cb4bae59b7446d928e78fcef785ab3823ecd0e439c2626362b8859390",
+  "hashes": {
+    "corpus.json": "39f0a6a2b626b061e92908d98afacadf17ca3e00c4c8866af61d2b02efe90f44",
+    "PLAN.md": "db63c85855ccf3bca1950f91730c3e68fd66cdb9882f5872c8565da2b5e5bc05",
+    "evaluate.mjs": "cbd084a50f979fe9f3a44fb6ed331b909393722e1f491e66ac93f7140ac91bcf"
+  },
+  "bootstrapSeed": 20270102,
+  "resamples": 2000,
+  "modes": {
+    "rules": {
+      "sentences": 120,
+      "mutations": 18,
+      "detected": 0,
+      "misses": [
+        "S004",
+        "S009",
+        "S017",
+        "S029",
+        "S030",
+        "S031",
+        "S040",
+        "S058",
+        "S066",
+        "S067",
+        "S068",
+        "S073",
+        "S074",
+        "S085",
+        "S090",
+        "S091",
+        "S096",
+        "S117"
+      ],
+      "falseControls": [],
+      "unexpected": [],
+      "extractedBoth": 0,
+      "queued": 120,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "id": "S001",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S002",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S003",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S004",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S005",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S006",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S007",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S008",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S009",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S010",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S011",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S012",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S013",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S014",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S015",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S016",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S017",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S018",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S019",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S020",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S021",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S022",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S023",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S024",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S025",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S026",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S027",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S028",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S029",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S030",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S031",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S032",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S033",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S034",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S035",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S036",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S037",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S038",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S039",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S040",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S041",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S042",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S043",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S044",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S045",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S046",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S047",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S048",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S049",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S050",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S051",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S052",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S053",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S054",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S055",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S056",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S057",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S058",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S059",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S060",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S061",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S062",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S063",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S064",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S065",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S066",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S067",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S068",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S069",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S070",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S071",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S072",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S073",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S074",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S075",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S076",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S077",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S078",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S079",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S080",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S081",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S082",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S083",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S084",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S085",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S086",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S087",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S088",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S089",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S090",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S091",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S092",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S093",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S094",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S095",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S096",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S097",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S098",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S099",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S100",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S101",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S102",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S103",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S104",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S105",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S106",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S107",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S108",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S109",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S110",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S111",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S112",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S113",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S114",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S115",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S116",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S117",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S118",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S119",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S120",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        }
+      ]
+    },
+    "hybrid": {
+      "sentences": 120,
+      "mutations": 18,
+      "detected": 0,
+      "misses": [
+        "S004",
+        "S009",
+        "S017",
+        "S029",
+        "S030",
+        "S031",
+        "S040",
+        "S058",
+        "S066",
+        "S067",
+        "S068",
+        "S073",
+        "S074",
+        "S085",
+        "S090",
+        "S091",
+        "S096",
+        "S117"
+      ],
+      "falseControls": [],
+      "unexpected": [],
+      "extractedBoth": 0,
+      "queued": 120,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "id": "S001",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S002",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S003",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S004",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S005",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S006",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S007",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S008",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S009",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S010",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S011",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S012",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S013",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S014",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S015",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S016",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S017",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S018",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S019",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S020",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S021",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S022",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S023",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S024",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S025",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S026",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S027",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S028",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S029",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S030",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S031",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S032",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S033",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S034",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S035",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S036",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S037",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S038",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S039",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S040",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S041",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S042",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S043",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S044",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S045",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S046",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S047",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S048",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S049",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S050",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S051",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S052",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S053",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S054",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S055",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S056",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S057",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S058",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S059",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S060",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S061",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S062",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S063",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S064",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S065",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S066",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S067",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S068",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S069",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S070",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S071",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S072",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S073",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S074",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S075",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S076",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S077",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S078",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S079",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S080",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S081",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S082",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S083",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S084",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S085",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S086",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S087",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S088",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S089",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S090",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S091",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S092",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S093",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S094",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S095",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S096",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S097",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S098",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S099",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S100",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S101",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S102",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S103",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S104",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S105",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S106",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S107",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S108",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S109",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S110",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S111",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S112",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S113",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S114",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S115",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S116",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S117",
+          "mutation": true,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S118",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S119",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "S120",
+          "mutation": false,
+          "detected": false,
+          "unexpected": [],
+          "falseControl": false,
+          "extractedBoth": false,
+          "queued": true
+        }
+      ]
+    }
+  }
+}

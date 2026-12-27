@@ -1,4 +1,12 @@
 import {indexEvidencePassages,evidenceScopeOptions,scopeEvidencePassages} from './evidence-passages.mjs';
+// Keep repeated source occurrences distinct by their original indices.
+export function comparePassageRanks(learned,lexical,limit=5){
+ if(!Number.isInteger(limit)||limit<1||limit>20)throw Error('Invalid comparison limit.');
+ const positions=order=>new Map(order.map((entry,i)=>[entry.index,i+1]));
+ const l=positions(learned),b=positions(lexical);
+ return [...new Set([...learned.slice(0,limit),...lexical.slice(0,limit)].map(x=>x.index))]
+  .map(index=>({index,learnedRank:l.get(index)??null,bm25Rank:b.get(index)??null}));
+}
 
 // This tool locates passages for a reviewer. It never answers the question,
 // changes a finding or resolves a source-review item.
@@ -23,10 +31,10 @@ export function evidenceFinderPanel(notices, state, {rank,baseline,model,locate}
   context.type='text';context.maxLength=600;context.placeholder='For example, an overseas application';
   context.value=state.scenario||'';contextLabel.append(context);
   const methodLabel=el('label','Ranking method','review'),method=el('select');
-  for(const [value,label] of [['learned','Learned passage ranker'],['bm25','BM25 comparison']]){
+  for(const [value,label] of [['learned','Learned passage ranker'],['bm25','BM25'],['compare','Compare learned and BM25']]){
     const option=el('option',label);option.value=value;method.append(option);
   }
-  method.value=state.method==='bm25'?'bm25':'learned';methodLabel.append(method);
+  method.value=['bm25','compare'].includes(state.method)?state.method:'learned';methodLabel.append(method);
   question.addEventListener('input',()=>{state.question=question.value;state.ran=false;results.replaceChildren();});
   context.addEventListener('input',()=>{state.scenario=context.value;state.ran=false;results.replaceChildren();});
   method.addEventListener('change',()=>{state.method=method.value;state.ran=false;results.replaceChildren();});
@@ -78,16 +86,22 @@ export function evidenceFinderPanel(notices, state, {rank,baseline,model,locate}
           results.append(card);continue;
         }
         const ranked=method.value==='bm25'?lexical:rank(query,passages,model);
+        const entries=method.value==='compare'?comparePassageRanks(ranked,lexical):ranked.slice(0,5);
         const list=el('div',undefined,'scenario-body');
-        for(const entry of ranked.slice(0,5)){
+        for(const entry of entries){
           const p=indexed.passages[entry.index];if(!p)continue;
           const row=el('article',undefined,'quote');
           row.append(el('small','Line '+p.line+(p.headingPath.length?' · '+p.headingPath.join(' / '):'')),
             el('p',p.quote));
+          if(method.value==='compare')row.append(el('small','Learned rank '+entry.learnedRank+' · BM25 rank '+entry.bm25Rank,'hint'));
           const jump=el('button','Locate in '+(version==='old'?'previous':'proposed')+' notice','secondary');
+          const column=p.start-(notices[side].lastIndexOf('\n',p.start-1)+1)+1;
+          jump.setAttribute('aria-label',jump.textContent+', line '+p.line+', column '+column+
+           (p.headingPath.length?', '+p.headingPath.join(' / '):''));
           jump.type='button';jump.addEventListener('click',()=>locate(version,p));row.append(jump);list.append(row);
         }
-        card.append(el('p','Ranked passages for review. Relevant text may be missing.','hint'),list);
+        card.append(el('p',method.value==='compare'?'Passages in either method’s top five. Ranks show ordering only.':
+         'Ranked passages for review. Relevant text may be missing.','hint'),list);
       }catch{
         card.append(el('p','Search could not rank this notice. Review the source manually.','hint'));
       }

@@ -1,0 +1,24 @@
+{
+  "label": "development-exposed",
+  "source": "claude-brief/blind-real-v1/public.json + gold.json (development data)",
+  "api": "local /api/analyze rules path",
+  "substantivePairs": {
+    "surfaced": 49,
+    "total": 49
+  },
+  "unchangedControls": {
+    "surfaced": 0,
+    "total": 40
+  },
+  "wordingOnlyPairs": {
+    "surfaced": 29,
+    "total": 32
+  },
+  "noticeLevel": {
+    "seed": "seeded 12 statement pairs, 3 revised and 9 unchanged in the same order",
+    "changedSurfaced": 3,
+    "changedTotal": 3,
+    "unchangedSurfaced": 0,
+    "unchangedTotal": 9
+  }
+}

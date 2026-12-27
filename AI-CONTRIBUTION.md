@@ -1,27 +1,36 @@
 # AI contribution
 
-The [verification report](verification.json) records the following comparisons. Tasks differ across rows and cannot be combined into a single accuracy score.
+Rulelight combines deterministic extraction with a trained passage ranker and review prioritisation; the optional local model has no measured gain on the cited run. These results describe separate tasks, not a combined accuracy score.
 
-| Task | Rules or baseline | Learned or model approach | Interpretation |
-| --- | --- | --- | --- |
-| Explicit public fee probe | Rules 30/30 changes | Hybrid 30/30 | No observed gain on these 31 rows. |
-| Public holdout v1 | Rules 25/27 changes | Hybrid 25/27 | Both missed two changes. |
-| Public holdout v2, no currency context | Rules 0/32 changes | Hybrid 0/32 | Bare dollar signs remain ambiguous. |
-| Public holdout v2, declared USD | Rules 28/32 changes | Hybrid 28/32 | Simulated reviewer context helps both equally. |
-| Public holdout v3 | Rules 2/15 changes | Hybrid 2/15 | Limited coverage remains a major weakness. |
-| Passage retrieval, ConditionalQA development | BM25 MRR 0.5016 | Learned ranker MRR 0.5615 | 221 accepted answerable questions. Fifty of 285 questions exceeded the notice limit. Complete evidence in the top five was 14.0% versus 17.2%. |
-| Local annotation suggestions, 28 development excerpts | Rules 9 correct, 0 wrong, 3 missed | Recorded local model 11 correct, 0 wrong, 1 missed | Twelve suggestions were expected. The model and guards were developed on these excerpts. This is a different task from notice comparison. |
+| Evidence | Result | Interpretation |
+| --- | --- | --- |
+| Public-sentence mutations v1, rules | 0/112 changes, 0.0% (bootstrap 95% 0.0%–0.0%); 0/120 false controls observed | Development-exposed synthetic edits, not real policy changes. |
+| Public-sentence mutations v1, hybrid | 0/112 changes, 0.0% (bootstrap 95% 0.0%–0.0%); 0/120 false controls observed | Development-exposed synthetic edits, not real policy changes. |
+| Public-sentence mutations v2, rules | 1/94 changes, 1.1% (bootstrap 95% 0.0%–3.4%); 0/120 false controls observed | Development-exposed synthetic edits, not real policy changes. |
+| Public-sentence mutations v2, hybrid | 1/94 changes, 1.1% (bootstrap 95% 0.0%–3.4%); 0/120 false controls observed | Development-exposed synthetic edits, not real policy changes. |
+| Public-sentence mutations v3, rules | 0/100 changes, 0.0% (bootstrap 95% 0.0%–0.0%); 0/120 false controls observed | Development-exposed synthetic edits, not real policy changes. |
+| Public-sentence mutations v3, hybrid | 0/100 changes, 0.0% (bootstrap 95% 0.0%–0.0%); 0/120 false controls observed | Development-exposed synthetic edits, not real policy changes. |
+| GSA guidance mutations v4, rules | 0/95 structured changes; 0/95 extracted on both sides; 0/120 false controls | Synthetic modality changes in general guidance, outside the supported document-list scope. |
+| GSA guidance mutations v4, hybrid | 0/95 structured changes; 0/95 extracted on both sides; 0/120 false controls | Synthetic modality changes in general guidance, outside the supported document-list scope. |
+| Login.gov help mutations v5, rules | 0/12 structured changes; 0/120 false controls | Synthetic edits to general help prose. |
+| Login.gov help mutations v5, hybrid | 0/12 structured changes; 0/120 false controls | Synthetic edits to general help prose. |
+| Section508 guidance v6, rules | 0/18 structured changes; 0/102 false controls | Hypothetical modality edits outside the supported document-list scope. |
+| Section508 guidance v6, hybrid | 0/18 structured changes; 0/102 false controls | Hypothetical modality edits outside the supported document-list scope. |
+| USWDS guidance v7, rules | 0/7 structured changes; 0/113 false controls | Synthetic modality edits to design guidance, outside document-list scope. |
+| USWDS guidance v7, hybrid | 0/7 structured changes; 0/113 false controls | Synthetic modality edits to design guidance, outside document-list scope. |
+| Selected Login.gov revisions | 1/1 duration prompts | Developer-selected, gold-assisted excerpts. No independent accuracy claim. |
+| Document qualifiers | 16 correct comparisons, 6 correct abstentions, 0 incorrect / 22 cases | Authored development challenge. |
+| Public notice dates | 4/9 exact, 5/9 with supplied years | Gold-assisted endpoints and scope. |
+| Public-pair retrieval | Learned 9/18, BM25 10/18 | Authored queries, repeated orderings of the same pairs. |
+| Review queue evidence proxy | Suggested MRR 0.000, condition-only 0.000; 221 questions | Development-exposed ConditionalQA overlap proxy. Query-independent queue, no editor outcomes. |
+| Pairwise retrieval experiment | MRR 0.524 pairwise, 0.561 current ranker, 0.502 BM25; 221 questions | Development-exposed. Pairwise model was not integrated. |
+| Literal modal wording, rules | 84/90 review prompts; 0/30 false modal prompts | Development-exposed synthetic word substitutions in ConditionalQA excerpts. Not legal effects. |
+| Changed-statement surfacing, surfacing-dev-v1 | 49/49 substantive pairs surfaced; 0/40 unchanged controls; 29/32 wording-only pairs surfaced | development-exposed GOV.UK development data; surfaced statements are not structured interpretations. |
+| Typed slots, slots-dev-v1 | 8/15 in-scope structured; 15/15 structured or surfaced; controls 0/40; wording-only 1/32 structured | development-exposed AI-labelled GOV.UK data; not independently adjudicated. |
+| AI numeric verifier, ai-verifier-v3 | 5/20 accepted proposals correct; 15 wrong accepts | Development-exposed replay; 0/112 detected and no measured gain. |
+| blind-real-v1 baseline on previous build | 0/49 structured | AI-labelled real GOV.UK sentences; development data from now on. No human adjudication. |
+| Held-out real GOV.UK set scored by an independent reviewer | Result pending | No score is available; do not infer a number from development results. |
+| Blind real-notice evaluation | No score for this build | Independent labels and scoring are still needed. |
+| Editor outcomes | None collected | No measured time savings or user benefit. |
 
-The local model trial used Qwen2.5 1.5B with source checks. [Trial details](MODEL-TRIAL.md) and [recorded outputs](local-model-benchmark.json) preserve its limits. No new model run was made for this release. The static build includes the trained classifier and passage ranker and does not include the optional local language model.
-
-The fee and notice fixtures contain related examples and some authored wording. They do not establish performance on independently selected notices. No measured improvement in editor time, critical errors or decisions has been established.
-
-## Selected public notice retrieval check
-
-The [public-pair retrieval check](experiments/public-pair-retrieval/results.json)
-uses nine selected pairs and authored queries, with both passage orders.
-BM25 placed the revised passage first in 10/18 orderings, versus 9/18 for the
-learned ranker. These are nine pairs, not 18 independent observations. The
-ranker showed no gain on this check. The query asks for the revised
-publication, which may still contain qualifications. This measures retrieval,
-not correctness of a policy decision or editor outcomes.
+The two GOV.UK development runs use AI-labelled exposed data without independent adjudication. The held-out real GOV.UK result is pending. No user outcomes have been measured. AI coding assistance was used during development; see [build chronology](BUILD-CHRONOLOGY.md) for the recorded account.

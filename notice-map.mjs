@@ -86,3 +86,24 @@ export function noticeNavigation(previous,proposed,coverage=[]){
  }
  return {pairs:pairs.slice(0,40),skippedSections,omittedPairs:Math.max(0,pairs.length-40)};
 }
+
+ // Exact wording is a navigation aid only. A reviewer must still check the
+ // surrounding context and record whether its effect actually stayed the same.
+export function matchingSourceNavigation(previous,proposed,coverage=[]){
+ if(typeof previous!=='string'||typeof proposed!=='string'||previous.length>16000||proposed.length>16000)return [];
+ const a=outline(previous,'old',coverage),b=outline(proposed,'new',coverage),out=[];
+ const unique=(items,key)=>{const m=new Map();for(const item of items){const list=m.get(item[key])||[];list.push(item);m.set(item[key],list);}return m;};
+ const sectionsA=unique(a,'key'),sectionsB=unique(b,'key');
+ for(const left of a){
+  const matched=sectionsB.get(left.key);
+  if(sectionsA.get(left.key).length!==1||matched?.length!==1)continue;
+  const right=matched[0],x=unique(left.items,'quote'),y=unique(right.items,'quote');
+  for(const [quote,items] of x){
+   const matches=y.get(quote);
+   if(items.length!==1||matches?.length!==1||!items[0].coverageId||!matches[0].coverageId||
+      items[0].scope&&matches[0].scope&&items[0].scope!==matches[0].scope)continue;
+   out.push({section:left.label,old:{id:items[0].coverageId,quote},next:{id:matches[0].coverageId,quote}});
+  }
+ }
+ return out.slice(0,40);
+}

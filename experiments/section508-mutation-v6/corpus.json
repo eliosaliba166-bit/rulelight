@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "S001",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2023/2023-background.md",
+    "blob": "1b37e8b82945b53c11c9d8cbd41c94e9b1f33d31",
+    "line": 21,
+    "quote": "Over the past 50 years, the federal government has passed a variety of statutes, regulations, and policies to advance ICT accessibility.",
+    "mutation": null
+  },
+  {
+    "id": "S002",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2023-09-25-buy-accessibility-in-procurement2.md",
+    "blob": "5705881b44799788b850add9f7df1ac416efda9f",
+    "line": 79,
+    "quote": "What does success look like for Accessibility?",
+    "mutation": null
+  },
+  {
+    "id": "S003",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 47,
+    "quote": "The importance of using a sans serif typeface is especially important for digital content since it is typically read on-screen and not in hardcopy print.",
+    "mutation": null
+  },
+  {
+    "id": "S004",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/misc-pages/2018-05-08-website-policies.md",
+    "blob": "e59527e125bbc9891449c43a9b7c022cb92fa0fc",
+    "line": 53,
+    "quote": "This website may include hypertext links or pointers to information created and maintained by other public or private organizations.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S005",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-11-develop-a-training-plan.md",
+    "blob": "5137c53a40f591bf25032a4197bfc6078670e855",
+    "line": 87,
+    "quote": "By identifying how each role interacts with Section 508 and prioritizing those with the greatest impact, agencies ensure targeted, effective training to support compliance and improve ICT accessibility outcomes.",
+    "mutation": null
+  },
+  {
+    "id": "S006",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2018-05-15-audio-video-only.md",
+    "blob": "0e3f5cf1a2261636d7d55befa0f74b9e4dd8eac5",
+    "line": 21,
+    "quote": "Audio-only media refers to digital content, such as podcasts and MP3s audio files, that typically provides information using speech, music and sound effects.",
+    "mutation": null
+  },
+  {
+    "id": "S007",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 262,
+    "quote": "Monitor the meeting to ensure all attendees have equivalent access to all information and activities.",
+    "mutation": null
+  },
+  {
+    "id": "S008",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 142,
+    "quote": "Determine your business need; what functionality do you require?",
+    "mutation": null
+  },
+  {
+    "id": "S009",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 52,
+    "quote": "Hybrid meetings, where some participate virtually and others participate in-person, must also meet these standards.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S010",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 72,
+    "quote": "However, current auto-captioning technology does not meet the minimum standard for pre-recorded media.",
+    "mutation": null
+  },
+  {
+    "id": "S011",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-11-develop-a-training-plan.md",
+    "blob": "5137c53a40f591bf25032a4197bfc6078670e855",
+    "line": 238,
+    "quote": "By aligning training content with job functions, agencies build targeted skills, reduce compliance risks, and improve overall ICT accessibility outcomes.",
+    "mutation": null
+  },
+  {
+    "id": "S012",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 211,
+    "quote": "If you have an in-person meeting with some attendees joining virtually, follow all of the same guidelines shown previously on making virtual meetings accessible.",
+    "mutation": null
+  },
+  {
+    "id": "S013",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2025/2025-appendix-a.md",
+    "blob": "522982e07f6409c2183f96a711f45096b4bcb446",
+    "line": 51,
+    "quote": "In addition, two office hours were held for parent agencies with components to demonstrate the additional review required for component submissions by the parent agency prior to being released to OMB.",
+    "mutation": null
+  },
+  {
+    "id": "S014",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-23-create-alt-text.md",
+    "blob": "afee40154596298d90b5e460b91a8a8b65d2a0f5",
+    "line": 23,
+    "quote": "It's designed to make visual content accessible to people with vision disabilities.",
+    "mutation": null
+  },
+  {
+    "id": "S015",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 53,
+    "quote": "The first rule of plain language is to write for your audience.",
+    "mutation": null
+  },
+  {
+    "id": "S016",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/misc-pages/2018-05-08-website-policies.md",
+    "blob": "e59527e125bbc9891449c43a9b7c022cb92fa0fc",
+    "line": 94,
+    "quote": "Furthermore, we reserve the right to deny or remove any link that contains misleading information or unsubstantiated claims, or is determined to be in conflict with GSA's mission or policies.",
+    "mutation": null
+  },
+  {
+    "id": "S017",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2023-09-25-buy-accessibility-in-procurement2.md",
+    "blob": "5705881b44799788b850add9f7df1ac416efda9f",
+    "line": 54,
+    "quote": "This process should involve legal as it may involve “gifting” or purchasing trial versions that will involve more than what is described in this guide.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S018",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 140,
+    "quote": "As you develop your accessibility requirements, conduct market research to determine if solutions exist that include the accessibility features and functionality you need, as defined in your accessibility requirements.",
+    "mutation": null
+  },
+  {
+    "id": "S019",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy-inventory-your-ict.md",
+    "blob": "8f1c64668b006687f5d28d861d11bbf6c0fc73b5",
+    "line": 39,
+    "quote": "Either scroll down to see the entire list, or click on the link to jump directly to the type of ICT you want to read about.",
+    "mutation": null
+  },
+  {
+    "id": "S020",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2023-09-25-buy-accessibility-in-procurement2.md",
+    "blob": "5705881b44799788b850add9f7df1ac416efda9f",
+    "line": 49,
+    "quote": "Is the Government willing and able to pay a premium to a vendor whose product is more accessible?",
+    "mutation": null
+  },
+  {
+    "id": "S021",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 266,
+    "quote": "Section 508 testing should be a continuous process during development.",
+    "mutation": null
+  },
+  {
+    "id": "S022",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2024/2024-introduction.md",
+    "blob": "7b52fb179dc571ebbaeba501518eac2a343415d6",
+    "line": 73,
+    "quote": "Background summarizes recent developments in federal law and policy related to the advancement of digital accessibility and Section 508 compliance.",
+    "mutation": null
+  },
+  {
+    "id": "S023",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-24-manage-exceptions-process.md",
+    "blob": "e570c12ed7ea3336dca38d111797d77d63b318bf",
+    "line": 787,
+    "quote": "Legacy ICT, National Security Systems, Federal Contracts, ICT Functions Located in Maintenance or Monitoring Spaces, Undue Burden or Fundamental Alteration, or Best Meets.",
+    "mutation": null
+  },
+  {
+    "id": "S024",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2025-06-11-buy-understand-exceptions.md",
+    "blob": "e1c69da5b871cc2df445bcb9476fe4955fa0feaa",
+    "line": 50,
+    "quote": "The LMS would not qualify for an NSS exception.",
+    "mutation": null
+  },
+  {
+    "id": "S025",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 170,
+    "quote": "When creating emails, use approved agency fonts—not background images or stationery—and heading levels to break up sections of text.",
+    "mutation": null
+  },
+  {
+    "id": "S026",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2023-09-25-buy-accessibility-in-procurement2.md",
+    "blob": "5705881b44799788b850add9f7df1ac416efda9f",
+    "line": 42,
+    "quote": "Alternatively, a “Fail” rating would be given for unresponsive vendors who did not provide the required statement.",
+    "mutation": null
+  },
+  {
+    "id": "S027",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2023-09-25-buy-accessibility-in-procurement2.md",
+    "blob": "5705881b44799788b850add9f7df1ac416efda9f",
+    "line": 49,
+    "quote": "Keep in mind, this can only apply to the “Best Meets” criteria since that can vary.",
+    "mutation": null
+  },
+  {
+    "id": "S028",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 86,
+    "quote": "Accessible fonts and typography are indispensable components of Section 508 compliance and digital inclusivity.",
+    "mutation": null
+  },
+  {
+    "id": "S029",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 52,
+    "quote": "This is because the regulation must work “in the field” for third-party testing.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S030",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-24-manage-exceptions-process.md",
+    "blob": "e570c12ed7ea3336dca38d111797d77d63b318bf",
+    "line": 857,
+    "quote": "Agencies that currently use business process or workflow automation tools may consider developing a standardized process for submitting, reviewing, approving, and documenting exception requests.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S031",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 107,
+    "quote": "Often, the way a person speaks conveys meaning, and must be included in the captions.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S032",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/misc-pages/2018-05-08-website-policies.md",
+    "blob": "e59527e125bbc9891449c43a9b7c022cb92fa0fc",
+    "line": 83,
+    "quote": "We provide these links and pointers only for your information and convenience.",
+    "mutation": null
+  },
+  {
+    "id": "S033",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 203,
+    "quote": "Or, when captioning a song, the lead vocalist's lyrics appear in the top line, and the lyrics for the backup vocals appear below in parentheses.",
+    "mutation": null
+  },
+  {
+    "id": "S034",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-14-appendix-a.md",
+    "blob": "467896ee013470257b6a37b1fb6019c07a1a6b4d",
+    "line": 86,
+    "quote": "The “past 365 days” or “last year” specified in the criteria generally refers to the 365 days prior to the agency’s submission date.",
+    "mutation": null
+  },
+  {
+    "id": "S035",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 58,
+    "quote": "The net effect is like having a very small screen; “looking through a soda straw” is a common analogy.",
+    "mutation": null
+  },
+  {
+    "id": "S036",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-08-testing-fixing.md",
+    "blob": "171dae2e84b4dc4a5f14be40c5079da4ed578846",
+    "line": 160,
+    "quote": "The order tracks how much sustained labor each practice requires.",
+    "mutation": null
+  },
+  {
+    "id": "S037",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-14-appendix-a.md",
+    "blob": "467896ee013470257b6a37b1fb6019c07a1a6b4d",
+    "line": 84,
+    "quote": "Access Board conducted seven office hours to share knowledge and address inquiries.",
+    "mutation": null
+  },
+  {
+    "id": "S038",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 128,
+    "quote": "Sometimes a speaker is difficult to understand.",
+    "mutation": null
+  },
+  {
+    "id": "S039",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 47,
+    "quote": "With serif fonts being the norm in print, it might seem odd accessibility regulations require sans serif but there is good reason.",
+    "mutation": null
+  },
+  {
+    "id": "S040",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 208,
+    "quote": "When a video includes speech in multiple languages, the captions must provide equivalent access to the speech as those who can hear the dialogue.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S041",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/misc-pages/2018-05-08-privacy-policy.md",
+    "blob": "de58902e5bee949042876922f4a44623c21f128a",
+    "line": 20,
+    "quote": "This website automatically collects some basic system information to help us measure site performance and visitor volume.",
+    "mutation": null
+  },
+  {
+    "id": "S042",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 412,
+    "quote": "Gather feedback from attendees on the accessibility of the meeting.",
+    "mutation": null
+  },
+  {
+    "id": "S043",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 197,
+    "quote": "When these situations are unavoidable, how you caption it depends on the specific context.",
+    "mutation": null
+  },
+  {
+    "id": "S044",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-29-laws-policies-update-agency-policies.md",
+    "blob": "376345753152a9629114e117a4d998c57eafa590",
+    "line": 95,
+    "quote": "While the Original 508 Standards required agencies to make electronic information and data accessible, they did not clearly establish the scope of coverage for non-Web electronic content.",
+    "mutation": null
+  },
+  {
+    "id": "S045",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-08-testing-fixing.md",
+    "blob": "171dae2e84b4dc4a5f14be40c5079da4ed578846",
+    "line": 256,
+    "quote": "Hardware and software trail at 28% and 38%, respectively; web pages and electronic documents cluster near 43% (Figure 11).",
+    "mutation": null
+  },
+  {
+    "id": "S046",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/misc-pages/2018-05-08-privacy-policy.md",
+    "blob": "de58902e5bee949042876922f4a44623c21f128a",
+    "line": 31,
+    "quote": "We do not share or sell visitor data for the purposes of advertising, marketing, or any other commercial purpose.",
+    "mutation": null
+  },
+  {
+    "id": "S047",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 35,
+    "quote": "The ADA and ABA accessibility standards require sans-serif fonts in a few places.",
+    "mutation": null
+  },
+  {
+    "id": "S048",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/training/2025-07-16-training-add-our-training-lms.md",
+    "blob": "b29d3af163601d0c465f196cdaf95b6b7a3b11d0",
+    "line": 34,
+    "quote": "Several federal agencies have already adopted these courses—or their own equivalent—as required annual training for all staff.",
+    "mutation": null
+  },
+  {
+    "id": "S049",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 85,
+    "quote": "When you take steps to make your meeting accessible, even when you feel confident it's not required, you will often find unexpected benefits.",
+    "mutation": null
+  },
+  {
+    "id": "S050",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2022-06-23-sell-how-to-create-acr-with-vpat.md",
+    "blob": "150d24b734f5bc2c464d8cc6700e742cfe63cb57",
+    "line": 153,
+    "quote": "The first column \"Criteria\" of the Revised Section 508 tables lists the Section 508 Technical Standards.",
+    "mutation": null
+  },
+  {
+    "id": "S051",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-08-testing-fixing.md",
+    "blob": "171dae2e84b4dc4a5f14be40c5079da4ed578846",
+    "line": 116,
+    "quote": "In FY26, they cut back on the step that decides which problems get fixed first.",
+    "mutation": null
+  },
+  {
+    "id": "S052",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-28-manage-program-management.md",
+    "blob": "edef49cef83bca35f961068ad90106dd2806c815",
+    "line": 33,
+    "quote": "To be successful, you’ll need to clearly define roles and responsibilities.",
+    "mutation": null
+  },
+  {
+    "id": "S053",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-25-manage-pmr.md",
+    "blob": "e511fc75f6a7dc1470030f8912af0fefef6f4a64",
+    "line": 42,
+    "quote": "Access Board, and Chief Information Officers (CIO) Council Accessibility Community of Practice (ACOP).",
+    "mutation": null
+  },
+  {
+    "id": "S054",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 219,
+    "quote": "Include a link in the email to an accessible format, such as  HTML, of the document; this is referred to as a conforming alternate version.",
+    "mutation": null
+  },
+  {
+    "id": "S055",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2023-03-28-assessment-overview.md",
+    "blob": "36769281b787a9049598714aec7af9b427735704",
+    "line": 133,
+    "quote": "Reports are available in HTML format.",
+    "mutation": null
+  },
+  {
+    "id": "S056",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 190,
+    "quote": "Where available, use the built-in “Table” tool to insert simple data tables with one row of column headers and no nested rows, columns, or merged cells, and indicate header and row columns.",
+    "mutation": null
+  },
+  {
+    "id": "S057",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-29-laws-policies-update-agency-policies.md",
+    "blob": "376345753152a9629114e117a4d998c57eafa590",
+    "line": 346,
+    "quote": "Increasingly Section 501 and 504 complaints and lawsuits focus on barriers to technology experienced by members of the public or employees with disabilities.",
+    "mutation": null
+  },
+  {
+    "id": "S058",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy-request-accessibility-information.md",
+    "blob": "a4be6ab866b416e676bad90fc19a6b940df96b7e",
+    "line": 124,
+    "quote": "Advise offerors that each requirement must be fully addressed in order to be considered for award.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S059",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 83,
+    "quote": "However, your meeting invitation should still include a way for attendees to request accessibility accommodations, and accessibility best practices are still encouraged.",
+    "mutation": null
+  },
+  {
+    "id": "S060",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2023-08-14-mangage-agency-508-reporting requirements.md",
+    "blob": "087e903d86c80b78a87f61f3bd2aa5f3e9a11ee3",
+    "line": 21,
+    "quote": "These reporting activities are cyclical in nature.",
+    "mutation": null
+  },
+  {
+    "id": "S061",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 58,
+    "quote": "Smaller fonts require the user to \"zoom in” more, which breaks the reading flow.",
+    "mutation": null
+  },
+  {
+    "id": "S062",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 220,
+    "quote": "As these types of files are accessible, it is not necessary to include a conforming alternate version.",
+    "mutation": null
+  },
+  {
+    "id": "S063",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-09-18-manage-govern-fitara.md",
+    "blob": "17a0208c831b4d193bf32b55b042dd27c294e4e3",
+    "line": 98,
+    "quote": "Some agencies have begun to integrate IT accessibility into the FITARA acquisition, contract, and evaluation process.",
+    "mutation": null
+  },
+  {
+    "id": "S064",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 172,
+    "quote": "However, government email needs to have clear and consistent headings and highly legible text.",
+    "mutation": null
+  },
+  {
+    "id": "S065",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-sell-acr.md",
+    "blob": "18049a3756c3ec4ec4181ee7713f7747b3afa8bf",
+    "line": 25,
+    "quote": "Government solicitations which include ICT will specify accessibility requirements, indicating which provisions are required to ensure the deliverable is accessible.",
+    "mutation": null
+  },
+  {
+    "id": "S066",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 114,
+    "quote": "No meeting software is perfect, so research what additional plug-ins may be needed, such as an external chat software.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S067",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-24-manage-exceptions-process.md",
+    "blob": "e570c12ed7ea3336dca38d111797d77d63b318bf",
+    "line": 654,
+    "quote": "To maintain accountability, exceptions must be time-bound and regularly reassessed.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S068",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-29-laws-policies-update-agency-policies.md",
+    "blob": "376345753152a9629114e117a4d998c57eafa590",
+    "line": 35,
+    "quote": "Policies should also recognize that failure to meet these obligations may result in discrimination against people with disabilities and increase legal and operational risks for the agency.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S069",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-24-manage-exceptions-process.md",
+    "blob": "e570c12ed7ea3336dca38d111797d77d63b318bf",
+    "line": 503,
+    "quote": "Agency policy should clearly define who is responsible for managing Section 508 exception requests.",
+    "mutation": null
+  },
+  {
+    "id": "S070",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 266,
+    "quote": "In order to validate full conformance, hands-on testing using a repeatable, systematic testing methodology is needed.",
+    "mutation": null
+  },
+  {
+    "id": "S071",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 128,
+    "quote": "The level of specificity and scope varies at different points, but market research is a continuous process throughout the procurement lifecycle.",
+    "mutation": null
+  },
+  {
+    "id": "S072",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-06-26-manage-join-the-508-community.md",
+    "blob": "12db0b499602fc3fbdc101bbd11097cc557e07c5",
+    "line": 45,
+    "quote": "As a result, all communications made on this Communities of Practice LISTSERV are subject to release under FOIA.",
+    "mutation": null
+  },
+  {
+    "id": "S073",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 203,
+    "quote": "For example, you may caption a news clip where each news caster's speech is placed on the same side of the screen as that speaker.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S074",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2018-05-15-audio-video-only.md",
+    "blob": "0e3f5cf1a2261636d7d55befa0f74b9e4dd8eac5",
+    "line": 21,
+    "quote": "In order for individuals without hearing or have limited hearing to access the information, content creations must provide an alternative that presents equivalent information for prerecorded audio-only content.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S075",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2025-06-11-buy-understand-exceptions.md",
+    "blob": "e1c69da5b871cc2df445bcb9476fe4955fa0feaa",
+    "line": 78,
+    "quote": "Caution is advised before asserting this exception.",
+    "mutation": null
+  },
+  {
+    "id": "S076",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 61,
+    "quote": "The WCAG success criteria address these issues.",
+    "mutation": null
+  },
+  {
+    "id": "S077",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-14-appendix-a.md",
+    "blob": "467896ee013470257b6a37b1fb6019c07a1a6b4d",
+    "line": 353,
+    "quote": "This approach does not penalize departments, agencies, and components when specific activities or types of ICT do not apply to them.",
+    "mutation": null
+  },
+  {
+    "id": "S078",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy-determine-ict-standards.md",
+    "blob": "098cf0e0a96051f80603539a670c83a3d1526c4c",
+    "line": 75,
+    "quote": "The examples are not all-inclusive.",
+    "mutation": null
+  },
+  {
+    "id": "S079",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2025-06-11-buy-understand-exceptions.md",
+    "blob": "e1c69da5b871cc2df445bcb9476fe4955fa0feaa",
+    "line": 52,
+    "quote": "Some agencies in the Intelligence Community (IC) try not to use the NSS exception.",
+    "mutation": null
+  },
+  {
+    "id": "S080",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-23-create-alt-text.md",
+    "blob": "afee40154596298d90b5e460b91a8a8b65d2a0f5",
+    "line": 257,
+    "quote": "Watermarks are not read by screen readers.",
+    "mutation": null
+  },
+  {
+    "id": "S081",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 62,
+    "quote": "In Figure 1, the font, text size, color, and placement all meet Section 508 requirements and best practices.",
+    "mutation": null
+  },
+  {
+    "id": "S082",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2023-09-25-buy-accessibility-in-procurement2.md",
+    "blob": "5705881b44799788b850add9f7df1ac416efda9f",
+    "line": 49,
+    "quote": "Is there a limit because of funding?",
+    "mutation": null
+  },
+  {
+    "id": "S083",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-14-appendix-a.md",
+    "blob": "467896ee013470257b6a37b1fb6019c07a1a6b4d",
+    "line": 88,
+    "quote": "The response tool closed August 17th due to late submissions by several agencies.",
+    "mutation": null
+  },
+  {
+    "id": "S084",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2018-05-15-audio-video-only.md",
+    "blob": "0e3f5cf1a2261636d7d55befa0f74b9e4dd8eac5",
+    "line": 27,
+    "quote": "Video-only media refers to digital content, such as video without sound or silent animations, that typically provides information using video, animation, and onscreen text.",
+    "mutation": null
+  },
+  {
+    "id": "S085",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-02-buy-sell-channel.md",
+    "blob": "966ac714451924b992ed25523b2ccfd354f09170",
+    "line": 23,
+    "quote": "All information and communication technology (ICT) procured, developed, maintained, or used by Federal agencies must be accessible.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S086",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-29-laws-policies-update-agency-policies.md",
+    "blob": "376345753152a9629114e117a4d998c57eafa590",
+    "line": 265,
+    "quote": "Both the Original 508 Standards and the Revised 508 Standards state that an exception is permitted when an agency determines that conformance to the 508 requirements would fundamentally alter the nature of the ICT.",
+    "mutation": null
+  },
+  {
+    "id": "S087",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-23-create-alt-text.md",
+    "blob": "afee40154596298d90b5e460b91a8a8b65d2a0f5",
+    "line": 205,
+    "quote": "Lines and separators are typically decorative, especially if you are using headers to appropriately organize your content.",
+    "mutation": null
+  },
+  {
+    "id": "S088",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 53,
+    "quote": "Take your audience’s current level of knowledge into account.",
+    "mutation": null
+  },
+  {
+    "id": "S089",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2025/2025-reading-view.md",
+    "blob": "c151475c3de51698eaecb95a215e86e241557d48",
+    "line": 1757,
+    "quote": "Only 30% of agencies systematically track Section 508 conformance evidence for hardware and 40% for software, with most agencies collecting evidence on an ad hoc or incomplete basis rather than through formal processes.",
+    "mutation": null
+  },
+  {
+    "id": "S090",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/playbooks/2018-05-15-manage-play-04.md",
+    "blob": "c6a2f632dded90b67c0c4c57a45c15cca0db6d41",
+    "line": 27,
+    "quote": "The policy must also clarify the authorities and shared responsibilities with other agency stakeholders for implementing Section 508 across the agency.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S091",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2022-06-17-sell-acr-vpat-faq.md",
+    "blob": "24a09905b9b585d0b07c114d18f7e7136391db02",
+    "line": 42,
+    "quote": "The government asks vendors to submit an Accessibility Conformance Report so that the accessibility of a product may be evaluated.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "S092",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-14-appendix-a.md",
+    "blob": "467896ee013470257b6a37b1fb6019c07a1a6b4d",
+    "line": 448,
+    "quote": "Specifical calculations were limited to agencies and components with reported Section 508 PM hour values and are noted as such in the report.",
+    "mutation": null
+  },
+  {
+    "id": "S093",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-05-29-create-cc-transcripts.md",
+    "blob": "b119a149ca54f2946cb77e16e40ad00be6b9b4b0",
+    "line": 116,
+    "quote": "If it does not, use short descriptors to provide equivalent information.",
+    "mutation": null
+  },
+  {
+    "id": "S094",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-08-testing-fixing.md",
+    "blob": "171dae2e84b4dc4a5f14be40c5079da4ed578846",
+    "line": 160,
+    "quote": "Automated scanning runs on a schedule.",
+    "mutation": null
+  },
+  {
+    "id": "S095",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 32,
+    "quote": "Before delving into recommendations from experts found on the internet, let’s explore the Section 508 Standards and other regulations that help authors choose their text.",
+    "mutation": null
+  },
+  {
+    "id": "S096",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 131,
+    "quote": "To minimize the frustration and increase understanding, images intended to convey meaning must have a textual equivalent.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S097",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/develop/2023-09-23-develop-font-typography.md",
+    "blob": "13bbf607d5dd3c1e1c98e9f298a4cce8e5ebc3ec",
+    "line": 58,
+    "quote": "Typical use of subscripts and superscripts is not problematic, but running text at less than 9 pt, such as in a long footnote, is creating a barrier.",
+    "mutation": null
+  },
+  {
+    "id": "S098",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-24-manage-exceptions-process.md",
+    "blob": "e570c12ed7ea3336dca38d111797d77d63b318bf",
+    "line": 363,
+    "quote": "Undergoing IT modernization or those with automated procurement and development platforms.",
+    "mutation": null
+  },
+  {
+    "id": "S099",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2025/2025-reading-view.md",
+    "blob": "c151475c3de51698eaecb95a215e86e241557d48",
+    "line": 1682,
+    "quote": "Testing and remediation vary significantly by ICT type, with hardware and intranet web pages receiving less consistent testing, documentation, and remediation despite their importance to employee access and mission operations.",
+    "mutation": null
+  },
+  {
+    "id": "S100",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-29-laws-policies-update-agency-policies.md",
+    "blob": "376345753152a9629114e117a4d998c57eafa590",
+    "line": 185,
+    "quote": "Therefore, some agencies did not require these products to meet the 508 Standards in their solicitations.",
+    "mutation": null
+  },
+  {
+    "id": "S101",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2022-06-17-sell-acr-vpat-faq.md",
+    "blob": "24a09905b9b585d0b07c114d18f7e7136391db02",
+    "line": 52,
+    "quote": "If you have an ACR and a competitor’s product doesn’t, you will always be the most conformant with the Section 508 standards.",
+    "mutation": null
+  },
+  {
+    "id": "S102",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-14-appendix-a.md",
+    "blob": "467896ee013470257b6a37b1fb6019c07a1a6b4d",
+    "line": 296,
+    "quote": "As in the prior year, the assessment team generated an Accessibility Implementation Index (the \"i-index,\" or \"implementation\") for every agency, parent agency, and component.",
+    "mutation": null
+  },
+  {
+    "id": "S103",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 86,
+    "quote": "Microsoft Office authoring tools, including Outlook, have a built-in Accessibility Checker under the “Review” tab in the navigation ribbon.",
+    "mutation": null
+  },
+  {
+    "id": "S104",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-24-manage-exceptions-process.md",
+    "blob": "e570c12ed7ea3336dca38d111797d77d63b318bf",
+    "line": 91,
+    "quote": "Each agency has the discretion to designate the responsible official and determine how that role is assigned.",
+    "mutation": null
+  },
+  {
+    "id": "S105",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 151,
+    "quote": "Document your research to compare solutions and find one that is the best fit.",
+    "mutation": null
+  },
+  {
+    "id": "S106",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 118,
+    "quote": "Follow these guidelines to ensure your meetings meet all Section 508 requirements.",
+    "mutation": null
+  },
+  {
+    "id": "S107",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2022-06-17-sell-acr-vpat-faq.md",
+    "blob": "24a09905b9b585d0b07c114d18f7e7136391db02",
+    "line": 44,
+    "quote": "While the use of the VPAT® itself is not required, it is not voluntary to complete an ACR if you wish the government to consider purchasing your product.",
+    "mutation": null
+  },
+  {
+    "id": "S108",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 153,
+    "quote": "Hyperlinks should tell people what action to take, where to go next, or what information to expect when they select the link.",
+    "mutation": null
+  },
+  {
+    "id": "S109",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2018-05-29-laws-policies-update-agency-policies.md",
+    "blob": "376345753152a9629114e117a4d998c57eafa590",
+    "line": 165,
+    "quote": "The effective date of this revision to the Technology Accessibility Policy is January 18, 2018.",
+    "mutation": null
+  },
+  {
+    "id": "S110",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-24-buy-define-accessibility-criteria.md",
+    "blob": "82c2dfa69340ca8b9d7ff8701caaffbdb9b267aa",
+    "line": 222,
+    "quote": "Think about whether this language would be appropriate for a reseller or aggregator that does not have direct control over the ICT item's conformance activities.",
+    "mutation": null
+  },
+  {
+    "id": "S111",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2024-08-28-create-email.md",
+    "blob": "b8410ebb34e5708f310539816401e8c402946dec",
+    "line": 225,
+    "quote": "In addition to a scanned document, provide an additional attachment that is Section 508 conformant.",
+    "mutation": null
+  },
+  {
+    "id": "S112",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2025/2025-appendix-a.md",
+    "blob": "522982e07f6409c2183f96a711f45096b4bcb446",
+    "line": 322,
+    "quote": "One agency input that more ICT conformed than was tested; for index purposes, this was converted to a “1” or full conformance.",
+    "mutation": null
+  },
+  {
+    "id": "S113",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/create/2020-08-01-create-meetings.md",
+    "blob": "60810b2efe91d1619af325989f868fd780be6491",
+    "line": 172,
+    "quote": "Visual content refers to anything visually presented in a meeting, such as a presenter's face, slideshows, videos, animations, or meeting notes.",
+    "mutation": null
+  },
+  {
+    "id": "S114",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 128,
+    "quote": "Market research is tracked throughout the procurement process, beginning with the mission needs statement.",
+    "mutation": null
+  },
+  {
+    "id": "S115",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-29-buy.md",
+    "blob": "7e5e3f4437b110ae8b741990041360b7a57ef787",
+    "line": 203,
+    "quote": "Clearly communicate accessibility requirements and contract terms and conditions to vendors, so they can provide the information you need to perform a 508 technical evaluation.",
+    "mutation": null
+  },
+  {
+    "id": "S116",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-08-testing-fixing.md",
+    "blob": "171dae2e84b4dc4a5f14be40c5079da4ed578846",
+    "line": 489,
+    "quote": "Usability testing does not independently predict conformance outcomes.",
+    "mutation": null
+  },
+  {
+    "id": "S117",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/acquisition/2018-05-17-buy-authoring-tools.md",
+    "blob": "d304c3418e247a460198e992bc92e2f0c9c63806",
+    "line": 50,
+    "quote": "Because electronic content is specifically called out in the Revised 508 Standards, authoring tools must allow the author to produce output that conforms to WCAG Level A and Level AA Success Criteria and Conformance Requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "S118",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/misc-pages/2018-05-08-website-policies.md",
+    "blob": "e59527e125bbc9891449c43a9b7c022cb92fa0fc",
+    "line": 97,
+    "quote": "Citation of the GSA site and a link back is much appreciated.",
+    "mutation": null
+  },
+  {
+    "id": "S119",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/annual-assessment/2026/2026-08-testing-fixing.md",
+    "blob": "171dae2e84b4dc4a5f14be40c5079da4ed578846",
+    "line": 491,
+    "quote": "Because so few agencies test with actual users, the federal government can report whether its digital services conform to a standard, but not necessarily whether they work for users with disabilities.",
+    "mutation": null
+  },
+  {
+    "id": "S120",
+    "url": "https://github.com/GSA/Section508.gov/blob/88ad707f37b2c47ef0d13a8addbb4366fc509969/_pages/manage/2025-07-24-manage-exceptions-process.md",
+    "blob": "e570c12ed7ea3336dca38d111797d77d63b318bf",
+    "line": 138,
+    "quote": "May create bottlenecks due to limited reviewer capacity.",
+    "mutation": null
+  }
+]

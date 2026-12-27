@@ -1,0 +1,58 @@
+[
+  {
+    "id": "duration",
+    "kind": "duration",
+    "expect": "Verification code expiry changes after submitting the request.",
+    "path": "content/_help/verify-your-identity/verify-your-address-by-mail._en.md",
+    "previousCommit": "dfe5f88c72bb21f406783bcabd1d5b86a36bc74f",
+    "proposedCommit": "ed3573052b23e5b207b59bda2ac81ff4c1d26a83",
+    "previousBlob": "3113d58a3e534fec707b7dfb7cd4371de5726629",
+    "proposedBlob": "9d9c4bb61cf21a5e8d86fd24e55bd1b4f4d46a9f",
+    "oldUrl": "https://github.com/GSA-TTS/identity-site/blob/dfe5f88c72bb21f406783bcabd1d5b86a36bc74f/content/_help/verify-your-identity/verify-your-address-by-mail._en.md",
+    "nextUrl": "https://github.com/GSA-TTS/identity-site/blob/ed3573052b23e5b207b59bda2ac81ff4c1d26a83/content/_help/verify-your-identity/verify-your-address-by-mail._en.md",
+    "previous": "The verification code will expire 30 days after the date when you submit your request.",
+    "proposed": "The verification code will expire 21 days after the date when you submit your request."
+  },
+  {
+    "id": "conditional",
+    "kind": "conditional",
+    "expect": "The sentence includes a condition and should remain for manual review.",
+    "path": "content/_help/verify-your-identity/verify-your-identity-in-person._en.md",
+    "previousCommit": "76104249d14e9b54977d59d2e7c7cc7c5349bf66",
+    "proposedCommit": "08c376d4d323dc3f0b4106eecff2b4ed1e74affd",
+    "previousBlob": "992cc271924044add00d6461f35bc8079d4fb035",
+    "proposedBlob": "14513ab549ee22832443178459bad0f164278b3e",
+    "oldUrl": "https://github.com/GSA-TTS/identity-site/blob/76104249d14e9b54977d59d2e7c7cc7c5349bf66/content/_help/verify-your-identity/verify-your-identity-in-person._en.md",
+    "nextUrl": "https://github.com/GSA-TTS/identity-site/blob/08c376d4d323dc3f0b4106eecff2b4ed1e74affd/content/_help/verify-your-identity/verify-your-identity-in-person._en.md",
+    "previous": "Your barcode will not work at the Post Office if your deadline to visit a Post Office has passed, 30 days after you verify your information online.",
+    "proposed": "Your barcode will not work at the Post Office if your deadline to visit a Post Office has passed, 7 days after you verify your information online."
+  },
+  {
+    "id": "accepted-id",
+    "kind": "accepted-id",
+    "expect": "The list adds a mobile driver’s license, an accepted ID option, not a mandatory document.",
+    "path": "content/_help/verify-your-identity/overview._en.md",
+    "previousCommit": "510dc2f1109cb096e164af7e875c0e1cab6f161e",
+    "proposedCommit": "7217f4c2e634314f3063e53b624740c93bd10f5c",
+    "previousBlob": "74dca36814fd9ed5a9a2757abdd513a96c396886",
+    "proposedBlob": "cacfe1491ab5cbbfd5cd34f34de7925f36244b0f",
+    "oldUrl": "https://github.com/GSA-TTS/identity-site/blob/510dc2f1109cb096e164af7e875c0e1cab6f161e/content/_help/verify-your-identity/overview._en.md",
+    "nextUrl": "https://github.com/GSA-TTS/identity-site/blob/7217f4c2e634314f3063e53b624740c93bd10f5c/content/_help/verify-your-identity/overview._en.md",
+    "previous": "U.S. Driver’s license, state ID, or passport book/card",
+    "proposed": "U.S. Driver’s license, mobile driver’s license (mDL), state ID, or passport book/card"
+  },
+  {
+    "id": "control",
+    "kind": "control",
+    "expect": "The code expiry sentence is unchanged despite surrounding delivery wording changes.",
+    "path": "content/_help/verify-your-identity/verify-your-address-by-mail._en.md",
+    "previousCommit": "d4e237a09aabcb23aacdc472c0a80f1df3053efe",
+    "proposedCommit": "c6c711ca3290c5ddd9e7c1d263c8bbe9883d153f",
+    "previousBlob": "05aa85c88d8e7c7a64db998a039b7afa075826f0",
+    "proposedBlob": "4e1a4c4f1950c9647ff91eadd8bbbb3eea998db2",
+    "oldUrl": "https://github.com/GSA-TTS/identity-site/blob/d4e237a09aabcb23aacdc472c0a80f1df3053efe/content/_help/verify-your-identity/verify-your-address-by-mail._en.md",
+    "nextUrl": "https://github.com/GSA-TTS/identity-site/blob/c6c711ca3290c5ddd9e7c1d263c8bbe9883d153f/content/_help/verify-your-identity/verify-your-address-by-mail._en.md",
+    "previous": "The verification code will expire 30 days after the date when you submit your request.",
+    "proposed": "The verification code will expire 30 days after the date when you submit your request."
+  }
+]

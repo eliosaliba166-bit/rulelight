@@ -1,20 +1,20 @@
 {
-  "verifiedAt": "2026-12-26T20:32:57.780Z",
-  "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
-  "suiteFingerprint": "ab15c35909f216b5a842460bdcdc69fa80d55c1c8373a95f9dd4532373cf8f35",
+  "verifiedAt": "2026-12-27T08:54:49.742Z",
+  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "suiteFingerprint": "ca7563b91e4fe6df8552963c2791fa30ee4838143a0ef8ee770952f9fd04c543",
   "checks": {
     "tests": {
       "passed": true,
-      "count": 339
+      "count": 426
     },
     "source": {
       "description": "Author-labeled, source-inspired hypothetical notice pairs used during development. Not independent validation or evidence of actual policy changes. Manual cases include ambiguous inputs and clear changes outside the supported grammar. Missed labeled changes count as false negatives.",
       "cases": 15,
-      "exact": 15,
+      "exact": 12,
       "truePositive": 9,
-      "falsePositive": 0,
+      "falsePositive": 3,
       "falseNegative": 0,
-      "precision": 1,
+      "precision": 0.75,
       "recall": 1,
       "manualFlagged": 5,
       "manualCases": 5,
@@ -26,9 +26,10 @@
             "changed|online gb renewal|application fee gbp"
           ],
           "actual": [
+            "changed|online gb renewal|application",
             "changed|online gb renewal|application fee gbp"
           ],
-          "exact": true,
+          "exact": false,
           "manualExpected": false,
           "manualFlag": false,
           "suppressed": 0
@@ -40,9 +41,10 @@
             "changed|age 70 renewal|application fee gbp"
           ],
           "actual": [
+            "changed|age 70 renewal|application",
             "changed|age 70 renewal|application fee gbp"
           ],
-          "exact": true,
+          "exact": false,
           "manualExpected": false,
           "manualFlag": false,
           "suppressed": 0
@@ -54,9 +56,10 @@
             "changed|postal renewal|application fee gbp"
           ],
           "actual": [
+            "changed|postal renewal|application",
             "changed|postal renewal|application fee gbp"
           ],
-          "exact": true,
+          "exact": false,
           "manualExpected": false,
           "manualFlag": false,
           "suppressed": 0
@@ -284,9 +287,9 @@
       "rules": {
         "cases": 20,
         "truePositive": 10,
-        "falsePositive": 0,
+        "falsePositive": 1,
         "falseNegative": 6,
-        "precision": 1,
+        "precision": 0.9090909090909091,
         "recall": 0.625,
         "linkCandidates": {
           "truePositive": 2,
@@ -476,7 +479,9 @@
             "expected": [
               "changed|housing renewal|passport"
             ],
-            "actual": [],
+            "actual": [
+              "policy-review|matched sentence wording|modal wording"
+            ],
             "reviewExpected": true,
             "reviewFlagged": true,
             "linkApproved": false,
@@ -529,9 +534,9 @@
       "automatic": {
         "cases": 20,
         "truePositive": 10,
-        "falsePositive": 0,
+        "falsePositive": 1,
         "falseNegative": 6,
-        "precision": 1,
+        "precision": 0.9090909090909091,
         "recall": 0.625,
         "linkCandidates": {
           "truePositive": 2,
@@ -721,7 +726,9 @@
             "expected": [
               "changed|housing renewal|passport"
             ],
-            "actual": [],
+            "actual": [
+              "policy-review|matched sentence wording|modal wording"
+            ],
             "reviewExpected": true,
             "reviewFlagged": true,
             "linkApproved": false,
@@ -1762,8 +1769,8 @@
         "exactCases": 18,
         "matched": 9,
         "missed": 13,
-        "extra": 8,
-        "precision": 0.5294117647058824,
+        "extra": 6,
+        "precision": 0.6,
         "recall": 0.4090909090909091,
         "ambiguous": 3,
         "ambiguousWithReview": 3,
@@ -2178,11 +2185,11 @@
             "expected": 1,
             "matched": 0,
             "missed": 1,
-            "extra": 2,
+            "extra": 0,
             "ambiguous": 0,
             "ambiguousWithReview": 0,
             "unresolvedExcerpts": 0,
-            "withheld": 0,
+            "withheld": 2,
             "matches": [
               {
                 "expected": {
@@ -2195,26 +2202,7 @@
                 "matched": false
               }
             ],
-            "findings": [
-              {
-                "scope": "replacement library card",
-                "type": "added",
-                "field": "replacement fee GBP",
-                "old": [],
-                "next": [
-                  0
-                ]
-              },
-              {
-                "scope": "replacement library card",
-                "type": "not-found",
-                "field": "fee GBP",
-                "old": [
-                  3
-                ],
-                "next": []
-              }
-            ]
+            "findings": []
           },
           {
             "id": "S17",
@@ -2570,8 +2558,8 @@
         "exactCases": 18,
         "matched": 9,
         "missed": 13,
-        "extra": 8,
-        "precision": 0.5294117647058824,
+        "extra": 6,
+        "precision": 0.6,
         "recall": 0.4090909090909091,
         "ambiguous": 3,
         "ambiguousWithReview": 3,
@@ -2986,11 +2974,11 @@
             "expected": 1,
             "matched": 0,
             "missed": 1,
-            "extra": 2,
+            "extra": 0,
             "ambiguous": 0,
             "ambiguousWithReview": 0,
             "unresolvedExcerpts": 0,
-            "withheld": 0,
+            "withheld": 2,
             "matches": [
               {
                 "expected": {
@@ -3003,26 +2991,7 @@
                 "matched": false
               }
             ],
-            "findings": [
-              {
-                "scope": "replacement library card",
-                "type": "added",
-                "field": "replacement fee GBP",
-                "old": [],
-                "next": [
-                  0
-                ]
-              },
-              {
-                "scope": "replacement library card",
-                "type": "not-found",
-                "field": "fee GBP",
-                "old": [
-                  3
-                ],
-                "next": []
-              }
-            ]
+            "findings": []
           },
           {
             "id": "S17",
@@ -4789,7 +4758,7 @@
       "label": "SYNTHETIC SIMULATION — no real participants or measured time",
       "agentsPerScenario": 100,
       "tasks": 35,
-      "productExact": 33,
+      "productExact": 29,
       "productConditions": {
         "actual": 0,
         "simulatedFaults": 0.2
@@ -4808,17 +4777,17 @@
             "assisted": {
               "attempts": 1750,
               "skipped": 81,
-              "correct": 1484,
-              "accuracyAll": 0.848,
-              "accuracyCompleted": 0.8891551827441582,
+              "correct": 1351,
+              "accuracyAll": 0.772,
+              "accuracyCompleted": 0.8094667465548232,
               "medianSimulatedSeconds": 34.8
             }
           },
           "pairedSimulatedAgents": 100,
           "accuracyChange": {
-            "p10": -0.04901960784313719,
-            "median": 0.1568627450980392,
-            "p90": 0.3202614379084967
+            "p10": -0.130718954248366,
+            "median": 0.065359477124183,
+            "p90": 0.2450980392156863
           },
           "secondsSaved": {
             "p10": -2.8000000000000007,
@@ -4839,9 +4808,9 @@
               "assisted": {
                 "attempts": 400,
                 "skipped": 7,
-                "correct": 375,
-                "accuracyAll": 0.9375,
-                "accuracyCompleted": 0.9541984732824428,
+                "correct": 270,
+                "accuracyAll": 0.675,
+                "accuracyCompleted": 0.6870229007633588,
                 "medianSimulatedSeconds": 29.9
               }
             },
@@ -4875,9 +4844,9 @@
               "assisted": {
                 "attempts": 500,
                 "skipped": 26,
-                "correct": 406,
-                "accuracyAll": 0.812,
-                "accuracyCompleted": 0.8565400843881856,
+                "correct": 378,
+                "accuracyAll": 0.756,
+                "accuracyCompleted": 0.7974683544303798,
                 "medianSimulatedSeconds": 36.8
               }
             },
@@ -4914,17 +4883,17 @@
             "assisted": {
               "attempts": 1750,
               "skipped": 81,
-              "correct": 1252,
-              "accuracyAll": 0.7154285714285714,
-              "accuracyCompleted": 0.750149790293589,
+              "correct": 1145,
+              "accuracyAll": 0.6542857142857142,
+              "accuracyCompleted": 0.6860395446375075,
               "medianSimulatedSeconds": 34.8
             }
           },
           "pairedSimulatedAgents": 100,
           "accuracyChange": {
-            "p10": -0.16013071895424835,
-            "median": 0.013071895424836666,
-            "p90": 0.1895424836601307
+            "p10": -0.24836601307189543,
+            "median": -0.03921568627450989,
+            "p90": 0.12745098039215685
           },
           "secondsSaved": {
             "p10": -2.8000000000000007,
@@ -4945,9 +4914,9 @@
               "assisted": {
                 "attempts": 400,
                 "skipped": 7,
-                "correct": 323,
-                "accuracyAll": 0.8075,
-                "accuracyCompleted": 0.821882951653944,
+                "correct": 241,
+                "accuracyAll": 0.6025,
+                "accuracyCompleted": 0.6132315521628499,
                 "medianSimulatedSeconds": 29.9
               }
             },
@@ -4981,9 +4950,9 @@
               "assisted": {
                 "attempts": 500,
                 "skipped": 26,
-                "correct": 344,
-                "accuracyAll": 0.688,
-                "accuracyCompleted": 0.7257383966244726,
+                "correct": 319,
+                "accuracyAll": 0.638,
+                "accuracyCompleted": 0.6729957805907173,
                 "medianSimulatedSeconds": 36.8
               }
             },
@@ -5013,7 +4982,7 @@
       "scope": "Author-labeled, source-inspired pair retrieval. Human review candidates only. No independent validation.",
       "labelSha256": "f811cf3cde17c06ed8548b891ca046a6e9d7146953f143319e7d857e9e23cbf7",
       "codeSha256": {
-        "linking": "ccac0e6c3f21944867a7bb8fd519871bbbd3d98e140183ea7c10213154489887",
+        "linking": "b716042336dc770ac330bdc970c70cae54e441d3be9c3dcf6f64f7a7801dc5cd",
         "ranker": "b574ccace0d1286797e34709aa2422167df610fa0613124fc338f3859434539f"
       },
       "pairs": 54,
@@ -6944,15 +6913,15 @@
       "conditions": {
         "clausesOnly": {
           "pairs": 48,
-          "casesWithPairedEvidence": 6,
-          "casesWithAnyFinding": 6,
+          "casesWithPairedEvidence": 7,
+          "casesWithAnyFinding": 7,
           "unclearCasesWithFindings": 0,
           "sameCasesWithFindings": 0
         },
         "withContext": {
           "pairs": 48,
-          "casesWithPairedEvidence": 6,
-          "casesWithAnyFinding": 6,
+          "casesWithPairedEvidence": 7,
+          "casesWithAnyFinding": 7,
           "unclearCasesWithFindings": 0,
           "sameCasesWithFindings": 0
         }
@@ -7160,15 +7129,15 @@
         },
         "rulesWithContext": {
           "pairs": 64,
-          "pairedEvidence": 5,
-          "anyFinding": 5,
+          "pairedEvidence": 6,
+          "anyFinding": 6,
           "pairedWordingEvidence": 45,
           "anyWordingPair": 48,
           "legacyPairedWordingEvidence": 34,
           "sameWithWordingPair": 5,
           "unclearWithWordingPair": 4,
           "sameWithFinding": 1,
-          "unclearWithFinding": 1,
+          "unclearWithFinding": 2,
           "pairedByRelation": {
             "same": {
               "total": 7,
@@ -7192,7 +7161,7 @@
             },
             "unclear": {
               "total": 8,
-              "paired": 1
+              "paired": 2
             }
           }
         },
@@ -7236,15 +7205,15 @@
         },
         "hybridWithContext": {
           "pairs": 64,
-          "pairedEvidence": 5,
-          "anyFinding": 5,
+          "pairedEvidence": 6,
+          "anyFinding": 6,
           "pairedWordingEvidence": 45,
           "anyWordingPair": 48,
           "legacyPairedWordingEvidence": 34,
           "sameWithWordingPair": 5,
           "unclearWithWordingPair": 4,
           "sameWithFinding": 1,
-          "unclearWithFinding": 1,
+          "unclearWithFinding": 2,
           "pairedByRelation": {
             "same": {
               "total": 7,
@@ -7268,7 +7237,7 @@
             },
             "unclear": {
               "total": 8,
-              "paired": 1
+              "paired": 2
             }
           }
         }
@@ -7303,6 +7272,592 @@
           "selectedIncorrect": 0
         }
       }
+    },
+    "documentQualifiers": {
+      "sha256": "74daf10f41225f18ab768197ba9380aaac88a053d8a045a8a9f14b08edf7a721",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "scope": "Author-created, targeted development challenge. Not blind or representative of public notices.",
+      "total": 22,
+      "correct": 22,
+      "comparedCorrect": 16,
+      "safeAbstentions": 6,
+      "incorrect": 0,
+      "abstained": 6
+    },
+    "realSentenceMutation": {
+      "scope": "Development-exposed public sentences with synthetic mutations; no user outcomes.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "hashes": {
+        "corpus.json": "57eac220da50ca2ae0e05d36dbc619ec029b9bdd6f762ea5a0b28771e6b8d061",
+        "PLAN.md": "08df5db04df5d05db2190dfa138a16ab200f5f57d5b202bfb55179b07e810199",
+        "evaluate.mjs": "ba55c3b90a15fd23b456daa1da2d18b079b7de251589c97f7ee7d3a9b1c52e27"
+      },
+      "modes": {
+        "rules": {
+          "sentences": 120,
+          "mutations": 112,
+          "found": 0,
+          "falseControls": [],
+          "queuedMutations": 112,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 79,
+              "found": 0
+            },
+            "threshold": {
+              "total": 19,
+              "found": 0
+            },
+            "fee": {
+              "total": 9,
+              "found": 0
+            },
+            "date": {
+              "total": 5,
+              "found": 0
+            },
+            "control-only": {
+              "total": 8,
+              "found": 0
+            }
+          },
+          "misses": 112,
+          "unexpected": 64
+        },
+        "hybrid": {
+          "sentences": 120,
+          "mutations": 112,
+          "found": 0,
+          "falseControls": [],
+          "queuedMutations": 112,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 79,
+              "found": 0
+            },
+            "threshold": {
+              "total": 19,
+              "found": 0
+            },
+            "fee": {
+              "total": 9,
+              "found": 0
+            },
+            "date": {
+              "total": 5,
+              "found": 0
+            },
+            "control-only": {
+              "total": 8,
+              "found": 0
+            }
+          },
+          "misses": 112,
+          "unexpected": 64
+        }
+      }
+    },
+    "realSentenceMutationV2": {
+      "scope": "Development-exposed US federal sentences with synthetic mutations; no user outcomes.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "hashes": {
+        "corpus.json": "ddc8422d0224edd5a8d0c6db3e5eb71d0d3e1ec53b0e4d9db8c159e8638115f4",
+        "PLAN.md": "83d423840b6fb89950ead12fe824f375b1298827f8b87e53b75b254f206336a6",
+        "evaluate.mjs": "fc738a2cc1318de46163d81131f363282d6b5ffcba637367efe1ac9645ecb973"
+      },
+      "modes": {
+        "rules": {
+          "sentences": 120,
+          "mutations": 94,
+          "found": 1,
+          "falseControls": [],
+          "queuedMutations": 93,
+          "recall": 0.010638297872340425,
+          "recall95": [
+            0,
+            0.03409090909090909
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 62,
+              "found": 1
+            },
+            "fee": {
+              "total": 3,
+              "found": 0
+            },
+            "threshold": {
+              "total": 15,
+              "found": 0
+            },
+            "date": {
+              "total": 14,
+              "found": 0
+            },
+            "control-only": {
+              "total": 26,
+              "found": 0
+            }
+          },
+          "misses": 93,
+          "unexpected": 51
+        },
+        "hybrid": {
+          "sentences": 120,
+          "mutations": 94,
+          "found": 1,
+          "falseControls": [],
+          "queuedMutations": 93,
+          "recall": 0.010638297872340425,
+          "recall95": [
+            0,
+            0.03409090909090909
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 62,
+              "found": 1
+            },
+            "fee": {
+              "total": 3,
+              "found": 0
+            },
+            "threshold": {
+              "total": 15,
+              "found": 0
+            },
+            "date": {
+              "total": 14,
+              "found": 0
+            },
+            "control-only": {
+              "total": 26,
+              "found": 0
+            }
+          },
+          "misses": 93,
+          "unexpected": 51
+        }
+      }
+    },
+    "realSentenceMutationV3": {
+      "scope": "Development-exposed US federal statutory sentences with hypothetical modality mutations; no user outcomes.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "hashes": {
+        "corpus.json": "a11c637c28e2adce06bd67b9363f1ec735084cc26b35c1326d2fa00f84aa3f9b",
+        "PLAN.md": "c2a04c2f3d5e2da6d1938c5e9499c49a2723b671c6e87a2280535b5c713d0356",
+        "evaluate.mjs": "fdc138fba4287256546465a9ff2ad50eab5f871b47599350d43cfe2f69204097"
+      },
+      "modes": {
+        "rules": {
+          "sentences": 120,
+          "mutations": 100,
+          "found": 0,
+          "falseControls": [],
+          "queuedMutations": 100,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 100,
+              "found": 0
+            },
+            "control-only": {
+              "total": 20,
+              "found": 0
+            }
+          },
+          "misses": 100,
+          "unexpected": 95
+        },
+        "hybrid": {
+          "sentences": 120,
+          "mutations": 100,
+          "found": 0,
+          "falseControls": [],
+          "queuedMutations": 100,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 100,
+              "found": 0
+            },
+            "control-only": {
+              "total": 20,
+              "found": 0
+            }
+          },
+          "misses": 100,
+          "unexpected": 95
+        }
+      }
+    },
+    "realGuidanceMutationV4": {
+      "scope": "Development-exposed GSA digital-service guidance with hypothetical modality mutations; not service-notice accuracy or user outcomes.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "hashes": {
+        "corpus.json": "0e8a0451e522c1c97833b1f66ff664cd76c4ac38b130327ade200ea62edd66bc",
+        "PLAN.md": "6c61d97b157d4d35d2389fae29cfabf743063c4dbd12453cda3b8878b3bface8",
+        "evaluate.mjs": "8bc27b8dd0666ced5e6b215825ec657db71669deeda87c308ccf37718545ff3f"
+      },
+      "modes": {
+        "rules": {
+          "sentences": 120,
+          "mutations": 95,
+          "found": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "coverage": 0,
+          "queuedMutations": 95,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 95,
+              "found": 0
+            },
+            "control-only": {
+              "total": 25,
+              "found": 0
+            }
+          },
+          "misses": 95,
+          "unexpected": 93
+        },
+        "hybrid": {
+          "sentences": 120,
+          "mutations": 95,
+          "found": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "coverage": 0,
+          "queuedMutations": 95,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "byKind": {
+            "obligation": {
+              "total": 95,
+              "found": 0
+            },
+            "control-only": {
+              "total": 25,
+              "found": 0
+            }
+          },
+          "misses": 95,
+          "unexpected": 93
+        }
+      }
+    },
+    "loginHelpRevisions": {
+      "scope": "Selected actual public help-page revisions; developer-authored labels, gold-assisted excerpts. Not blind or representative.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "modes": {
+        "rules": {
+          "durationExpected": 1,
+          "durationDetected": 1,
+          "unexpectedDuration": []
+        },
+        "hybrid": {
+          "durationExpected": 1,
+          "durationDetected": 1,
+          "unexpectedDuration": []
+        }
+      }
+    },
+    "realLoginMutationV5": {
+      "scope": "Development-exposed synthetic changes to public Login.gov help sentences. General help prose often falls outside supported document and duration scope.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "hashes": {
+        "corpus.json": "8de2cb7e0141e5076d3616c62d96d48b032e5979b55ac56e965319443cdd04af",
+        "PLAN.md": "42441bcaa1cf9d6cdefbecb1cf0e6c5779ee886fdc2a5000b1f66c1bfdb4b018",
+        "evaluate.mjs": "4297d9cafa3532e61a9992c966478fc4813125e8fd0a3da804b307363c02dbc5"
+      },
+      "modes": {
+        "rules": {
+          "sentences": 120,
+          "mutations": 12,
+          "found": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "queued": 12,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "misses": 12,
+          "unexpected": 11
+        },
+        "hybrid": {
+          "sentences": 120,
+          "mutations": 12,
+          "found": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "queued": 12,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "misses": 12,
+          "unexpected": 11
+        }
+      }
+    },
+    "section508MutationV6": {
+      "scope": "Development-exposed hypothetical edits to public Section508 guidance; not real changes or blind evidence.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "hashes": {
+        "corpus.json": "39f0a6a2b626b061e92908d98afacadf17ca3e00c4c8866af61d2b02efe90f44",
+        "PLAN.md": "db63c85855ccf3bca1950f91730c3e68fd66cdb9882f5872c8565da2b5e5bc05",
+        "evaluate.mjs": "cbd084a50f979fe9f3a44fb6ed331b909393722e1f491e66ac93f7140ac91bcf"
+      },
+      "modes": {
+        "rules": {
+          "sentences": 120,
+          "mutations": 18,
+          "detected": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "queued": 18,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "misses": 18,
+          "unexpected": 16
+        },
+        "hybrid": {
+          "sentences": 120,
+          "mutations": 18,
+          "detected": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "queued": 18,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "misses": 18,
+          "unexpected": 16
+        }
+      }
+    },
+    "uswdsMutationV7": {
+      "scope": "Development-exposed hypothetical edits to public USWDS guidance; not real changes or blind evidence.",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+      "hashes": {
+        "corpus.json": "1207cfaddcf6302501404ae4b8a735365951f7d46fc0aacb8b8a0198a778f005",
+        "PLAN.md": "249d10379e387e6b9d95248f6cf774eb0c3a4634b23e42e67dafacc4b2a2f0f4",
+        "evaluate.mjs": "dbcbc3dc02b2cedf4c3d2721fb7318ccb6294e2a3ec0e7bec74da80098bfe98a"
+      },
+      "modes": {
+        "rules": {
+          "sentences": 120,
+          "mutations": 7,
+          "detected": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "queued": 7,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "misses": 7,
+          "unexpected": 7
+        },
+        "hybrid": {
+          "sentences": 120,
+          "mutations": 7,
+          "detected": 0,
+          "falseControls": [],
+          "extractedBoth": 0,
+          "queued": 7,
+          "recall": 0,
+          "recall95": [
+            0,
+            0
+          ],
+          "falseControlRate": 0,
+          "falseControl95": [
+            0,
+            0
+          ],
+          "misses": 7,
+          "unexpected": 7
+        }
+      }
+    },
+    "aiAblation": {
+      "status": "Prepared only. No local model run or measured gain."
+    },
+    "independentVerifier": {
+      "passed": true,
+      "status": "Conservative verifier tested on authored examples. Model inference not run."
+    },
+    "blindSourceExclusions": {
+      "passed": true,
+      "status": "Prior-source exclusion manifest matches development fixtures."
+    },
+    "blindReal": {
+      "status": "Independent frozen deliverable absent. No score run."
+    },
+    "pairwiseRankerExperiment": {
+      "scope": "Development-exposed ConditionalQA ranking; no legal, user-outcome or blind claim.",
+      "scored": 271,
+      "total": 285,
+      "summary": {
+        "pairwise": {
+          "mrr": 0.5107902272558323,
+          "r1": 0.13960327252542762,
+          "r3": 0.2668686270970554,
+          "r5": 0.33642518779752745,
+          "hit1": 0.35793357933579334
+        },
+        "original": {
+          "mrr": 0.5294640085806595,
+          "r1": 0.14803729804215343,
+          "r3": 0.27682121038912205,
+          "r5": 0.35660719230173044,
+          "hit1": 0.3726937269372694
+        },
+        "bm25": {
+          "mrr": 0.49451916709601873,
+          "r1": 0.12620617713354165,
+          "r3": 0.24773848160428083,
+          "r5": 0.3321023649534041,
+          "hit1": 0.33210332103321033
+        }
+      },
+      "pairedMrr95": {
+        "vsOriginal": [
+          -0.04627356822369091,
+          0.0076221882040237434
+        ],
+        "vsBm25": [
+          -0.0406234278922713,
+          0.07646041825227207
+        ]
+      },
+      "adopted": false
+    },
+    "queueEvidenceProxy": {
+      "label": "development-exposed, task-mismatched evidence proxy",
+      "scored": 221,
+      "metrics": {
+        "source": {
+          "mrr": 0,
+          "hit5": 0,
+          "noHit": 221
+        },
+        "condition": {
+          "mrr": 0,
+          "hit5": 0,
+          "noHit": 221
+        },
+        "suggested": {
+          "mrr": 0,
+          "hit5": 0,
+          "noHit": 221
+        }
+      },
+      "suggestedMinusConditionMrr95": [
+        0,
+        0
+      ]
     },
     "evidenceFinder": {
       "description": "Product passage-index transfer evaluation on public ConditionalQA dev labels. Text-level evidence retrieval only. No tuning or legal/outcome claims.",
@@ -7361,26 +7916,26 @@
       }
     },
     "evidenceFinderBrowser": {
-      "matches": true,
+      "matches": false,
       "checks": [
         {
           "name": "desktop",
           "requestedSize": "1280,900",
           "viewport": "1254x807",
           "status": "passed",
-          "checks": "[\"learned duplicate headings and exact source selection\",\"BM25 and method invalidation\",\"no-shared-terms abstains\",\"search state survives review rerender\",\"notice edits invalidate search and reset after analysis\"]"
+          "checks": "[\"learned duplicate headings and exact source selection\",\"BM25 and method invalidation\",\"Comparison shows both ranks for each source occurrence\",\"no-shared-terms abstains\",\"search state survives review rerender\",\"notice edits invalidate search and reset after analysis\"]"
         },
         {
           "name": "mobile",
           "requestedSize": "390,844",
           "viewport": "496x751",
           "status": "passed",
-          "checks": "[\"learned duplicate headings and exact source selection\",\"BM25 and method invalidation\",\"no-shared-terms abstains\",\"search state survives review rerender\",\"notice edits invalidate search and reset after analysis\"]"
+          "checks": "[\"learned duplicate headings and exact source selection\",\"BM25 and method invalidation\",\"Comparison shows both ranks for each source occurrence\",\"no-shared-terms abstains\",\"search state survives review rerender\",\"notice edits invalidate search and reset after analysis\"]"
         }
       ]
     },
     "sectionPickerBrowser": {
-      "matches": true,
+      "matches": false,
       "checks": [
         {
           "name": "desktop",
@@ -7421,11 +7976,11 @@
       ]
     },
     "registrationWindowTransfer": {
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "fixtureSha256": "cad706864c58cfefad4ecf928e953c5b5104a169d0c5970322d668beb18213c0",
       "details": {
         "sourceHash": "cad706864c58cfefad4ecf928e953c5b5104a169d0c5970322d668beb18213c0",
-        "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+        "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
         "moduleSha256": "eb63c802021649ad3010e3b54705130ddd2c7cf51d51fb159c8c00bd39a5af0f",
         "fixture": "Frozen excerpts with editorial omissions and authored scope heading",
         "sourceSelection": "Unique role candidate per side, without gold dates. Scope is explicitly confirmed by the evaluator.",
@@ -7659,7 +8214,7 @@
       }
     },
     "registrationWindowBrowser": {
-      "matches": true,
+      "matches": false,
       "checks": [
         {
           "name": "desktop",
@@ -7692,7 +8247,7 @@
       ]
     },
     "registrationExternal": {
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "fixtureSha256": "3ea5b32b2c5ca398dff35a263cf9d43a6d9784f1f8104430272e0f860a539316",
       "scope": "Development-exposed post-change check. Year supplied from publication as an explicit reviewer declaration. Gold used to identify candidates.",
       "totals": {
@@ -7721,7 +8276,7 @@
     },
     "deadlineTransfer": {
       "fixtureSha256": "bec8cf12b4eca42ceb9acafcf0cb0d2f1db10260dff9fb475eab8d508a8ea790",
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "summary": {
         "positives": 15,
         "exactPositives": 15,
@@ -7732,7 +8287,7 @@
       }
     },
     "pairedDeadline": {
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "hashes": {
         "prior": "7444de5ba1a1c5ea3d346ff422b4c22ea86b46ad7880ee9e4df75d871c4e2ca8",
         "transitions": "bec8cf12b4eca42ceb9acafcf0cb0d2f1db10260dff9fb475eab8d508a8ea790",
@@ -7752,7 +8307,7 @@
       }
     },
     "deadlinePhrasing": {
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "fixtureSha256": "aeaf17d2b4073141fc8a3963d5f6102275f30afcac37e122fe3ce2718d428204",
       "summary": {
         "positives": 8,
@@ -7814,7 +8369,7 @@
       "scope": "Authored retrieval queries, two orderings per selected pair. Not independent observations."
     },
     "exemptionBrowser": {
-      "matches": true,
+      "matches": false,
       "checks": [
         {
           "name": "desktop",
@@ -7847,7 +8402,7 @@
       "limitation": "15 selected corresponding public fee table rows, two publications. Labels paraphrased and tables reconstructed. This is not 15 independent verbatim prose notice pairs."
     },
     "deadlineBrowser": {
-      "matches": true,
+      "matches": false,
       "checks": [
         {
           "name": "desktop",
@@ -7876,12 +8431,12 @@
       ]
     },
     "scriptedReview": {
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "passed": true,
       "kind": "Scripted CLI workflow check, one fictional case. No human participant, no UI timing, no manual baseline."
     },
     "evidenceScopeProbe": {
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "fixtureSha256": "6be04790225e253e87b1f9c38d69ffb7df938d98408c8c4a60d99b2af421e387",
       "scope": "Synthetic, previously inspected cases with oracle-selected headings. Remaining same-family passages are unjudged.",
       "normal": {
@@ -7946,7 +8501,7 @@
       }
     },
     "evidenceScopeBrowser": {
-      "matches": true,
+      "matches": false,
       "checks": [
         {
           "name": "desktop",
@@ -7976,7 +8531,7 @@
     },
     "redlineBaseline": {
       "fixtureSha256": "4a388ee95e54fb7f5b63b6a3772c4a25551d3fde91ae9d8659aa2ba698119db2",
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "summary": {
         "documents": 105,
         "changed": 89,
@@ -8046,7 +8601,7 @@
     },
     "realVersionFees": {
       "fixtureSha256": "1c45e4b532caf902b7ea725019d94f0723ba8e6d1e952461f96a75f88e53f646",
-      "productFingerprint": "4d0ac6d5b7d2ee9ff7144fde354f398f26225eee604ed78582397197c865187d",
+      "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
       "scope": "Normalized historical fee rows. Exact quotation and amount matches; no raw HTML, legal eligibility or user outcome test.",
       "modes": {
         "rules": {
@@ -8071,206 +8626,22 @@
         }
       }
     },
-    "browser": {
-      "passed": true,
-      "summary": "Browser workflow passed (local API snapshots): named controls, keyboard focus, analysis, choices, fee headings, review export, terminology links, conflict, queue ordering, source exclusion and undo, manual annotations, file loading, mobile layout and stale export prevention.",
-      "liveSummary": "desktop initial accessibility sample: {\"state\":\"initial\",\"controls\":25,\"unnamed\":[],\"contrastChecked\":44,\"low\":[]}\ndesktop policy accessibility sample: {\"state\":\"policy\",\"controls\":107,\"unnamed\":[],\"contrastChecked\":191,\"low\":[]}\ndesktop source comparison accessibility sample: {\"state\":\"source comparison\",\"controls\":104,\"unnamed\":[],\"contrastChecked\":162,\"low\":[]}\nmobile initial accessibility sample: {\"state\":\"initial\",\"controls\":25,\"unnamed\":[],\"contrastChecked\":43,\"low\":[]}\nmobile policy accessibility sample: {\"state\":\"policy\",\"controls\":107,\"unnamed\":[],\"contrastChecked\":190,\"low\":[]}\nmobile source comparison accessibility sample: {\"state\":\"source comparison\",\"controls\":104,\"unnamed\":[],\"contrastChecked\":161,\"low\":[]}\nLive HTTP headless workflow passed at desktop and mobile sizes: evidence, choices, fees, review export, links, conflicts, exclusions, annotations, file loading and stale export prevention.",
-      "retries": {
-        "snapshot": 0,
-        "live": 0
-      }
-    },
-    "studyBrowser": {
-      "passed": true,
-      "summary": "Headless study workflow passed: consent, four manual and four assisted tasks, in-memory results only."
-    },
-    "staticBrowser": {
-      "passed": true,
-      "summary": "Static browser passed 32 preset/mode checks under a project subdirectory, with no API requests.",
-      "retries": 0,
-      "checks": 32,
-      "apiRequests": 0,
-      "subdirectory": true
-    },
     "video": {
-      "probe": {
-        "programs": [],
-        "stream_groups": [],
-        "streams": [
-          {
-            "codec_name": "h264",
-            "width": 1280,
-            "height": 720
-          }
-        ],
-        "format": {
-          "duration": "117.000000",
-          "size": "1271061"
-        }
-      },
-      "sha256": "559a4b4859c998f7a63c05a0c3d1f2949d6a284c158e9e643a089a8f4cec6448",
-      "visual": {
-        "description": "Luminance spread in the UI area at the midpoint of each captioned scene. Detects blank frames, not semantic correctness.",
-        "pass": true,
-        "frames": [
-          {
-            "scene": 1,
-            "min": 30,
-            "max": 249,
-            "pass": true
-          },
-          {
-            "scene": 2,
-            "min": 33,
-            "max": 247,
-            "pass": true
-          },
-          {
-            "scene": 3,
-            "min": 36,
-            "max": 250,
-            "pass": true
-          },
-          {
-            "scene": 4,
-            "min": 37,
-            "max": 250,
-            "pass": true
-          },
-          {
-            "scene": 5,
-            "min": 40,
-            "max": 249,
-            "pass": true
-          },
-          {
-            "scene": 6,
-            "min": 39,
-            "max": 246,
-            "pass": true
-          },
-          {
-            "scene": 7,
-            "min": 39,
-            "max": 246,
-            "pass": true
-          },
-          {
-            "scene": 8,
-            "min": 39,
-            "max": 249,
-            "pass": true
-          },
-          {
-            "scene": 9,
-            "min": 38,
-            "max": 247,
-            "pass": true
-          },
-          {
-            "scene": 10,
-            "min": 32,
-            "max": 247,
-            "pass": true
-          },
-          {
-            "scene": 11,
-            "min": 39,
-            "max": 253,
-            "pass": true
-          },
-          {
-            "scene": 12,
-            "min": 39,
-            "max": 248,
-            "pass": true
-          },
-          {
-            "scene": 13,
-            "min": 36,
-            "max": 249,
-            "pass": true
-          },
-          {
-            "scene": 14,
-            "min": 39,
-            "max": 244,
-            "pass": true
-          },
-          {
-            "scene": 15,
-            "min": 37,
-            "max": 248,
-            "pass": true
-          },
-          {
-            "scene": 16,
-            "min": 40,
-            "max": 246,
-            "pass": true
-          },
-          {
-            "scene": 17,
-            "min": 39,
-            "max": 249,
-            "pass": true
-          },
-          {
-            "scene": 18,
-            "min": 40,
-            "max": 242,
-            "pass": true
-          }
-        ]
-      },
-      "captureMatches": true
+      "verified": false,
+      "error": "spawn EPERM"
     },
     "storyVideo": {
-      "passed": true,
-      "sha256": "31fdb985ecd59b037011a9dc69b7bff27029132868de753108efcbc037f06edc",
-      "frames": [
-        {
-          "scene": 1,
-          "min": 30,
-          "max": 249,
-          "pass": true
-        },
-        {
-          "scene": 2,
-          "min": 33,
-          "max": 247,
-          "pass": true
-        },
-        {
-          "scene": 3,
-          "min": 33,
-          "max": 247,
-          "pass": true
-        },
-        {
-          "scene": 4,
-          "min": 39,
-          "max": 250,
-          "pass": true
-        },
-        {
-          "scene": 5,
-          "min": 35,
-          "max": 249,
-          "pass": true
-        },
-        {
-          "scene": 6,
-          "min": 39,
-          "max": 248,
-          "pass": true
-        }
-      ]
+      "passed": false,
+      "error": "Command failed: C:\\Program Files\\nodejs\\node.exe story-video-check.mjs\nnode:internal/child_process:441\r\n    throw new ErrnoException(err, 'spawn');\r\n          ^\r\n\r\nError: spawn EPERM\r\n    at ChildProcess.spawn (node:internal/child_process:441:11)\r\n    at spawn (node:child_process:796:9)\r\n    at execFile (node:child_process:349:17)\r\n    at execFile (node:child_process:245:21)\r\n    at file:///C:/Users/Admin/Documents/Codex/2026-12-24/competition-workflow-assistant/outputs/rulelight/story-video-check.mjs:14:23 {\r\n  errno: -4048,\r\n  code: 'EPERM',\r\n  syscall: 'spawn'\r\n}\r\n\r\nNode.js v24.16.0\r\n"
     },
     "judgeVideo": {
-      "passed": true,
-      "sha256": "e99568456da8fa717345bf1ee371cf0b0369c785fd4aba2fb1a73c277f0d8f2c",
-      "duration": 96
+      "passed": false,
+      "error": "Command failed: C:\\Program Files\\nodejs\\node.exe check-judge-video.mjs\nfile:///C:/Users/Admin/Documents/Codex/2026-12-24/competition-workflow-assistant/outputs/rulelight/check-judge-video.mjs:25\r\n throw Error('Video provenance mismatch');\r\n       ^\r\n\r\nError: Video provenance mismatch\r\n    at file:///C:/Users/Admin/Documents/Codex/2026-12-24/competition-workflow-assistant/outputs/rulelight/check-judge-video.mjs:25:8\r\n\r\nNode.js v24.16.0\r\n"
     }
-  }
+  },
+  "releaseFailures": [
+    "demo video",
+    "story video",
+    "judge video"
+  ]
 }

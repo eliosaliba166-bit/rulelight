@@ -1,7 +1,9 @@
+import {reviewSignals} from './review-signals.mjs';
 // Plain-text report for sharing a review with a colleague.
 export function reviewReport(data){
  const line=v=>String(v??'').replace(/[\r\n]+/g,' ').trim();
  const out=['RULELIGHT — NOTICE REVIEW','Decision support only. Verify the complete notices and exceptions.',''];
+ for(const [side,c] of Object.entries(data.sourceCitations||{}))out.push('Reviewer-supplied source: '+line(side)+' · '+line(c.url||'URL not supplied')+' · publication date '+line(c.date||'not supplied'));
  for(const s of data.exampleSources||[])out.push('Public example source: '+line(s.label)+' · '+line(s.url));
  if(data.reviewCompletion){const r=data.reviewCompletion;
   out.push('Review record: '+line(r.status),'Confirmed findings for follow-up: '+line(r.followUp));
@@ -19,6 +21,10 @@ export function reviewReport(data){
  }
  out.push('Findings: '+data.findings.length,'Unresolved source excerpts: '+data.coverage.length,
   'Unresolved terminology suggestions: '+(data.withheldForTerminology||0),'');
+ out.push('Changed statements: '+(data.changedStatements||[]).length,'Surfacing is not interpretation.');
+ for(const item of data.changedStatements||[])out.push('Statement '+line(item.kind)+' | priority '+item.priority+' | '+line(item.features.join(', ')),
+  'Previous: '+line(item.old?.quote||'(none)'),'Proposed: '+line(item.next?.quote||'(none)'),
+  'Review both notices and surrounding context.');
  for(const item of data.statedDeadlines||[]){out.push('Stated deadline transition | '+item.side+' | '+item.from+' → '+item.to,
   'Source: '+line(item.context),'Year basis: '+item.fromYearSource+' / '+item.toYearSource,
   'Check the full notice and scope. This is a single-source statement.');}
@@ -26,6 +32,12 @@ export function reviewReport(data){
   line(item.previousBoundary)+' → '+line(item.proposedBoundary),'Previous: '+line(item.old.quote),
   'Proposed: '+line(item.next.quote),'Verify the full notices.');}
  for(const item of data.exceptionReview||[]){out.push('Possible missing exception: '+line(item.quote),line(item.reason));}
+ for(const item of data.addedExceptionReview||[]){out.push('Possible added exception: '+line(item.quote),line(item.reason));}
+ for(const signal of reviewSignals(data)){
+  const decision=data.signalReviews?.[signal.id];
+  out.push('Prompt review | '+signal.kind+' | '+line(decision?.disposition||'pending'),
+   ...signal.quotes.map(([side,quote])=>line(side)+': '+line(quote)),'Reason: '+line(decision?.note),'');
+ }
  for(const h of data.withheldForSource||[]){
   out.push('Finding withheld | '+line(h.scope)+' | '+line(h.field),line(h.reason));
   for(const id of h.coverageIds||[]){const c=data.coverage.find(x=>x.id===id);if(c)out.push('Qualifying source: '+line(c.quote));}
@@ -55,6 +67,8 @@ export function reviewReport(data){
  for(const brief of Object.values(data.updateBriefs||{})){
   out.push('Guidance update brief | Draft only',line(brief.title),'Scope: '+line(brief.scope),
    'Review reason: '+line(brief.reviewNote),'Editable replacement: '+line(brief.replacement));
+  if(brief.changeNote)out.push('Draft change note: '+line(brief.changeNote));
+  if(brief.userImpact)out.push('Reviewer-described user impact: '+line(brief.userImpact));
   out.push('Owner role: '+line(brief.ownerRole||'Unassigned'),'Acceptance check: '+line(brief.acceptanceCheck||'Pending'));
   for(const claim of brief.previous||[])out.push('Previous source: '+[claim.scopeQuote,claim.contextQuote,claim.sourceColumn,claim.quote,...(claim.scopeEvidence||[])].filter(Boolean).map(line).join(' | '));
   const proposed=brief.proposed||{};
@@ -68,6 +82,7 @@ export function reviewReport(data){
  for(const item of data.coverage){
   const review=data.coverageReviews?.[item.id];
   out.push('Source review | '+line(item.version),line(item.quote),
+   ...(item.qualifiesPreviousQuote?['Nearby fee statement: '+line(item.qualifiesPreviousQuote)]:[]),
    'Disposition: '+line(review?.disposition||'pending'),'Note: '+line(review?.note),'');
  }
  for(const pair of data.wordingChanges||[])
@@ -91,6 +106,8 @@ export function reviewReport(data){
  for(const pair of data.sourcePairs||[]){
   out.push('Human source comparison | '+line(pair.relation),'Scope confirmed by reviewer',
    'Previous: '+line(pair.old.quote),'Proposed: '+line(pair.next.quote),'Reason: '+line(pair.note));
+  if(pair.draft)out.push('Guidance draft | '+line(pair.draft.title),line(pair.draft.replacement),
+   'Owner role: '+line(pair.draft.ownerRole||'Unassigned'),'Acceptance check: '+line(pair.draft.acceptanceCheck||'Pending'),'Publication authorized: no');
   for(const [side,item] of [['Previous',pair.old],['Proposed',pair.next]])
    for(const q of [item.scopeQuote,item.contextQuote].filter(Boolean))out.push(side+' context: '+line(q));
   out.push('');

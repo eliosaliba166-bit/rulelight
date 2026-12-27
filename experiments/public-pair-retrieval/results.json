@@ -1,6 +1,6 @@
 {
   "description": "Development-exposed, authored queries over nine selected public source pairs. Both passage orders are tested, not independent observations. Revised publication is the target, regardless of qualifications. Retrieval only.",
-  "productFingerprint": "297238c188899e2cdff3f9f8f5a28137abbad352266e46febb36288936a227c9",
+  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
   "sourceSha256": "ed9ec3c11292f587f029dc4358e1e257cef59b66090171f6c443f51526ef7149",
   "modelSha256": "ab0095b770d43e106402e802fd7318dde94ca9b38f741382ef9beb2cd18f2069",
   "pairs": 9,

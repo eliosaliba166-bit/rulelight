@@ -45,3 +45,13 @@ documents the distinction between a review record and a handoff.
 No independent editor study has measured time, errors or adoption. The
 [decision map](STRATEGY-DECISION-TREE.md) records the evidence needed to
 evaluate this workflow against manual reading and the existing report.
+
+## Editorial handoff research
+
+GOV.UK's [change-note guidance](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/change-notes/)
+recommends explaining the change and its relevance to users. Its
+[review workflow](https://guidance.publishing.service.gov.uk/publish-update-retire-content/standard-content-types/send-standard-review/)
+also records who requested a change and why. Rulelight offers optional,
+reviewer-authored change notes and user-impact text in a draft brief. It does
+not infer affected users or publish the note. These are workflow design
+references, not evidence of observed adoption or benefit.

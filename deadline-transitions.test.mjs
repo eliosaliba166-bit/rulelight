@@ -62,3 +62,14 @@ test('replacement-first amendments reject uncertainty and inconsistent dates',()
   'The deadline has been extended to June 21, 2024 (formerly May 31, 2024) unless otherwise stated.'
  ])assert.equal(deadlineTransitions(text).length,0,text);
 });
+test('moves and previously closing forms preserve direction and reject ambiguity',()=>{
+ for(const [text,from,to] of [
+  ['The application deadline moves from May 1 to May 5, 2025.','2025-05-01','2025-05-05'],
+  ['Applications now close on June 21, 2024 (previously May 31).','2024-05-31','2024-06-21']
+ ]){const [r]=deadlineTransitions(text);assert.ok(r,text);assert.equal(r.from,from);assert.equal(r.to,to);
+  assert.equal(text.slice(r.start,r.end),r.quote);}
+ for(const text of ['If approved, applications now close on June 21, 2024 (previously May 31).',
+  'Applications now close on 05/06/2027 (previously 04/06/2027).',
+  'Applications now close on June 21, 2024 (previously May 31) unless approved.'])
+  assert.deepEqual(deadlineTransitions(text),[],text);
+});

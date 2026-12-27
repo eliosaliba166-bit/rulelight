@@ -1,9 +1,10 @@
+import {parseFeeMoney} from './scoped-fee-sentence.mjs';
 const norm=s=>s.toLowerCase().replace(/^(?:the|an?)\s+/,'').replace(/\s+/g,' ').trim();
 const currencies=new Set(Intl.supportedValuesOf('currency'));
-const money='(?:[A-Z]{3}\\s+\\d+(?:\\.\\d{1,2})?|\\d+(?:\\.\\d{1,2})?\\s+[A-Z]{3})';
+const money='(?:(?:[A-Z]{3}\\s+|[£€$]\\s*)(?:0|[1-9]\\d{0,6}|[1-9]\\d{0,2}(?:,\\d{3})+)(?:\\.\\d{1,2})?|(?:0|[1-9]\\d{0,6}|[1-9]\\d{0,2}(?:,\\d{3})+)(?:\\.\\d{1,2})?\\s+[A-Z]{3})';
 const unsafe=/\b(?:if|unless|except|only|when|while|may|might|could|would|not|never|up to|at least|at most|between|provided|subject|depending|per|or|and|from|proposed|proposal|example|hypothetical)\b/i;
 // Whole-sentence forms only. No inferred currency, population, channel or scope.
-export function additionalFeeClaim(quote,version){
+export function additionalFeeClaim(quote,version,currencyContext=''){
  if(typeof quote!=='string'||quote.length>220)return null;
  const q=quote.trim().replace(/\.$/,'');
  const patterns=[
@@ -33,11 +34,10 @@ export function additionalFeeClaim(quote,version){
  for(const [type,p,swap] of patterns){
   const m=p.exec(q);if(!m)continue;
   const scope=norm(m[swap?2:1]),raw=m[swap?1:2];
-  const x=raw.match(/^([A-Z]{3})\s+(\d+(?:\.\d{1,2})?)$/i),y=raw.match(/^(\d+(?:\.\d{1,2})?)\s+([A-Z]{3})$/i);
-  if(!scopeOK(scope)||(!x&&!y))continue;
-  const currency=(x?x[1]:y[2]).toUpperCase(),value=Number(x?x[2]:y[1]);
-  if(!currencies.has(currency)||value>1000000)continue;
-  return {scope,field:(type==='application'?'application fee':'fee')+' '+currency,kind:'amount',value,quote,phrase:quote,version};
+  const parsed=parseFeeMoney(raw,currencyContext);
+  if(!scopeOK(scope)||!parsed||parsed.value>1000000)continue;
+  return {scope,field:(type==='application'?'application fee':'fee')+' '+parsed.currency,kind:'amount',value:parsed.value,
+   ...(parsed.currencySource?{currencySource:parsed.currencySource}:{}),quote,phrase:quote,version};
  }
  for(const [type,p] of free){
   const m=p.exec(q);if(!m)continue;

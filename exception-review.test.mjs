@@ -1,6 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {possibleRemovedExceptions} from './exception-review.mjs';
+import {possibleRemovedExceptions,possibleAddedExceptions} from './exception-review.mjs';
+test('new exception wording is flagged on the proposed side without claiming a removal',()=>{
+ const old='For housing, applicants must provide ID.',next=old+' Students are exempt from submitting ID.';
+ const [flag]=possibleAddedExceptions(old,next);
+ assert.equal(flag.id.startsWith('new:'),true);assert.match(flag.quote,/Students are exempt/);
+ assert.deepEqual(possibleAddedExceptions(next,next),[]);
+});
 test('a missing exception is flagged for review without asserting removal',()=>{
  const previous='Housing renewal: applicants must provide ID. Applicants under 18 are exempt unless a guardian applies.';
  const proposed='Housing renewal: applicants must provide ID.';

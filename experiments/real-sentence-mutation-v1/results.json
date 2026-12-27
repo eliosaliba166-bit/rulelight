@@ -1,0 +1,4519 @@
+{
+  "scope": "Development-exposed public sentences with synthetic mutations; no user outcomes.",
+  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "hashes": {
+    "corpus.json": "57eac220da50ca2ae0e05d36dbc619ec029b9bdd6f762ea5a0b28771e6b8d061",
+    "PLAN.md": "08df5db04df5d05db2190dfa138a16ab200f5f57d5b202bfb55179b07e810199",
+    "evaluate.mjs": "ba55c3b90a15fd23b456daa1da2d18b079b7de251589c97f7ee7d3a9b1c52e27"
+  },
+  "bootstrapSeed": 20261227,
+  "resamples": 2000,
+  "modes": {
+    "rules": {
+      "sentences": 120,
+      "mutations": 112,
+      "found": 0,
+      "misses": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S014",
+        "S015",
+        "S016",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S021",
+        "S022",
+        "S023",
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S056",
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S064",
+        "S065",
+        "S066",
+        "S067",
+        "S068",
+        "S069",
+        "S070",
+        "S071",
+        "S072",
+        "S073",
+        "S074",
+        "S075",
+        "S076",
+        "S077",
+        "S078",
+        "S079",
+        "S080",
+        "S081",
+        "S082",
+        "S083",
+        "S084",
+        "S085",
+        "S086",
+        "S087",
+        "S088",
+        "S089",
+        "S090",
+        "S091",
+        "S092",
+        "S093",
+        "S094",
+        "S095",
+        "S096",
+        "S097",
+        "S098",
+        "S099",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S110",
+        "S111",
+        "S112"
+      ],
+      "falseControls": [],
+      "unexpected": [
+        {
+          "id": "S002",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S003",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S004",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S005",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S007",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S009",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S010",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S011",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S012",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S014",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S015",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S016",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S018",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S019",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S020",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S021",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S022",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S025",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S026",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S027",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S028",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S030",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S031",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S032",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S033",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S034",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S036",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S037",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S040",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S041",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S043",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S045",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S050",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S055",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S056",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S058",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S059",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S062",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S063",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S064",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S065",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S068",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S070",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S071",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S073",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S074",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S076",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S077",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S080",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S082",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S084",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S085",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S086",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S089",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S092",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S095",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S098",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S099",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S100",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S102",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S103",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S107",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S110",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S112",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        }
+      ],
+      "queuedMutations": 112,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "byKind": {
+        "obligation": {
+          "total": 79,
+          "found": 0
+        },
+        "threshold": {
+          "total": 19,
+          "found": 0
+        },
+        "fee": {
+          "total": 9,
+          "found": 0
+        },
+        "date": {
+          "total": 5,
+          "found": 0
+        },
+        "control-only": {
+          "total": 8,
+          "found": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "S001",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S002",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S003",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S004",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S005",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S006",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S007",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S008",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S009",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S010",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S011",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S012",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S013",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S014",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S015",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S016",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S017",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S018",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S019",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S020",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S021",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S022",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S023",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S024",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S025",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S026",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S027",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S028",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S029",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S030",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S031",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S032",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S033",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S034",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S035",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S036",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S037",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S038",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S039",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S040",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S041",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S042",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S043",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S044",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S045",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S046",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S047",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S048",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S049",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S050",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S051",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S052",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S053",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S054",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S055",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S056",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S057",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S058",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S059",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S060",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S061",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S062",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S063",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S064",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S065",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S066",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S067",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S068",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S069",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S070",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S071",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S072",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S073",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S074",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S075",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S076",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S077",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S078",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S079",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S080",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S081",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S082",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S083",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S084",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S085",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S086",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S087",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S088",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S089",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S090",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S091",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S092",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S093",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S094",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S095",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S096",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S097",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S098",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S099",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S100",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S101",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S102",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S103",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S104",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S105",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S106",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S107",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S108",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S109",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S110",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S111",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S112",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S113",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S114",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S115",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S116",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S117",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S118",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S119",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S120",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        }
+      ]
+    },
+    "hybrid": {
+      "sentences": 120,
+      "mutations": 112,
+      "found": 0,
+      "misses": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S014",
+        "S015",
+        "S016",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S021",
+        "S022",
+        "S023",
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S056",
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S064",
+        "S065",
+        "S066",
+        "S067",
+        "S068",
+        "S069",
+        "S070",
+        "S071",
+        "S072",
+        "S073",
+        "S074",
+        "S075",
+        "S076",
+        "S077",
+        "S078",
+        "S079",
+        "S080",
+        "S081",
+        "S082",
+        "S083",
+        "S084",
+        "S085",
+        "S086",
+        "S087",
+        "S088",
+        "S089",
+        "S090",
+        "S091",
+        "S092",
+        "S093",
+        "S094",
+        "S095",
+        "S096",
+        "S097",
+        "S098",
+        "S099",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S110",
+        "S111",
+        "S112"
+      ],
+      "falseControls": [],
+      "unexpected": [
+        {
+          "id": "S002",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S003",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S004",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S005",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S007",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S009",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S010",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S011",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S012",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S014",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S015",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S016",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S018",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S019",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S020",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S021",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S022",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S025",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S026",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S027",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S028",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S030",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S031",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S032",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S033",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S034",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S036",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S037",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S040",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S041",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S043",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S045",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S050",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S055",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S056",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S058",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S059",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S062",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S063",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S064",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S065",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S068",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S070",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S071",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S073",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S074",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S076",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S077",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S080",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S082",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S084",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S085",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S086",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S089",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S092",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S095",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S098",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S099",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S100",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S102",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S103",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S107",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S110",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        },
+        {
+          "id": "S112",
+          "findings": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ]
+        }
+      ],
+      "queuedMutations": 112,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "byKind": {
+        "obligation": {
+          "total": 79,
+          "found": 0
+        },
+        "threshold": {
+          "total": 19,
+          "found": 0
+        },
+        "fee": {
+          "total": 9,
+          "found": 0
+        },
+        "date": {
+          "total": 5,
+          "found": 0
+        },
+        "control-only": {
+          "total": 8,
+          "found": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "S001",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S002",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S003",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S004",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S005",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S006",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S007",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S008",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S009",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S010",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S011",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S012",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S013",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S014",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S015",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S016",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S017",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S018",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S019",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S020",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S021",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S022",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S023",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S024",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S025",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S026",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S027",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S028",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S029",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S030",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S031",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S032",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S033",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S034",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S035",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S036",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S037",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S038",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S039",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S040",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S041",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S042",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S043",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S044",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S045",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S046",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S047",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S048",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S049",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S050",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S051",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S052",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S053",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S054",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S055",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S056",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S057",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S058",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S059",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S060",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S061",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S062",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S063",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S064",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S065",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S066",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S067",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S068",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S069",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S070",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S071",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S072",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S073",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S074",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S075",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S076",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S077",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S078",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S079",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S080",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S081",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S082",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S083",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S084",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S085",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S086",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S087",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S088",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S089",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S090",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S091",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S092",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S093",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S094",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S095",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S096",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S097",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S098",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S099",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S100",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S101",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S102",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S103",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S104",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S105",
+          "kind": "fee",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S106",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S107",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S108",
+          "kind": "date",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S109",
+          "kind": "threshold",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S110",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S111",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [],
+          "missed": true
+        },
+        {
+          "id": "S112",
+          "kind": "obligation",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": true,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "missed": true
+        },
+        {
+          "id": "S113",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S114",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S115",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S116",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S117",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S118",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S119",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        },
+        {
+          "id": "S120",
+          "kind": "control-only",
+          "found": false,
+          "falseControl": false,
+          "controlQueue": false,
+          "mutationQueue": false,
+          "unexpected": [],
+          "missed": false
+        }
+      ]
+    }
+  }
+}

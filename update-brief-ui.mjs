@@ -6,7 +6,7 @@ export function updateBriefPanel(finding,{getReview,getBrief,saveBrief,getContex
  const root=el('section',undefined,'policy-check-panel'),open=el('button','Prepare guidance update brief','secondary');
  const editor=el('div'),status=el('p','','hint');status.setAttribute('role','status');open.type='button';
  root.append(open,status,editor);
- let editing=false,editingSignature='',editorClosed=false;
+ let editing=false,editingSignature='',editorClosed=false,dirty=false;
  const signature=()=>JSON.stringify([finding,getReview()]);
  function refresh(){
   const context=getContext();
@@ -32,11 +32,11 @@ export function updateBriefPanel(finding,{getReview,getBrief,saveBrief,getContex
    if(!draft){
     draft=buildUpdateBrief(finding,getReview(),{notices});
     if(saved&&restoreUpdateBrief(saved,saved.findingSnapshot,saved.reviewSnapshot,notices))
-     for(const key of ['title','replacement','questions','ownerRole','acceptanceCheck'])draft[key]=saved[key];
+     for(const key of ['title','replacement','questions','ownerRole','acceptanceCheck','changeNote','userImpact'])draft[key]=saved[key];
    }
   }
   catch(e){status.textContent=e.message;return;}
-  editing=true;editorClosed=false;editingSignature=signature();editor.replaceChildren();
+  editing=true;dirty=false;editorClosed=false;editingSignature=signature();editor.replaceChildren();
   const sourceText=c=>[c.scopeQuote,c.contextQuote,c.sourceColumn,c.quote,...(c.scopeEvidence||[])].filter(Boolean).join(' | ');
   editor.append(el('p','Previous source: '+draft.previous.map(sourceText).join(' | '),'hint'),
    el('p','Proposed source: '+sourceText(draft.proposed),'hint'),el('p','Review reason: '+draft.reviewNote,'hint'));
@@ -46,9 +46,14 @@ export function updateBriefPanel(finding,{getReview,getBrief,saveBrief,getContex
   owner.maxLength=160;owner.value=draft.ownerRole||'';owner.placeholder='Unassigned';ownerLabel.append(owner);
   const checkLabel=el('label','Acceptance check for the editor','review'),check=el('textarea');
   check.rows=2;check.maxLength=500;check.value=draft.acceptanceCheck||'';check.placeholder='How will the editor verify the update?';checkLabel.append(check);
+  const noteLabel=el('label','Draft change note','review'),note=el('textarea');
+  note.rows=2;note.maxLength=500;note.value=draft.changeNote||'';note.placeholder='What changed in the guidance?';noteLabel.append(note);
+  const impactLabel=el('label','What this means for users','review'),impact=el('textarea');
+  impact.rows=2;impact.maxLength=500;impact.value=draft.userImpact||'';impact.placeholder='Who needs to do something differently? Leave blank if unknown.';impactLabel.append(impact);
   const qLabel=el('label','Open questions for the editor, one per line','review'),questions=el('textarea');
   questions.rows=3;questions.maxLength=1000;questions.value=draft.questions.join('\n');qLabel.append(questions);
   const save=el('button','Save draft brief','secondary'),cancel=el('button','Close brief editor','secondary'),remove=el('button','Remove saved brief','secondary');
+  for(const input of [title,text,owner,check,note,impact,questions])input.addEventListener('input',()=>{dirty=true;});
   save.type=cancel.type=remove.type='button';remove.hidden=!getBrief();
   save.addEventListener('click',()=>{
    try{
@@ -56,14 +61,14 @@ export function updateBriefPanel(finding,{getReview,getBrief,saveBrief,getContex
     if(editingSignature!==signature())throw Error('The review changed. Reopen the brief before saving.');
     if(!text.value.trim())throw Error('Enter replacement guidance after checking the source.');
     const value=buildUpdateBrief(finding,getReview(),{notices,title:title.value,replacement:text.value,
-     ownerRole:owner.value.trim(),acceptanceCheck:check.value.trim(),
+     ownerRole:owner.value.trim(),acceptanceCheck:check.value.trim(),changeNote:note.value.trim(),userImpact:impact.value.trim(),
      questions:questions.value.split('\n').map(s=>s.trim()).filter(Boolean)});
     saveBrief(value);editing=false;editor.replaceChildren();refresh();
    }catch(e){status.textContent=e.message;}
   });
   cancel.addEventListener('click',()=>{editing=false;editor.replaceChildren();refresh();});
   remove.addEventListener('click',()=>{saveBrief(null);editing=false;editor.replaceChildren();refresh();});
-  editor.append(titleLabel,textLabel,ownerLabel,checkLabel,qLabel,save,cancel,remove);
+  editor.append(titleLabel,textLabel,noteLabel,impactLabel,ownerLabel,checkLabel,qLabel,save,cancel,remove);
  });
- refresh();return {element:root,refresh};
+ refresh();return {element:root,refresh,hasUnsaved:()=>editing&&dirty};
 }

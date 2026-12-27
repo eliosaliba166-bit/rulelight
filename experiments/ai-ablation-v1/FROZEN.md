@@ -1,0 +1,7 @@
+# Frozen local-model plan before inference
+UTC 2026-12-26T21:22:49.0753660Z
+
+PLAN.md 2af29d71474162778d11a72be4c66f7b9f080357df7ef799f4a8b4544ac6117d
+run.mjs 5644ad5d0949770bb5bab8840cd5f61bf1d0b77ba66c8fd01dfe40922f52ea0d
+verifier.mjs 1763c3f781774e7eff34f0284240e333959420b4134cf838d6fdbae36fb18951
+../real-sentence-mutation-v1/corpus.json 57eac220da50ca2ae0e05d36dbc619ec029b9bdd6f762ea5a0b28771e6b8d061

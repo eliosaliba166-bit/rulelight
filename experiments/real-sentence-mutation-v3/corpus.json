@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "L001",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6211",
+    "sourceLine": 56,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In determining the amount of any deficiency for purposes of this subchapter, adjustments to partnership-related items shall be made only as provided in subchapter C.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L002",
+    "url": "https://www.law.cornell.edu/uscode/text/5/610",
+    "sourceLine": 20,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such plan may be amended by the agency at any time by publishing the revision in the Federal Register.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L003",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1437",
+    "sourceLine": 74,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such advisory board shall meet not less than quarterly.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L004",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1471",
+    "sourceLine": 147,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary shall notify a borrower in writing when loan payments are delinquent.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L005",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1360",
+    "sourceLine": 31,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The information shall be provided in an electronic form agreed upon by the Commissioner and the Attorney General.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L006",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6053",
+    "sourceLine": 23,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "When required by such regulations, a duplicate of any such statement shall be filed with the Secretary.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L007",
+    "url": "https://www.law.cornell.edu/uscode/text/5/593",
+    "sourceLine": 43,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Chairman shall select the members in a manner which will provide broad representation of the views of private citizens and utilize diverse experience.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L008",
+    "url": "https://www.law.cornell.edu/uscode/text/5/573",
+    "sourceLine": 87,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The President shall designate an agency or designate or establish an interagency committee to facilitate and encourage agency use of dispute resolution under this subchapter.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L009",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6235",
+    "sourceLine": 47,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In the case of a false or fraudulent partnership return with intent to evade tax, the adjustment may be made at any time.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L010",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1188",
+    "sourceLine": 45,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "No employer may be denied certification under subparagraph (A) for more than three years for any violation described in such subparagraph.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L011",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1002",
+    "sourceLine": 135,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Any additional areas the Secretary may require.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L012",
+    "url": "https://www.law.cornell.edu/uscode/text/5/569",
+    "sourceLine": 83,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The President shall designate an agency or designate or establish an interagency committee to facilitate and encourage agency use of negotiated rulemaking.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L013",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1203",
+    "sourceLine": 29,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "During the period of validity, such permit may be used by the alien in making one or more applications for reentry into the United States.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L014",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1105",
+    "sourceLine": 30,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Upon receipt of such updated extracts, the receiving agency shall make corresponding updates to its database and destroy previously provided extracts.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L015",
+    "url": "https://www.law.cornell.edu/uscode/text/5/602",
+    "sourceLine": 93,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Each regulatory flexibility agenda shall be transmitted to the Chief Counsel for Advocacy of the Small Business Administration for comment, if any.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L016",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6032",
+    "sourceLine": 81,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The return shall be executed in the same manner as a return made by a corporation pursuant to the requirements of sections 6012 and 6062.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L017",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1103",
+    "sourceLine": 25,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "He shall have control, direction, and supervision of all employees and of all the files and records of the Service.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L018",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1184",
+    "sourceLine": 40,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such petition, shall be made and approved before the visa is granted.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L019",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1445",
+    "sourceLine": 24,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "An application for naturalization by an alien shall contain an averment of lawful admission for permanent residence.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L020",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1231",
+    "sourceLine": 46,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "During the removal period, the Attorney General shall detain the alien.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L021",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1766",
+    "sourceLine": 79,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary may establish separate guidelines for institutions that provide care to school children outside of school hours.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L022",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6231",
+    "sourceLine": 51,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary may, with the consent of the partnership, rescind any notice of a partnership adjustment mailed to such partnership.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L023",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1098",
+    "sourceLine": 116,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Advisory Committee’s administration and management shall be subject to the usual and customary Federal audit procedures.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L024",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6241",
+    "sourceLine": 43,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "No deduction shall be allowed under subtitle A for any payment required to be made by a partnership under this subchapter.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L025",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1537",
+    "sourceLine": 42,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "If no country is willing to receive such an alien, the Attorney General may, notwithstanding any other provision of law, retain the alien in custody.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L026",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1533",
+    "sourceLine": 52,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Attorney General may dismiss a removal action under this subchapter at any stage of the proceeding.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L027",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6020",
+    "sourceLine": 29,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Any return so made and subscribed by the Secretary shall be prima facie good and sufficient for all legal purposes.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L028",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1104",
+    "sourceLine": 27,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Directors of the Passport Office and the Visa Office shall be experienced in the administration of the nationality and immigration laws.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L029",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1155",
+    "sourceLine": 81,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such revocation shall be effective as of the date of approval of any such petition.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L030",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6108",
+    "sourceLine": 84,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "A reasonable fee may be prescribed for the cost of the work or services performed for such party or parties.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L031",
+    "url": "https://www.law.cornell.edu/uscode/text/5/584",
+    "sourceLine": 80,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "There are authorized to be appropriated such sums as may be necessary to carry out the purposes of this subchapter.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L032",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1282",
+    "sourceLine": 38,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Until such alien is so removed, any expenses of his detention shall be borne by such transportation company.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L033",
+    "url": "https://www.law.cornell.edu/uscode/text/5/580",
+    "sourceLine": 30,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The award in an arbitration proceeding shall become final 30 days after it is served on all parties.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L034",
+    "url": "https://www.law.cornell.edu/uscode/text/5/801",
+    "sourceLine": 79,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Federal agencies shall cooperate with the Comptroller General by providing information relevant to the Comptroller General’s report under subparagraph (A).",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L035",
+    "url": "https://www.law.cornell.edu/uscode/text/5/577",
+    "sourceLine": 21,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The parties to an arbitration proceeding shall be entitled to participate in the selection of the arbitrator.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L036",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1224",
+    "sourceLine": 82,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The determination by the Attorney General and remission or mitigation of the civil penalty shall be final.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L037",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1534",
+    "sourceLine": 25,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The removal hearing shall be open to the public.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L038",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1587",
+    "sourceLine": 94,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Subject to the above order of preference, the Secretary of Housing and Urban Development may establish subordinate preferences for any such dwelling structure.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L039",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1304",
+    "sourceLine": 27,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Any person authorized under regulations issued by the Attorney General to register aliens under this subchapter shall be authorized to administer oaths for such purpose.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L040",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1536",
+    "sourceLine": 46,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The judge may consider classified information submitted in camera and ex parte in making a determination whether to release an alien pending the removal hearing.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L041",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1187",
+    "sourceLine": 42,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The alien before the time of such admission completes such immigration form as the Secretary of Homeland Security shall establish.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L042",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6018",
+    "sourceLine": 37,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Upon notice from the Secretary such person shall in like manner make a return as to such part of the gross estate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L043",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6234",
+    "sourceLine": 45,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The date of any such determination shall be treated as being the date of the court’s order entering the decision.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L044",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1285",
+    "sourceLine": 82,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Any such fine may, in the discretion of the Attorney General, be mitigated or remitted.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L045",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1535",
+    "sourceLine": 49,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The classified information shall be transmitted under seal.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L046",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6021",
+    "sourceLine": 83,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such lists, being subscribed by the Secretary, shall be sufficient lists of such articles for all purposes.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L047",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6081",
+    "sourceLine": 19,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Except in the case of taxpayers who are abroad, no such extension shall be for more than 6 months.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L048",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1772",
+    "sourceLine": 104,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such adjustment shall be computed to the nearest one-fourth cent.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L049",
+    "url": "https://www.law.cornell.edu/uscode/text/5/563",
+    "sourceLine": 63,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The report and any recommendations of the convener shall be made available to the public upon request.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L050",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1524",
+    "sourceLine": 81,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "There are authorized to be appropriated for each of fiscal years 2000 through 2002 such sums as may be necessary to carry out this subchapter.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L051",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1476",
+    "sourceLine": 81,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Buildings and repairs constructed with funds advanced pursuant to this subchapter shall be supervised and inspected as required by the Secretary.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L052",
+    "url": "https://www.law.cornell.edu/uscode/text/5/603",
+    "sourceLine": 20,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such analysis shall describe the impact of the proposed rule on small entities.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L053",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1151",
+    "sourceLine": 92,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In no case shall the number computed under subparagraph (A) be less than 226,000.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L054",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6109",
+    "sourceLine": 33,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "For purposes of paragraphs (1), (2), and (3), the identifying number of an individual (or his estate) shall be such individual’s social security account number.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L055",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1454",
+    "sourceLine": 30,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "No such certification shall be made by any clerk of court except upon order of the court.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L056",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1229",
+    "sourceLine": 48,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The requirement that the alien must provide the Attorney General immediately with a written record of any change of the alien’s address or telephone number.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L057",
+    "url": "https://www.law.cornell.edu/uscode/text/5/553",
+    "sourceLine": 72,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Each agency shall give an interested person the right to petition for the issuance, amendment, or repeal of a rule.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L058",
+    "url": "https://www.law.cornell.edu/uscode/text/5/556",
+    "sourceLine": 35,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "A presiding or participating employee may at any time disqualify himself.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L059",
+    "url": "https://www.law.cornell.edu/uscode/text/5/504",
+    "sourceLine": 26,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The party shall also allege that the position of the agency was not substantially justified.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L060",
+    "url": "https://www.law.cornell.edu/uscode/text/5/595",
+    "sourceLine": 26,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The President may designate a member of the Council as Vice Chairman.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L061",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1594",
+    "sourceLine": 36,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Any determination by the Secretary of Defense under the foregoing proviso shall be set forth in writing, together with the reasons therefor.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L062",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1070",
+    "sourceLine": 101,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary shall, in accordance with subparts 1 through 9 of this part, carry out programs to achieve the purposes of this part.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L063",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1532",
+    "sourceLine": 41,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Chief Justice shall publicly designate one of the judges of the removal court to be the chief judge of the removal court.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L064",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1773",
+    "sourceLine": 74,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "These funds shall be used to assist States, to the extent feasible, in improving the nutritional quality of the breakfasts.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L065",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1776",
+    "sourceLine": 111,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary may adjust any State’s allocation to reflect changes in the size of its program.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L066",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1363",
+    "sourceLine": 84,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Appropriations to the Treasury Department for interest on uninvested funds shall be available for payment of said interest.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L067",
+    "url": "https://www.law.cornell.edu/uscode/text/5/557",
+    "sourceLine": 44,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The record shall show the ruling on each finding, conclusion, or exception presented.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L068",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1446",
+    "sourceLine": 22,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Attorney General shall designate employees of the Service to conduct examinations upon applications for naturalization.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L069",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1085",
+    "sourceLine": 26,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary shall issue a decision on any such appeal within 45 days after its submission.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L070",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1095",
+    "sourceLine": 81,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary shall have no control over such transfer, except as specifically authorized, except for the collection and dissemination of information.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L071",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1372",
+    "sourceLine": 31,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The program shall commence not later than January 1, 1998.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L072",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1396",
+    "sourceLine": 91,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such comments may include such recommendations as MACPAC deems appropriate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L073",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1396",
+    "sourceLine": 104,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Each report shall include the information specified in clause (ii).",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L074",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1712",
+    "sourceLine": 86,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The national emergency declared by the President on May 27, 1941, by Proc.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "May",
+      "to": "Must"
+    }
+  },
+  {
+    "id": "L075",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1281",
+    "sourceLine": 94,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "No such fine shall be remitted or refunded.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L076",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1107",
+    "sourceLine": 79,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The first such report shall be submitted not later than April 1, 2006.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L077",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1018",
+    "sourceLine": 115,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In the exercise of its functions, the PBO shall be subject to the direction of the Secretary.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L078",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1758",
+    "sourceLine": 34,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary shall provide additional technical assistance to schools that are having difficulty maintaining compliance with the requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L079",
+    "url": "https://www.law.cornell.edu/uscode/text/5/552",
+    "sourceLine": 75,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "If technically feasible, the extent of the deletion shall be indicated at the place in the record where the deletion was made.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L080",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6057",
+    "sourceLine": 87,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such statement shall also include a notice to the participant of any benefits which are forfeitable if the participant dies before a certain date.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L081",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1059",
+    "sourceLine": 82,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary may award a grant to an eligible institution under this part for 5 years.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L082",
+    "url": "https://www.law.cornell.edu/uscode/text/5/554",
+    "sourceLine": 56,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In fixing the time and place for hearings, due regard shall be had for the convenience and necessity of the parties or their representatives.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L083",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1421",
+    "sourceLine": 28,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Each such eligible court shall have authority to administer such oath of allegiance to persons residing within the jurisdiction of the court.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L084",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1503",
+    "sourceLine": 25,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary of State shall prescribe rules and regulations for the issuance of certificates of identity as above provided.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L085",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6166",
+    "sourceLine": 65,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Determinations shall be made as of the time immediately before the decedent’s death.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L086",
+    "url": "https://www.law.cornell.edu/uscode/text/5/579",
+    "sourceLine": 51,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The hearing shall be conducted expeditiously and in an informal manner.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L087",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1202",
+    "sourceLine": 25,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "All immigrant visa applications shall be reviewed and adjudicated by a consular officer.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L088",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1439",
+    "sourceLine": 93,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "If the Secretary concurs with the objection of the unit of local government, he shall notify the applicant stating the reasons therefor in writing.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L089",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1769",
+    "sourceLine": 92,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Secretary may conduct pilot projects to test alternative counting and claiming procedures.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L090",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1189",
+    "sourceLine": 98,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "A determination made by the Secretary under this clause shall be published in the Federal Register.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L091",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6223",
+    "sourceLine": 20,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In any case in which such a designation is not in effect, the Secretary may select any person as the partnership representative.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L092",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6203",
+    "sourceLine": 19,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Upon request of the taxpayer, the Secretary shall furnish the taxpayer a copy of the record of the assessment.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L093",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6061",
+    "sourceLine": 24,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In general The Secretary shall develop procedures for the acceptance of signatures in digital or other electronic form.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L094",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1444",
+    "sourceLine": 82,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Three identical photographs of the applicant shall be signed by and furnished by each applicant for naturalization or citizenship.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L095",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1361",
+    "sourceLine": 20,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "If such burden of proof is not sustained, such person shall be presumed to be in the United States in violation of law.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L096",
+    "url": "https://www.law.cornell.edu/uscode/text/5/605",
+    "sourceLine": 86,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The agency shall provide such certification and statement to the Chief Counsel for Advocacy of the Small Business Administration.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L097",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6111",
+    "sourceLine": 32,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such return shall be filed not later than the date specified by the Secretary.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L098",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6161",
+    "sourceLine": 22,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Such extension may exceed 6 months in the case of a taxpayer who is abroad.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L099",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1522",
+    "sourceLine": 76,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In allocating resources, the Director shall avoid duplication of services and provide for maximum coordination between agencies providing related services.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "L100",
+    "url": "https://www.law.cornell.edu/uscode/text/5/575",
+    "sourceLine": 83,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Consent may be obtained either before or after an issue in controversy has arisen.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "L101",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1083",
+    "sourceLine": 19,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Each lender shall provide to each borrower a telephone number, and may provide an electronic address, through which additional loan information can be obtained.",
+    "mutation": null
+  },
+  {
+    "id": "L102",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1431",
+    "sourceLine": 26,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The child is under the age of eighteen years.",
+    "mutation": null
+  },
+  {
+    "id": "L103",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6014",
+    "sourceLine": 84,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "In such case the tax shall be computed by the Secretary who shall mail to the taxpayer a notice stating the amount determined as payable.",
+    "mutation": null
+  },
+  {
+    "id": "L104",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6038",
+    "sourceLine": 63,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Period for which information is to be furnished, etc.",
+    "mutation": null
+  },
+  {
+    "id": "L105",
+    "url": "https://www.law.cornell.edu/uscode/text/5/570",
+    "sourceLine": 80,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Any agency action relating to establishing, assisting, or terminating a negotiated rulemaking committee under this subchapter shall not be subject to judicial review.",
+    "mutation": null
+  },
+  {
+    "id": "L106",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1472",
+    "sourceLine": 28,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The aggregate period for which any loan may be extended under this subparagraph may not exceed 5 years.",
+    "mutation": null
+  },
+  {
+    "id": "L107",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1067",
+    "sourceLine": 85,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "More and better prepared scientists, engineers, and technical experts are needed to improve and expand such capacity.",
+    "mutation": null
+  },
+  {
+    "id": "L108",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1378",
+    "sourceLine": 83,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The number of detainees who are criminal aliens and the number of detainees who are noncriminal aliens who are not seeking asylum.",
+    "mutation": null
+  },
+  {
+    "id": "L109",
+    "url": "https://www.law.cornell.edu/uscode/text/5/572",
+    "sourceLine": 48,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Alternative means of dispute resolution authorized under this subchapter are voluntary procedures which supplement rather than limit other available agency dispute resolution techniques.",
+    "mutation": null
+  },
+  {
+    "id": "L110",
+    "url": "https://www.law.cornell.edu/uscode/text/20/1062",
+    "sourceLine": 95,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Academic instruction in disciplines in which Black Americans are underrepresented.",
+    "mutation": null
+  },
+  {
+    "id": "L111",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1581",
+    "sourceLine": 115,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Any such conditions shall not affect the waiver of removal requirements hereunder, and the United States shall assume no responsibility for compliance therewith.",
+    "mutation": null
+  },
+  {
+    "id": "L112",
+    "url": "https://www.law.cornell.edu/uscode/text/5/912",
+    "sourceLine": 80,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The motion is highly privileged and is not debatable.",
+    "mutation": null
+  },
+  {
+    "id": "L113",
+    "url": "https://www.law.cornell.edu/uscode/text/5/912",
+    "sourceLine": 83,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "A motion further to limit debate is in order and not debatable.",
+    "mutation": null
+  },
+  {
+    "id": "L114",
+    "url": "https://www.law.cornell.edu/uscode/text/5/500",
+    "sourceLine": 55,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "When a participant is represented by more than one such qualified representative, service on any one of the representatives is sufficient.",
+    "mutation": null
+  },
+  {
+    "id": "L115",
+    "url": "https://www.law.cornell.edu/uscode/text/5/595",
+    "sourceLine": 58,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The Chairman is the chief executive of the Conference.",
+    "mutation": null
+  },
+  {
+    "id": "L116",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1288",
+    "sourceLine": 101,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "If such a request is made, the employer shall be issued notice of such request and shall respond within 14 days to the notice.",
+    "mutation": null
+  },
+  {
+    "id": "L117",
+    "url": "https://www.law.cornell.edu/uscode/text/8/1443",
+    "sourceLine": 26,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "All certificates of naturalization and of citizenship shall be printed on safety paper and shall be consecutively numbered in separate series.",
+    "mutation": null
+  },
+  {
+    "id": "L118",
+    "url": "https://www.law.cornell.edu/uscode/text/5/909",
+    "sourceLine": 78,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The blank spaces therein are to be filled appropriately.",
+    "mutation": null
+  },
+  {
+    "id": "L119",
+    "url": "https://www.law.cornell.edu/uscode/text/5/909",
+    "sourceLine": 79,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "The term does not include a resolution which specifies more than one reorganization plan.",
+    "mutation": null
+  },
+  {
+    "id": "L120",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6105",
+    "sourceLine": 20,
+    "license": "US federal statutory text, 17 USC 105; Cornell LII presentation, annotations excluded",
+    "quote": "Tax convention information shall not be disclosed.",
+    "mutation": null
+  }
+]

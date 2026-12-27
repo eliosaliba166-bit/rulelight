@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "G001",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 84,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Choosing responses from a library of canned answers is less labor intensive for the agent, but customers may be less satisfied with the impersonal experience.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G002",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-build-an-analytics-strategy.md",
+    "sourceBlobSha": "c6e729bebc7db5d1527e219237d3a71839956848",
+    "sourceLine": 50,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "You must know your website mission, goals and KPIs, and know how to find the data to assess the performance of your KPIs in both DAP or an independently managed account.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G003",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-compatible-terms-of-service-agreements.md",
+    "sourceBlobSha": "df1b03a58c9c5ec2d34f0aa009ffeb1e1d14e4da",
+    "sourceLine": 19,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "While the items included below may still be active, Digital.gov is not able to add new agreements to the list.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G004",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 85,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Videos posted directly to Facebook should be closed captioned.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G005",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 219,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Business Continuity addresses more comprehensive planning that focuses on long-term or chronic challenges, like illness, departure of key team members, etc.",
+    "mutation": null
+  },
+  {
+    "id": "G006",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 37,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "For example, reducing hours of operation on the phone may cause customers to seek answers via a more expensive service such as email.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G007",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 80,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The conversation this template generates should focus on process, not people.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G008",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-achieving-efficiency-transparency-and-innovation-through-reusable-and-open-source-software.md",
+    "sourceBlobSha": "b1f151c8e15fb44b68f3611c8e31234739cc9764",
+    "sourceLine": 94,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "When commissioning new custom-developed software, agencies must consider the value of publishing custom code as OSS and negotiate data rights reflective of its value-consideration.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G009",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 241,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Provide site diversity if your contact center is mission critical and/or if your contact volume or coverage areas warrant multi-site deployment.",
+    "mutation": null
+  },
+  {
+    "id": "G010",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 115,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The enhancement or adjunct approach may offer the most functionalities and flexibility for customization.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G011",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 78,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The Data.gov team is available to assist agencies in generating the Public Data Listing data.json file and provide tools that may help agencies prepare their data listings.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G012",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 139,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Agency performance planning and reporting documents available on the agency website should be consistent with Administration policies and not include predecisional information.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G013",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 134,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The facilitator should ask participants to share and explain their scores.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G014",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 61,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Also, insufficient staffing may lead to multiple callbacks, adding to the telecommunications costs.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G015",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 353,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Agencies should continue to follow the policy identified in OMB Memorandum 99-18 regarding the posting of privacy policies on their websites.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G016",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 131,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "It may take many sessions to achieve the initial target variance and many more to get the quality monitoring team fully calibrated.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G017",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 255,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "To have your government’s open data federated onto Data.gov, you must: 1.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G018",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 134,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Quality monitors should provide feedback to the agents during their review/evaluation sessions on how the criteria are being applied so they can learn from the process.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G019",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 131,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "In the beginning, scores may vary greatly, but you can gradually lower the target variance in follow-up sessions until the gap is reduced to an acceptable level.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G020",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 173,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Thus, if not the homepage, EEOC must dictate another uniform location.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G021",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 138,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Instagram does not allow users to add closed captions to videos, so users should provide a detailed caption that describes what is happening in the video and includes a transcript of what is being said in the video.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G022",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 117,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The network-based approach may require lower upfront capital investment and less in-house expertise to implement and manage than the enhancement or adjunct approach.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G023",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-present-like-a-pro.md",
+    "sourceBlobSha": "4203b9aa270f8497d6d4b55edb03c346e9cca0e1",
+    "sourceLine": 54,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "You may have to become the wizard behind the curtain to create the illusion that students are engaged and participating to prompt students to participate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G024",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/plain-language-web-writing-tips.md",
+    "sourceBlobSha": "7851abca6a2821092ea9c4727ff8f5516266ef8e",
+    "sourceLine": 28,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Write as if you were talking to a colleague or friend.",
+    "mutation": null
+  },
+  {
+    "id": "G025",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-build-an-analytics-strategy.md",
+    "sourceBlobSha": "c6e729bebc7db5d1527e219237d3a71839956848",
+    "sourceLine": 42,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "There should be a logical connection between each of these items to keep you focused on your mission.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G026",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 131,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Before the first calibration session, the team should set an initial target variance for the score.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G027",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 182,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Call transfers from the hosted IVR to ACD may be more difficult and cost more to implement than on-premise IVR.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G028",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 217,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "These disruptions may be caused by natural disasters; power, equipment, or transportation systems failures; or by other unexpected events.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G029",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 187,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Agencies must clearly identify external links from their websites.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G030",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 144,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The blog’s design should have enough color contrast between the background and the font for ease of reading.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G031",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 260,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "All federal public websites must comply with existing laws and directives that address the need to protect the privacy of the American people when they interact with their government.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G032",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 220,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Both individuals in the conversation must have a TTY at each end of the telephone line in order to communicate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G033",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 160,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Professional voice talent for recorded messages may need to be arranged separately.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G034",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 81,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "There should be one single harvest source per agency.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G035",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 149,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "All federal public websites must comply with the existing No Fear Act Notification and Federal Employee Anti-Discrimination and Retaliation of 2002 (No Fear Act) Public Law No. 107-174).",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G036",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 299,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Geospatial data developers should manage their metadata as ISO.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G037",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 175,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Time required for initial implementation is generally shorter than for that of on-premise IVRs.",
+    "mutation": null
+  },
+  {
+    "id": "G038",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-achieving-efficiency-transparency-and-innovation-through-reusable-and-open-source-software.md",
+    "sourceBlobSha": "b1f151c8e15fb44b68f3611c8e31234739cc9764",
+    "sourceLine": 94,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Agencies must also obtain sufficient rights to fulfill this policy’s objectives related to Government-wide code reuse and the open source pilot program.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G039",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 147,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "If you must include navigation or other links on the left side of your blog, insert a skip link so the information that is repeated on every page can be bypassed.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G040",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 223,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Regardless of the size of your center, you should have a disaster recovery and business continuity plan in place in case an emergency or unscheduled event causes a disruption to your operation.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G041",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 135,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "At the end of the session, the facilitator should review the notes, highlighting any changes or group decisions, and distribute to everyone who participated.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G042",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 244,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Designate a team responsible for execution of the disaster recovery and business continuity plan.",
+    "mutation": null
+  },
+  {
+    "id": "G043",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 73,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Project reflection prompts should be a series of questions that allow team members to thoughtfully look back on their former project’s engagements and goals.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G044",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-strengthening-the-federal-government-commitment-to-digital-accessibility.md",
+    "sourceBlobSha": "50a8c3386f553c61958a2e684f4ad553a4995244",
+    "sourceLine": 56,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Together, these laws, regulations, and policies describe how to develop, procure, maintain, and use information and communication technology that are accessible to users with disabilities.",
+    "mutation": null
+  },
+  {
+    "id": "G045",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 240,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Provide back-up and automatic failover for critical systems.",
+    "mutation": null
+  },
+  {
+    "id": "G046",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 47,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Develop a strategy to reroute misdirected contacts.",
+    "mutation": null
+  },
+  {
+    "id": "G047",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-start-and-sustain-a-federal-podcast.md",
+    "sourceBlobSha": "6cc3994649a7ff9469e10c8864d4bb0f5785b423",
+    "sourceLine": 59,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Some people use their phones or a common conference platform to do the recording and the editing.",
+    "mutation": null
+  },
+  {
+    "id": "G048",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 287,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "For very large contact center installations, a circuit known as T-3 may be used.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G049",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-the-registration-and-use-of-gov-domains-in-the-federal-government.md",
+    "sourceBlobSha": "d946982e0de34861bf88caa8a4553ceb5bdb643e",
+    "sourceLine": 35,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "This memo provides guidance on the acceptable use and registration of internet domain names.",
+    "mutation": null
+  },
+  {
+    "id": "G050",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 118,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "People who are hard of hearing may have difficulty with the soundtrack of videos that contain music or other effects, or which have not been produced to high audio quality.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G051",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 176,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "If hosted by a telecommunications service provider, call transfers to pre-defined locations outside the system can be done via a take-back-and-transfer feature, thereby eliminating the need to tie up incoming and outgoing trunks.",
+    "mutation": null
+  },
+  {
+    "id": "G052",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 81,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "If a federal agency aggregates data from non-federal sources, they must ensure the agency’s data.json includes data produced by the agency only.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G053",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 112,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "It may take hours of discussion and practice before your team can begin to score a transaction in a uniform way.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G054",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/guidelines-for-improving-digital-services.md",
+    "sourceBlobSha": "781aef95df85bc7abe35e4b57130cc60b32fa2b6",
+    "sourceLine": 12,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "These recommendations apply to all digital services, including Web, mobile, apps, APIs, and online forms.",
+    "mutation": null
+  },
+  {
+    "id": "G055",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-build-an-analytics-strategy.md",
+    "sourceBlobSha": "c6e729bebc7db5d1527e219237d3a71839956848",
+    "sourceLine": 70,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "You should keep this dialogue going to identify future improvements in your analytics strategy.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G056",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 170,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Facilitators should highlight how they plan to synthesize key takeaways from the discussion and how this information will be shared.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G057",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-prevent-security-certificates-from-expiring-during-shutdown.md",
+    "sourceBlobSha": "b3909c969b190d6f549fdee6a223d7f18fc2169c",
+    "sourceLine": 64,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Yes, you should talk to your IT department about moving in the direction of auto-renewing certificates.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G058",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 177,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Team participants should take time to revisit the lessons learned from this exercise before embarking on a new project.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G059",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 224,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "This requirement may be waived if an agency can demonstrate that the provision of such a service would impose an undue burden on the agency.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G060",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 299,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Using an XSLT and other tools the ISO metadata can be served in multiple formats including HTML and the Project Open Data JSON.",
+    "mutation": null
+  },
+  {
+    "id": "G061",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 120,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Descriptive language needs to be used in video captioning to denote audio and visual elements to users who may have visual or hearing disabilities.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G062",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 131,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "When your team is just beginning the calibration process, set a goal such as overall call scores should be within five points (or 10 percent) of each other.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G063",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 315,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "This has been suggested in the past, but it was decided that simply providing geospatial extent would not serve as an accurate indicator for whether something should be included as part of geoplatform.gov.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G064",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-transforming-federal-customer-experience-and-service-delivery.md",
+    "sourceBlobSha": "3510ee781e4e9b6abd583586ede470139b0abdae",
+    "sourceLine": 88,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "For example, they must implement at least one customer feedback survey for each of their current designated services to understand the perception of customers and their interaction with federal services.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G065",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 93,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Your agency may be paying extra and illegal charges for calls from pay phones.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G066",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 43,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Mid-project check-ins may also be appropriate given the length, complexity, or size of a project.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G067",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 119,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "However, implementation options may be limited to only those applications supported by the third party service provider.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G068",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 15,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "If you would like to add data to Data.gov and you are not the POC for your agency, please contact your POC.",
+    "mutation": null
+  },
+  {
+    "id": "G069",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 160,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "An organization must also have in-house technical expertise to procure, implement, and maintain an on-premise IVR.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G070",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 119,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "In addition, a full transcript (of captions and audio description) is useful for people who have both hearing and visual impairments including those who are deaf-blind.",
+    "mutation": null
+  },
+  {
+    "id": "G071",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 111,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Federal agencies that manage geospatial data should make their geospatial metadata holdings available to Data.gov using a consolidated geospatial harvest source, preferably one single CSW endpoint for the entire agency.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G072",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 137,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Instagram does not allow images to have alternative text, so users should provide a detailed caption describing the image they are posting.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G073",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 181,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Tight integration between the hosted IVRs and ACD and CRM systems is more difficult to achieve and may require costly third-party integration support.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G074",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 149,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Organizations should review the relevant law to ensure that their public websites meet the full range of requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G075",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-transforming-federal-customer-experience-and-service-delivery.md",
+    "sourceBlobSha": "3510ee781e4e9b6abd583586ede470139b0abdae",
+    "sourceLine": 42,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Specifically, the executive order says the federal government must design and deliver services in a manner that people of all abilities can navigate.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G076",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 82,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Selecting and defining measurable attributes that support each of the criteria.",
+    "mutation": null
+  },
+  {
+    "id": "G077",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 176,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Facilitators should share the key takeaways with the project team (and more broadly, if appropriate) to take these learnings into future projects.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G078",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 144,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The performance criteria should be defined by measurable tasks, so keep the discussion focused on what can be taught, not thought.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G079",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-build-an-analytics-strategy.md",
+    "sourceBlobSha": "c6e729bebc7db5d1527e219237d3a71839956848",
+    "sourceLine": 57,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "You should document and understand what you are tracking and where you might need to improve tracking as your start to configure a tag manager.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G080",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 152,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Tumblr is image-heavy, so as with all Web content, alternative text should be used.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G081",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 332,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Your representatives should interact with customers as if they are having a phone conversation.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G082",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-achieving-efficiency-transparency-and-innovation-through-reusable-and-open-source-software.md",
+    "sourceBlobSha": "b1f151c8e15fb44b68f3611c8e31234739cc9764",
+    "sourceLine": 85,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Agencies should remember in surveying the marketplace that many commercial solutions can be extended through custom code to meet your requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G083",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 171,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Adding another hyperlink, thereby producing crowding, may in fact be counter-productive.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G084",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 307,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Individual upstream harvest sources should be managed within each agency.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G085",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 135,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Depending on your local government open data platform, you may already have a harvest source that is Data.gov-ready, or it could take a little more work.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G086",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 120,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "All CFO-Act agencies must provide an Enterprise Data Inventory in accordance with the Project Open Data metadata schema (see _Federal Data with Project Open Data above_).",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G087",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-strengthening-the-federal-government-commitment-to-digital-accessibility.md",
+    "sourceBlobSha": "50a8c3386f553c61958a2e684f4ad553a4995244",
+    "sourceLine": 32,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Specifically, federal agencies must ensure that information and communication technology is accessible to employees and members of the public with disabilities by complying with the Section 508 standards issued by the U.S.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G088",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 157,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Your LinkedIn profile should have a clear image to accompany your name so users can distinguish you from other potential contacts with a similar name or brand.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G089",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-strengthening-the-federal-government-commitment-to-digital-accessibility.md",
+    "sourceBlobSha": "50a8c3386f553c61958a2e684f4ad553a4995244",
+    "sourceLine": 40,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Continuing implementation of accessibility standards in accordance with Section 508 of the Rehabilitation Act of 1973, as amended.",
+    "mutation": null
+  },
+  {
+    "id": "G090",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 99,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "While the selection of appropriate standards is dependent on the nature of your metadata collection and publication process, ISO metadata should be considered an option now.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G091",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 207,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "All federal public websites must comply with existing laws and directives that relate to the Freedom of Information Act (FOIA).",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G092",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 173,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "This leaves only the homepage as the one Web page all agencies possess in common, and therefore it is the homepage which shall house the link.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "shall",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G093",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-improving-access-to-services-for-people-with-limited-english-proficiency-lep.md",
+    "sourceBlobSha": "905a76b91901d405731349b14db34d5f2c0a2d2b",
+    "sourceLine": 43,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "For example, finding a job, receiving education, and accessing healthcare can all be extremely difficult for these individuals when resources and information are not provided in their language.",
+    "mutation": null
+  },
+  {
+    "id": "G094",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-present-like-a-pro.md",
+    "sourceBlobSha": "4203b9aa270f8497d6d4b55edb03c346e9cca0e1",
+    "sourceLine": 87,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Turn off or silence phones or other devices (timers, etc.).",
+    "mutation": null
+  },
+  {
+    "id": "G095",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 152,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "On-premise IVRs offer the most control and systems integration flexibility.",
+    "mutation": null
+  },
+  {
+    "id": "G096",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 114,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "These individuals must be trained to participate in the calibration process, apply evaluation standards uniformly, and provide feedback to agents.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G097",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-build-an-analytics-strategy.md",
+    "sourceBlobSha": "c6e729bebc7db5d1527e219237d3a71839956848",
+    "sourceLine": 56,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "You must know your goals and the specific KPIs that help you understand how your goal performs, to make sense of your data.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G098",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-improving-the-management-of-federal-programs-and-projects.md",
+    "sourceBlobSha": "fe2b35b5174777332f8279bcbd68e0b7bd829518",
+    "sourceLine": 38,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "This officer must implement agency program management policies and develop a strategy for enhancing the role of program managers within the agency.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G099",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 63,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Facilitators should schedule one-and-a-half to two hours for a productive reflection session.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G100",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 82,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Email allows more flexibility in staffing since inquiries don&#8217;t need to be answered in real time.",
+    "mutation": null
+  },
+  {
+    "id": "G101",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 86,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "If you need customers to include personally identifiable information (PII) in their email, you’ll need to secure the information to guard against unauthorized access and use of sensitive data.",
+    "mutation": null
+  },
+  {
+    "id": "G102",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 84,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The captions do not need to be very long, but they should describe what the scene is, and how elements of the image appear and provide context for the image.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G103",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-conduct-a-project-reflection.md",
+    "sourceBlobSha": "4cfb769faeade6bd96dec2480b83e8468ce4d425",
+    "sourceLine": 174,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Following the reflection process, facilitators should synthesize and summarize the key points from the discussion, aiming for three to five takeaways per prompt.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G104",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 352,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "That being the case, effective workforce management is a must for contact center managers to control payroll costs.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G105",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 37,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Phone operation costs may go down, but you’ll likely see an increase in support costs via other channels.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G106",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/requirements-for-improving-access-to-services-for-people-with-limited-english-proficiency-lep.md",
+    "sourceBlobSha": "905a76b91901d405731349b14db34d5f2c0a2d2b",
+    "sourceLine": 39,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Additionally, the memo asks agencies to share best practices for providing access to multilingual information with each other.",
+    "mutation": null
+  },
+  {
+    "id": "G107",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 27,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "To meet this challenge, contact center operators must drive down costs and invest the savings in new technology and services.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "G108",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 160,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "As with Vine videos, Instagram videos should have captions and a transcript.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G109",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 119,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "To increase accuracy of the YouTube automatic captions, videos should have very clear-spoken words and little background noise.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G110",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-get-your-open-data-on-data-gov.md",
+    "sourceBlobSha": "b103b954e35c2fd033094bc199cd6b39981f0598",
+    "sourceLine": 205,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The harvesting process should take few minutes to hours based on the number of datasets on the source.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G111",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/how-to-transition-a-team-off-of-a-project.md",
+    "sourceBlobSha": "b85ee8affc83ac77fd9c64e60a21b42f9b200945",
+    "sourceLine": 36,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Use this resource to serve as a hand-off document when a short-term project team is transitioning off of a project.",
+    "mutation": null
+  },
+  {
+    "id": "G112",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 37,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Without this strategic reassessment, cost control efforts may end up at odds with your organization’s customer service goals.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G113",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-technologies.md",
+    "sourceBlobSha": "2cd1931f399256ebd7fd62ef45cc09a411a05cf2",
+    "sourceLine": 81,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The inability for agents to probe the customers to clarify their questions before responding may lead to wrong or incomplete answers, which directly affects customer satisfaction.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G114",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/guidelines-for-digital-gov-event-presenters.md",
+    "sourceBlobSha": "87b573fb518cfe50c79de29992c1fb9b433d6164",
+    "sourceLine": 26,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "You may find these guidelines helpful when presenting at other meetings and events, too.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G115",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/required-web-content-and-links.md",
+    "sourceBlobSha": "c2f5f9b67695b1fb2af6ea424934a473b9225395",
+    "sourceLine": 214,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Organizations should review the FOIA and implementation guidance to ensure that their public websites meet the full range of requirements.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G116",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 100,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Also provide contact information should the individual require some kind of alternative method to access the content.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G117",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/content-management-systems-used-by-government-agencies.md",
+    "sourceBlobSha": "56e0ba0e10a05d1905195aa98e7cecec65c3bc9d",
+    "sourceLine": 28,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "You may also email an addition or correction to digitalgov@gsa.gov.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G118",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 144,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "The layout should be consistent across all pages of the blog so as not to confuse users.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "should",
+      "to": "must"
+    }
+  },
+  {
+    "id": "G119",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/federal-social-media-accessibility-toolkit-hackpad.md",
+    "sourceBlobSha": "afb6022dd14687bb2529f9e4ae256ee4b877f4dd",
+    "sourceLine": 36,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "So it’s easy to understand why inaccessible technology can be a major barrier to employment or on-the-job success.",
+    "mutation": null
+  },
+  {
+    "id": "G120",
+    "url": "https://github.com/GSA/digitalgov.gov/blob/main/content/resources/contact-center-operation-and-management.md",
+    "sourceBlobSha": "a892664aaa72d8383ff5fd45c563c97c1ef7a789",
+    "sourceLine": 124,
+    "license": "GSA digitalgov.gov project public domain / CC0; third-party material excluded",
+    "quote": "Senior management must understand the journey to calibration success requires total commitment to a never-ending process that can help you attain high-performance status.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  }
+]

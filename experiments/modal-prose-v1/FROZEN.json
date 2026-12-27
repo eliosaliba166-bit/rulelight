@@ -1,0 +1,10 @@
+{
+  "seed": 20261228,
+  "hashes": {
+    "PLAN.md": "7b066102926510fce0e7ed7422cf2b2845de4687d0f0eedd9fae089ecc9ba156",
+    "prepare.mjs": "24af93c30eedd5a08fe87b084dcbff0cad5b95c6afdd4bc59170114c16dbe5b3",
+    "evaluate.mjs": "292f36b835076ad996ac0e9594d9e118a7aae7510adfb675117a3762eb706a31",
+    "corpus.json": "1ca5a014a28f980cf5e909904805b808a572500a70e887a0bb36e6ceb1799b22",
+    "source": "50f407cf60fb2ba5dbe9512a86546c2816f1d69a6436292602480be486c653e5"
+  }
+}

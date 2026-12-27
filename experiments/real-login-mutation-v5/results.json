@@ -1,0 +1,2857 @@
+{
+  "scope": "Development-exposed synthetic changes to public Login.gov help sentences. General help prose often falls outside supported document and duration scope.",
+  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "hashes": {
+    "corpus.json": "8de2cb7e0141e5076d3616c62d96d48b032e5979b55ac56e965319443cdd04af",
+    "PLAN.md": "42441bcaa1cf9d6cdefbecb1cf0e6c5779ee886fdc2a5000b1f66c1bfdb4b018",
+    "evaluate.mjs": "4297d9cafa3532e61a9992c966478fc4813125e8fd0a3da804b307363c02dbc5"
+  },
+  "bootstrapSeed": 20261230,
+  "resamples": 2000,
+  "modes": {
+    "rules": {
+      "sentences": 120,
+      "mutations": 12,
+      "found": 0,
+      "misses": [
+        "I029",
+        "I036",
+        "I041",
+        "I048",
+        "I057",
+        "I060",
+        "I065",
+        "I076",
+        "I080",
+        "I098",
+        "I101",
+        "I110"
+      ],
+      "falseControls": [],
+      "unexpected": [
+        "I029",
+        "I036",
+        "I041",
+        "I048",
+        "I057",
+        "I060",
+        "I065",
+        "I080",
+        "I098",
+        "I101",
+        "I110"
+      ],
+      "extractedBoth": 0,
+      "queued": 12,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "id": "I001",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I002",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I003",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I004",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I005",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I006",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I007",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I008",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I009",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I010",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I011",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I012",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I013",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I014",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I015",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I016",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I017",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I018",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I019",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I020",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I021",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I022",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I023",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I024",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I025",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I026",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I027",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I028",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I029",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I030",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I031",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I032",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I033",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I034",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I035",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I036",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I037",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I038",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I039",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I040",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I041",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I042",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I043",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I044",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I045",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I046",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I047",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I048",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I049",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I050",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I051",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I052",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I053",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I054",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I055",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I056",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I057",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I058",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I059",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I060",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I061",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I062",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I063",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I064",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I065",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I066",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I067",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I068",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I069",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I070",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I071",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I072",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I073",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I074",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I075",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I076",
+          "kind": "duration",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I077",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I078",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I079",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I080",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I081",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I082",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I083",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I084",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I085",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I086",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I087",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I088",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I089",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I090",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I091",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I092",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I093",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I094",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I095",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I096",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I097",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I098",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I099",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I100",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I101",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I102",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I103",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I104",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I105",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I106",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I107",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I108",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I109",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I110",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I111",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I112",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I113",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I114",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I115",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I116",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I117",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I118",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I119",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I120",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        }
+      ]
+    },
+    "hybrid": {
+      "sentences": 120,
+      "mutations": 12,
+      "found": 0,
+      "misses": [
+        "I029",
+        "I036",
+        "I041",
+        "I048",
+        "I057",
+        "I060",
+        "I065",
+        "I076",
+        "I080",
+        "I098",
+        "I101",
+        "I110"
+      ],
+      "falseControls": [],
+      "unexpected": [
+        "I029",
+        "I036",
+        "I041",
+        "I048",
+        "I057",
+        "I060",
+        "I065",
+        "I080",
+        "I098",
+        "I101",
+        "I110"
+      ],
+      "extractedBoth": 0,
+      "queued": 12,
+      "recall": 0,
+      "recall95": [
+        0,
+        0
+      ],
+      "falseControlRate": 0,
+      "falseControl95": [
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "id": "I001",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I002",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I003",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I004",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I005",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I006",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I007",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I008",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I009",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I010",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I011",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I012",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I013",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I014",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I015",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I016",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I017",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I018",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I019",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I020",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I021",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I022",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I023",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I024",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I025",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I026",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I027",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I028",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I029",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I030",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I031",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I032",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I033",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I034",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I035",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I036",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I037",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I038",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I039",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I040",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I041",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I042",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I043",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I044",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I045",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I046",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I047",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I048",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I049",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I050",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I051",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I052",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I053",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I054",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I055",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I056",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I057",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I058",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I059",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I060",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I061",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I062",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I063",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I064",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I065",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I066",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I067",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I068",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I069",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I070",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I071",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I072",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I073",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I074",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I075",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I076",
+          "kind": "duration",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I077",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I078",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I079",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I080",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I081",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I082",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I083",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I084",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I085",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I086",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I087",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I088",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I089",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I090",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I091",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I092",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I093",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I094",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I095",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I096",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I097",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I098",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I099",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I100",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I101",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I102",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I103",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I104",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I105",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I106",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I107",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I108",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I109",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I110",
+          "kind": "obligation",
+          "found": false,
+          "missed": true,
+          "falseControl": false,
+          "unexpected": [
+            {
+              "type": "policy-review",
+              "field": "Modal wording"
+            }
+          ],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": true
+        },
+        {
+          "id": "I111",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I112",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I113",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I114",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I115",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I116",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I117",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I118",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I119",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        },
+        {
+          "id": "I120",
+          "kind": "control",
+          "found": false,
+          "missed": false,
+          "falseControl": false,
+          "unexpected": [],
+          "unexpectedWindows": 0,
+          "extractedBoth": false,
+          "queued": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Frozen verifier plan before inference
+
+PLAN.md 39b407ea85f6d68063fda1c748609d4e3232e9bc6482e2335a66a0872eda7dc9
+run.mjs c4384aee9916e7b0bf82f118a0552403264f2c88dfcab22bc1f00215d2e8ee50
+verifier.mjs 1d5678eb9eee7cf3192c11739db66636695e72d350f2b0bf06b3d153101bc8e8
+verifier.test.mjs df84d315fadd92685fbbd89fe54568c092172cbdde5562b7eeab248b360cd585
+../../calendar-date.mjs 949a614fa3e8632006a699f27a10b1c2d4376747ab698d9ee6ac40c40b34f2e3
+../real-sentence-mutation-v1/corpus.json 57eac220da50ca2ae0e05d36dbc619ec029b9bdd6f762ea5a0b28771e6b8d061

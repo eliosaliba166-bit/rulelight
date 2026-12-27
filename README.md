@@ -21,3 +21,14 @@ Third-party notices are in `vendor/`. Related work and licence checks are docume
 Selected evidence and runnable checks are described in
 [EVIDENCE-REPO.md](EVIDENCE-REPO.md). The exported verification report is a
 snapshot of the full development workspace.
+
+<!-- EVIDENCE:START -->
+| Evidence | Result |
+| --- | --- |
+| surfacing-dev-v1 | 49/49 substantive surfaced; 0/40 unchanged surfaced; 29/32 wording-only surfaced |
+| slots-dev-v1 | 8/15 structured; 15/15 structured or surfaced |
+| ai-verifier-v3 | 5/20 accepted fee-kind proposals correct; 15 wrong; no measured gain |
+| blind-real-v1 baseline, previous build | 0/49 structured; AI-labelled real GOV.UK sentences, development data from now on |
+| Held-out real GOV.UK set, independent reviewer | Result pending |
+| Editor outcomes | None collected; no user outcomes measured |
+<!-- EVIDENCE:END -->

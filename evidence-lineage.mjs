@@ -1,3 +1,4 @@
+import {reviewSignals} from './review-signals.mjs';
 // Content-addressed review evidence. Hashes detect changes to an exported
 // record and its source links. They do not authenticate the notice publisher.
 export function canonical(value){
@@ -30,7 +31,7 @@ export async function buildEvidenceLineage(record){
  }
  const notices={};
  for(const side of ['previous','proposed']){
-  const text=body.notices[side];notices[side]=await node('notice',{side,sha256:await sha(text),length:text.length});
+  const text=body.notices[side];notices[side]=await node('notice',{side,sha256:await sha(text),length:text.length,...(body.sourceCitations?.[side]?{reviewerSuppliedCitation:body.sourceCitations[side]}:{})});
   heads.push(notices[side]);
  }
  async function excerpt(side,quote){
@@ -76,6 +77,15 @@ export async function buildEvidenceLineage(record){
   const id=await node('source-review',{id:c.id,reason:c.reason},links);heads.push(id);
   if(body.coverageReviews?.[c.id])heads.push(await node('source-decision',body.coverageReviews[c.id],[id]));
  }
+ for(const item of body.changedStatements||[]){
+  const parents=[];
+  for(const [side,source] of [['previous',item.old],['proposed',item.next]])if(source){
+   if(!Number.isInteger(source.start)||!Number.isInteger(source.end)||body.notices[side].slice(source.start,source.end)!==source.quote){missing.add(side+': invalid changed statement range');continue;}
+   const id=await excerpt(side,source.quote);if(id)parents.push(id);
+  }
+  heads.push(await node('changed-statement',{id:item.id,kind:item.kind,features:item.features,priority:item.priority,
+   old:item.old,next:item.next},parents));
+ }
  for(const [id,c] of Object.entries(body.manualAnnotations||{})){
   const side=c.version==='old'?'previous':'proposed';
   heads.push(await node('human-annotation',{id,scope:c.scope,field:c.field,kind:c.kind,value:c.value},await evidence(side,c)));
@@ -89,7 +99,12 @@ export async function buildEvidenceLineage(record){
    await excerpt('previous',pair.old?.scopeQuote),await excerpt('proposed',pair.next?.scopeQuote),
    await excerpt('previous',pair.old?.contextQuote),await excerpt('proposed',pair.next?.contextQuote)].filter(Boolean);
   heads.push(await node('human-source-comparison',{relation:pair.relation,note:pair.note,
-   scopeConfirmed:pair.scopeConfirmed,oldId:pair.old?.id,nextId:pair.next?.id},parents));
+   scopeConfirmed:pair.scopeConfirmed,oldId:pair.old?.id,nextId:pair.next?.id,...(pair.draft?{draft:pair.draft}:{})},parents));
+ }
+ for(const signal of reviewSignals(body)){
+  const decision=body.signalReviews?.[signal.id];if(!decision)continue;
+  const parents=(await Promise.all(signal.quotes.map(([side,quote])=>excerpt(side,quote)))).filter(Boolean);
+  heads.push(await node('human-prompt-review',{kind:signal.kind,id:signal.id,...decision},parents));
  }
  if(body.deadlineComparisonReview){
   const d=body.deadlineComparisonReview,parents=[];

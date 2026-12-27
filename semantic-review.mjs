@@ -3,7 +3,7 @@ import {compareServices,compareSelectedClauses} from './semantic-engine.mjs';
 export const logicExample={
  title:'Document logic preview',
  old:'For housing renewal, applicants must provide a passport or a driving licence.',
- next:'For housing renewal, applicants must provide a passport and a driving licence.\nFor housing renewal, applicants must not provide a bank statement.'
+ next:'For housing renewal, applicants must provide a valid passport and a driving licence.\nFor housing renewal, applicants must not provide a bank statement.'
 };
 
 // Keep only source-grounded evidence and bounded symbolic outputs in the view.

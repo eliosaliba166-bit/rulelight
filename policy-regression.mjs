@@ -1,5 +1,5 @@
 import {sourceSegments} from './core.mjs';
-import {parsePolicyStatement,standaloneConstraint} from './policy-review.mjs';
+import {parsePolicyStatement,standaloneConstraint,scopedRequirementTiming,modalWording} from './policy-review.mjs';
 
 // A confirmed review can be turned into a narrowly scoped revision check.
 // The check compares wording in one dimension and never determines eligibility.
@@ -13,7 +13,7 @@ export function createPolicyCheck(finding,review){
 }
 const whitespace=s=>s.trim().replace(/\s+/g,' ');
 const dimensions=['Evidence options','Submission format','Evidence acceptance','Requirement condition',
- 'Document format','Numeric limit','Firm period'];
+ 'Document format','Numeric limit','Firm period','Requirement timing','Modal wording'];
 export function runPolicyCheck(check,notice){
  const t=check?.target;
  if(check?.formatVersion!==1||check.kind!=='rulelight-policy-check'||!t||
@@ -29,11 +29,19 @@ export function runPolicyCheck(check,notice){
  if(t.context ? contexts.length!==1||contexts[0].quote!==t.context : contexts.length>0)
   return inconclusive('The source context is missing or changed.');
  const clauses=segments.filter(s=>!contexts.includes(s));
+ if(t.dimension==='Modal wording'){
+  if(clauses.length!==1)return inconclusive('This check requires one complete sentence.');
+  const actual=modalWording({...clauses[0],version:'new'});
+  if(!actual||actual.subject!==t.subject)return inconclusive('The matching sentence wording is missing or changed.');
+  return {status:actual.value===t.value?'passed':'failed',scope:t.scope,dimension:t.dimension,
+   expected:t.display,observed:actual.display,quote:actual.quote,
+   reason:'This checks the modal word in the matching sentence only. Review scope and context separately.'};
+ }
  if(t.scope==='whole supplied notice'&&clauses.length!==1)
   return inconclusive('This check requires one standalone clause.');
  const parsed=clauses.map(s=>{
   const item={...s,version:'new'};
-  return t.scope==='whole supplied notice'?standaloneConstraint(item):parsePolicyStatement(item);
+  return t.scope==='whole supplied notice'?standaloneConstraint(item):parsePolicyStatement(item)||scopedRequirementTiming(item);
  });
  if(parsed.some(p=>!p))return inconclusive('At least one clause is outside the supported grammar. Review the full revision.');
  const matches=parsed.filter(p=>p.scope===t.scope&&p.dimension===t.dimension&&p.subject===t.subject);

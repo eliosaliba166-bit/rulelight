@@ -3,14 +3,20 @@
 const clean=s=>s.toLowerCase().trim().replace(/^(?:a|an|the)\s+/,'').replace(/\s+/g,' ');
 const noun=/\b(?:passport|licen[cs]e|certificate|statement|letter|form|card|photo(?:graph)?|copy|copies|record|declaration|permit|transcript|report|attachment|id|bill|lease|receipt|consent|document|evidence|proof|payslip|stub|agreement|order|voucher)\b/i;
 const forbidden=/\b(?:if|unless|when|except|only|either|both|not|no|must|may|should|provided|otherwise|without|instead|including|at least|at most|within|before|after|valid for|dated|issued|originals|copies of|one of)\b/i;
-// Exact document types only. Free-form descriptions can encode quantities,
-// channels, populations or synonyms that are not independent document facts.
+// Only explicit document types and bounded qualifiers are modeled. A qualified
+// document implies its base type. Copies, quantities and dates remain manual.
 const documentTypes=new Set(['passport','driving licence','birth certificate','death certificate',
  'marriage certificate','bank statement','utility bill','tax record','baptism record',
- 'residence permit','consent form','medical report','school letter','insurance card','signed declaration']);
+ 'residence permit','consent form','medical report','school letter','insurance card','signed declaration','photograph']);
+function baseOf(name){
+ const m=name.match(/^(valid|original|digital|printed) (.+)$/);
+ if(!m||!documentTypes.has(m[2]))return null;
+ if(['digital','printed'].includes(m[1])&&m[2]!=='photograph')return null;
+ return m[2];
+}
 const leaf=s=>{
- const name=clean(s).replace(/^driving license$/,'driving licence');
- if(!documentTypes.has(name)||!noun.test(name)||forbidden.test(name))return null;
+ const name=clean(s).replace(/\bdriving license$/,'driving licence').replace(/\bphoto$/,'photograph');
+ if(!documentTypes.has(name)&&!baseOf(name)||!noun.test(name)||forbidden.test(name))return null;
  return {type:'document',name,text:s};
 };
 function expression(raw){
@@ -167,15 +173,19 @@ function compareParsed(a,b){
  }
  const names=[...docs].sort(),conditions=[...new Set([...ca,...cb])].sort();
  if(conditions.length>1)return inconclusive('Multiple condition names may be related; their relationship is unknown.');
- // A qualified document and its unqualified name can describe the same
- // physical item. Avoid treating their presence as independent facts.
+ // Only a registered qualification has a known implication. Other overlapping
+ // names remain inconclusive instead of being treated as independent facts.
  for(const a of names)for(const b of names)if(a!==b&&(' '+b+' ').includes(' '+a+' '))
-  return inconclusive('Document names may overlap or qualify one another.');
+  if(baseOf(b)!==a)return inconclusive('Document names may overlap or qualify one another.');
  if(names.length+conditions.length>10)return inconclusive('Symbolic input exceeds the 10-fact limit.');
- let previousCount=0,proposedCount=0,both=0;
+ let previousCount=0,proposedCount=0,both=0,assignments=0;
  const witnesses={};
  for(let mask=0;mask<2**(names.length+conditions.length);mask++){
   const d=names.filter((_,i)=>mask&(1<<i)),c=conditions.filter((_,i)=>mask&(1<<(names.length+i)));
+  // A valid/original/format-qualified document cannot exist without its base
+  // type when both predicates occur in the instructions.
+  if(d.some(name=>baseOf(name)&&names.includes(baseOf(name))&&!d.includes(baseOf(name))))continue;
+  assignments++;
   const x=accepts(a.rules,new Set(d),new Set(c)),y=accepts(b.rules,new Set(d),new Set(c));
   previousCount+=Number(x);proposedCount+=Number(y);both+=Number(x&&y);
   if(x!==y){
@@ -187,8 +197,8 @@ function compareParsed(a,b){
  const relation=previousCount===both&&proposedCount===both?'same':
   proposedCount===both?'narrowed':previousCount===both?'broadened':both===0?'incompatible':'overlap';
  return {status:'compared',scope:[...scopesA][0],relation,witnesses,previous:a,proposed:b,
-  domain:{documents:names,conditions,assignments:2**(names.length+conditions.length)},
-  caveat:'Document labels and conditions are treated as distinct facts. They may overlap in practice. Other requirements and eligibility are unassessed.'};
+  domain:{documents:names,conditions,assignments},
+  caveat:'Supported qualifiers imply their base document type. Other labels and conditions are treated as distinct facts and may overlap in practice. Other requirements and eligibility are unassessed.'};
 }
 export function compareNotices(previous,proposed){
  return compareParsed(parseNotice(previous),parseNotice(proposed));
@@ -206,11 +216,25 @@ export function compareSelectedClauses(previous,proposed,scopeConfirmed=false){
 // A missing service is inconclusive because absence is not a removed rule.
 export function compareServices(previous,proposed){
  const a=parseNotice(previous),b=parseNotice(proposed);
- if(a.issues.length||b.issues.length)return {status:'inconclusive',previous:a,proposed:b,
-  reason:'One or more source statements are unsupported.'};
- const scopes=[...new Set([...a.rules,...b.rules].map(r=>r.scope))].sort();
+ // An unsupported statement can be isolated only when it names an explicit
+ // service. An unscoped exception or heading could qualify any service.
+ function issueScope(issue){
+  const q=issue.source?.quote?.replace(/\.$/,'');
+  if(!q)return null;
+  const m=q.match(/^For (.+?),/i)||q.match(/^To apply for (.+?),/i)||
+   q.match(/^Applicants for (.+?) (?:must|may|should|can)\b/i);
+  const scope=m&&clean(m[1]);
+  if(m&&/\b(?:all|both|other|any|each|except|unless|also|including|applies to)\b/i.test(q.slice(m[0].length)))return null;
+  return scope&&/^[a-z][a-z -]{2,85}$/i.test(scope)&&
+   !/\b(?:if|unless|except|only|when|under|over|and|or)\b/i.test(scope)?scope:null;
+ }
+ const issues=[...a.issues,...b.issues].map(issueScope);
+ if(issues.some(scope=>!scope))return {status:'inconclusive',previous:a,proposed:b,
+  reason:'An unsupported source statement has no reliable service scope.'};
+ const scopes=[...new Set([...a.rules,...b.rules].map(r=>r.scope).concat(issues))].sort();
  if(scopes.length>20)return {status:'inconclusive',reason:'Too many service scopes.'};
- return {status:'grouped',services:scopes.map(scope=>({scope,result:compareParsed(
+ return {status:'grouped',services:scopes.map(scope=>({scope,result:issues.includes(scope)?
+  {status:'inconclusive',reason:'An unsupported statement may qualify this service.'}:compareParsed(
   {rules:a.rules.filter(r=>r.scope===scope),issues:[]},
   {rules:b.rules.filter(r=>r.scope===scope),issues:[]})}))};
 }

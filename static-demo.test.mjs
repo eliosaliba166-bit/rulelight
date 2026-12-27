@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {pathToFileURL} from 'node:url';
 import {samples} from './core.mjs';
 import {analyzeStructured} from './analysis-engine.mjs';
 import {buildStatic} from './build-static.mjs';
@@ -40,6 +41,23 @@ test('static export includes all relative modules and matching file hashes',asyn
     const dep=path.posix.normalize(path.posix.join(path.posix.dirname(name),m[1]));
     assert.ok(Object.hasOwn(result.hashes,dep),name+' -> '+dep);
    }
+  }
+ }finally{await fs.rm(dir,{recursive:true,force:true});}
+});
+
+test('static analysis preserves symbol parsing and qualification gates',async()=>{
+ const dir=await fs.mkdtemp(path.join(os.tmpdir(),'rulelight-static-fees-'));
+ try{
+  await buildStatic(dir);
+  const {analyzeStructured:staticAnalyze}=await import(pathToFileURL(path.join(dir,'analysis-engine.mjs')).href);
+  for(const mode of ['rules','hybrid'])for(const [old,next,currencyContexts] of [
+   ['The price of an application for a parking permit is £30.','The price of an application for a parking permit is £35.',{}],
+   ['The price of an application for a parking permit is $30.','The price of an application for a parking permit is $35.',{}],
+   ['The price of an application for a parking permit is $30.','The price of an application for a parking permit is $35.',{old:'USD',new:'USD'}],
+   ['The permit fee is £30.','The permit fee is £35.\nStudents pay £20.',{}]
+  ]){
+   const input={old,next,mode,currencyContexts};
+   assert.deepEqual(staticAnalyze(input),analyzeStructured(input));
   }
  }finally{await fs.rm(dir,{recursive:true,force:true});}
 });

@@ -1,4 +1,6 @@
+import {applicationCostPredicate} from './application-cost-predicate.mjs';
 import {additionalFeeClaim} from './fee-phrasing.mjs';
+import {scopedFeeSentence} from './scoped-fee-sentence.mjs';
 import {documentListLines} from './document-list.mjs';
 export const samples = {
   publicGrant: {
@@ -454,9 +456,13 @@ export function extractRules(text, version,{currencyContext=''}={}) {
     if(choice){out.push({...choice,version});continue;}
     const prose=proseRequirements(quote,version);
     if(prose){out.push(...prose);continue;}
+    const actionCost=applicationCostPredicate(quote,version,currencyContext);
+    if(actionCost){out.push(actionCost);continue;}
+    const prefixedFee=scopedFeeSentence(quote,version,currencyContext);
+    if(prefixedFee){out.push(prefixedFee);continue;}
     const price=applicationPrice(quote,version);
     if(price){out.push(price);continue;}
-    const extra=additionalFeeClaim(quote,version); if(extra){out.push(extra);continue;}
+    const extra=additionalFeeClaim(quote,version,currencyContext); if(extra){out.push(extra);continue;}
      const scoped=scopedPrice(quote,version,currencyContext);
     if(scoped){out.push(scoped);continue;}
     const generic=genericFee(quote,version,currencyContext);
@@ -639,6 +645,7 @@ export function compare(oldClaims,newClaims) {
     let type;
     if(nv.size>1)type='conflict';
     else if(ov.size>1)type='baseline-conflict';
+    else if(old.length&&next.some(c=>c.statedPrevious!==undefined&&c.statedPrevious!==old[0].value))type='conflict';
     else if(old.length&&next.length&&val(old[0])!==val(next[0]))type='changed';
     else if(!old.length&&next.length)type='added';
     else if(old.length&&!next.length)type='not-found';
@@ -650,7 +657,8 @@ export function compare(oldClaims,newClaims) {
       effect='Listed document choices change from '+old[0].options.join(' or ')+' to '+next[0].options.join(' or ')+'. Check the source wording.';
     } else if(type==='changed' && old[0].kind==='amount' && next[0].kind==='amount'){
       const currency=old[0].field.split(' ').at(-1),nextCurrency=next[0].field.split(' ').at(-1);
-        if(old[0].currencyUnspecified||next[0].currencyUnspecified)effect='The stated '+all[0].field.replace(/ [A-Z]{3}$/,'')+' changes from '+old[0].value+' to '+next[0].value+'. The no-fee notice does not specify a currency. Verify the source scope.';
+        if(next[0].derivedFrom)effect='The proposed notice states a relative fee change. The calculated amount is '+next[0].value+' '+currency+' using the previous stated amount. Verify both sources.';
+        else if(old[0].currencyUnspecified||next[0].currencyUnspecified)effect='The stated '+all[0].field.replace(/ [A-Z]{3}$/,'')+' changes from '+old[0].value+' to '+next[0].value+'. The no-fee notice does not specify a currency. Verify the source scope.';
         else if(old[0].feeBasis!==next[0].feeBasis)effect='The fee basis changes from '+(old[0].feeBasis?'per '+old[0].feeBasis:'unspecified')+' to '+(next[0].feeBasis?'per '+next[0].feeBasis:'unspecified')+'. Verify the amounts and basis in both notices.';
         else if(currency!==nextCurrency)effect='Fee currency changes from '+currency+' to '+nextCurrency+'. Verify the amounts manually.';
       else {
@@ -661,7 +669,9 @@ export function compare(oldClaims,newClaims) {
       effect='The proposed notice no longer states this document is mandatory.';
     else if(type==='changed' && old[0].kind==='optional' && next[0].kind==='required')
       effect='The proposed notice adds a mandatory document requirement.';
-    else if(type==='conflict')effect='The proposed notice contains incompatible statements for the same extracted scope.';
+    else if(type==='conflict')effect=old.length&&next.some(c=>c.statedPrevious!==undefined&&c.statedPrevious!==old[0].value)?
+      'The proposed notice states a previous fee that differs from the previous notice. Check both sources.':
+      'The proposed notice contains incompatible statements for the same extracted scope.';
     else if(type==='baseline-conflict')effect='The previous notice contains incompatible statements for the same extracted scope.';
     else if(type==='not-found')effect='No matching claim was extracted from the proposed notice. Check manually.';
     else if(type==='added')effect='A claim was extracted only from the proposed notice. Check the previous source.';
@@ -677,6 +687,7 @@ export function reviewComparison(claims,coverage){
     const fields=[...new Set([...f.old,...f.next].flatMap(c=>c.options||[c.field]))]
       .map(s=>s.toLowerCase()).filter(s=>s.length>=3);
     const related=coverage.filter(c=>{
+        if(c.qualifiesPreviousQuote&&[...f.old,...f.next].some(claim=>claim.kind==='amount'&&claim.version===c.version&&claim.quote===c.qualifiesPreviousQuote))return true;
         if(c.scopeHint===f.scope)return true;
         const q=c.quote.toLowerCase();
         const anaphora=/^(?:the (?:previous|prior|above|same|original|existing|earlier) (?:requirement|rule|statement|condition)|(?:this|that|the) (?:requirement|rule|condition|exception))\b/i.test(q);

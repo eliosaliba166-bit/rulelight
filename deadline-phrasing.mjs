@@ -1,6 +1,6 @@
 // Additional explicit deadline-change forms. Dates and scope remain review evidence.
 import {readCalendarDate,resolveCalendarDate} from './calendar-date.mjs';
-const intro=/\b(?:(?:application|submission|filing|registration|grant|petition|renewal|final|current)\s+){0,3}deadline(?:\s+(?:for\s+[^.!?\n]{2,85}?|to submit))?\s+(?:(?:has been|was|is|be|will be)\s+)?(extended|changed|moved|revised)\s+from\s+/gi;
+const intro=/\b(?:(?:application|submission|filing|registration|grant|petition|renewal|final|current)\s+){0,3}deadline(?:\s+(?:for\s+[^.!?\n]{2,85}?|to submit))?\s+(?:(?:has been|was|is|be|will be)\s+)?(extended|changed|moved|moves|revised)\s+from\s+/gi;
 const time='(?:noon|midnight|\\d{1,2}(?::\\d{2})?\\s*[ap]\\.?m\\.?(?:\\s+(?:Eastern|Central|Mountain|Pacific)(?: Time)?)?)';
 const timeBeforeDate='(?:'+time+')(?:\\s*,\\s*|\\s+(?:on\\s+)?)';
 const leading=new RegExp('^(?:(?:today,?\\s+)|(?:'+timeBeforeDate+'))?','i');
@@ -44,6 +44,30 @@ function formerlyDeadlineTransitions(text){
  }
  return out;
 }
+// Replacement-first closing dates must name the service and both dates.
+function previouslyClosingTransitions(text){
+ const intro=/\b(?:the\s+)?(?:applications?|registration|filing|submissions?|(?:application|registration|filing) deadline)\s+now (?:closes?|ends?) on\s+/gi;
+ const out=[];
+ for(const m of text.matchAll(intro)){
+  const tail=text.slice(m.index+m[0].length),next=readCalendarDate(tail);if(!next)continue;
+  const mark=/^\s*\(\s*(?:previously|formerly|originally)\s+/i.exec(tail.slice(next.length));if(!mark)continue;
+  const offset=next.length+mark[0].length,old=readCalendarDate(tail.slice(offset));if(!old)continue;
+  const close=/^\s*\)/.exec(tail.slice(offset+old.length));if(!close)continue;
+  const oldYear=old.year||((next.year&&(old.month<next.month||old.month===next.month&&old.day<=next.day))?next.year:null);
+  const nextYear=next.year||((old.year&&(old.month<next.month||old.month===next.month&&old.day<=next.day))?old.year:null);
+  const a=resolveCalendarDate(old,oldYear),b=resolveCalendarDate(next,nextYear);
+  if(!a||!b||a.date===b.date)continue;
+  const start=m.index,end=start+m[0].length+offset+old.length+close[0].length;
+  if(uncertainDeadlineContext(text,start,end))continue;
+  const after=text.slice(end,end+140),clause=after.split(/[.!?\n]/,1)[0];
+  if(/\b(?:if|unless|or|subject to|not confirmed|false|incorrect)\b/i.test(clause))continue;
+  const stop=after.search(/[.!?](?:\s|$)|\n/);
+  out.push({start,end,quote:text.slice(start,end),context:text.slice(start,stop<0?end+after.length:end+stop+1),
+   subject:m[0].replace(/\s+now (?:closes?|ends?) on\s+$/i,''),from:a.date,to:b.date,
+   fromYearSource:a.yearSource,toYearSource:b.yearSource,calendarDays:b.dayNumber-a.dayNumber});
+ }
+ return out;
+}
 export function additionalDeadlineTransitions(text){
  if(typeof text!=='string'||text.length>16000)return [];
  const found=[];
@@ -70,8 +94,8 @@ export function additionalDeadlineTransitions(text){
    /\b(?:unless|subject to|if otherwise|is false|is incorrect)\b/i.test(after.slice(0,100).split('\n')[0]))continue;
   const stop=after.search(/[.!?](?:\s|$)|\n/),contextEnd=stop<0?end+Math.min(after.length,140):end+stop+1;
   found.push({start,end,quote:text.slice(start,end),context:text.slice(startContext,contextEnd),
-   subject:m[0].replace(/\s+(?:(?:has been|was|is|be|will be)\s+)?(?:extended|changed|moved|revised)\s+from\s+$/i,''),
+   subject:m[0].replace(/\s+(?:(?:has been|was|is|be|will be)\s+)?(?:extended|changed|moved|moves|revised)\s+from\s+$/i,''),
    from:a.date,to:b.date,fromYearSource:a.yearSource,toYearSource:b.yearSource,calendarDays:b.dayNumber-a.dayNumber});
  }
- return [...found,...formerlyDeadlineTransitions(text)].sort((a,b)=>a.start-b.start).slice(0,40);
+ return [...found,...formerlyDeadlineTransitions(text),...previouslyClosingTransitions(text)].sort((a,b)=>a.start-b.start).slice(0,40);
 }

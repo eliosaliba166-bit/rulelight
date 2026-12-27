@@ -146,6 +146,10 @@ export function buildUpdateBrief(finding, review, input = {}) {
   const questions = input.questions ?? ['What is the effective date, and who does this change apply to?'];
   const ownerRole = input.ownerRole === undefined ? '' : input.ownerRole;
   const acceptanceCheck = input.acceptanceCheck === undefined ? '' : input.acceptanceCheck;
+  const changeNote=input.changeNote===undefined?'':input.changeNote;
+  const userImpact=input.userImpact===undefined?'':input.userImpact;
+  if([changeNote,userImpact].some(v=>typeof v!=='string'||v.length>500))
+    throw Error('Change note and user impact must each be text of at most 500 characters.');
   if (!nonempty(title) || title.length > 160) throw Error('The title must contain 1 to 160 characters.');
   if ((!nonempty(replacement) && !(replacement === '' && fallback === '')) || replacement.length > 4000) {
     throw Error('Replacement text must contain 1 to 4,000 characters, or remain blank for an unresolved table.');
@@ -160,7 +164,8 @@ export function buildUpdateBrief(finding, review, input = {}) {
   return {
     kind: KIND, version: VERSION, findingId: finding.id, scope: finding.scope, field: finding.field,
     title, previous: copy(finding.old), proposed: copy(finding.next[0]), reviewNote: review.note,
-    replacement, questions: [...questions], ownerRole, acceptanceCheck, status: 'draft-only', publicationAuthorized: false,
+    replacement, questions: [...questions], ownerRole, acceptanceCheck,
+    ...(changeNote?{changeNote}:{}),...(userImpact?{userImpact}:{}), status: 'draft-only', publicationAuthorized: false,
     findingSnapshot: copy(finding), reviewSnapshot: copy(review)
   };
 }
@@ -176,7 +181,7 @@ export function restoreUpdateBrief(saved, finding, review, notices) {
         !nonempty(saved.title) || typeof saved.replacement !== 'string' || !Array.isArray(saved.questions)) return null;
     const rebuilt = buildUpdateBrief(finding, review, {
       title: saved.title, replacement: saved.replacement, questions: saved.questions,
-      ownerRole: saved.ownerRole, acceptanceCheck: saved.acceptanceCheck, notices
+      ownerRole: saved.ownerRole, acceptanceCheck: saved.acceptanceCheck, changeNote:saved.changeNote, userImpact:saved.userImpact, notices
     });
     return canonical(saved) === canonical(rebuilt) ? rebuilt : null;
   } catch {

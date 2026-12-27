@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "I001",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 18,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov is a shared service and trusted by government agencies.",
+    "mutation": null
+  },
+  {
+    "id": "I002",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/authentication-methods._en.md",
+    "sourceBlobSha": "c28e0b762719af7de44e3c13c96f39cd452002dd",
+    "sourceLine": 44,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We encourage you to add two authentication methods to your account.",
+    "mutation": null
+  },
+  {
+    "id": "I003",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/how-do-i-create-an-account._en.md",
+    "sourceBlobSha": "2bb03181bc5840ff02895f65f2767f8573d13c4c",
+    "sourceLine": 21,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Choose an email address that you’ll always be able to access.",
+    "mutation": null
+  },
+  {
+    "id": "I004",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/how-do-i-create-an-account._en.md",
+    "sourceBlobSha": "2bb03181bc5840ff02895f65f2767f8573d13c4c",
+    "sourceLine": 15,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Follow these steps to create your Login.gov account.",
+    "mutation": null
+  },
+  {
+    "id": "I005",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/report-suspicious-activity._en.md",
+    "sourceBlobSha": "09ac38ecd2858a41339c16e803d6e1d63d6fd94c",
+    "sourceLine": 14,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov cannot investigate claims of fraud involving other agencies or services.",
+    "mutation": null
+  },
+  {
+    "id": "I006",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 39,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Do not use web-based (VOIP) phone services or premium rate (toll) phone numbers.",
+    "mutation": null
+  },
+  {
+    "id": "I007",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/overview._en.md",
+    "sourceBlobSha": "a2b56c7801777d1183423ca63b607dfc13fde2b7",
+    "sourceLine": 22,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We’ll help you resolve account access issues.",
+    "mutation": null
+  },
+  {
+    "id": "I008",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 16,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Avoid reusing passwords across multiple accounts.",
+    "mutation": null
+  },
+  {
+    "id": "I009",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/how-to-sign-in._en.md",
+    "sourceBlobSha": "1eeb1cec30a6dfdd9b7cb0bca7828c144a91b3b5",
+    "sourceLine": 26,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You’ll need to verify your identity again if you reset your password without your personal key.",
+    "mutation": null
+  },
+  {
+    "id": "I010",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/forgot-your-password._en.md",
+    "sourceBlobSha": "f33bde61a3789df8d128742d9ad440469b040483",
+    "sourceLine": 74,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "To create a new account, use a different email address than you did when you created your first account.",
+    "mutation": null
+  },
+  {
+    "id": "I011",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 9,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Below are some of the most common techniques, as well as methods to protect yourself.",
+    "mutation": null
+  },
+  {
+    "id": "I012",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 34,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Hang up and call the official number listed on the Login.gov or agency website.",
+    "mutation": null
+  },
+  {
+    "id": "I013",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/international-phone-number-support._en.md",
+    "sourceBlobSha": "7a31be9432358a4cdb2552f45ed0cdea12308787",
+    "sourceLine": 21,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We need JavaScript in order to load the list of supported countries.",
+    "mutation": null
+  },
+  {
+    "id": "I014",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 31,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If your email address or phone number isn't accepted, it is possible that the information you entered is incorrect, you’re using Voice Over IP (VOIP), or there's a temporary issue with the system.",
+    "mutation": null
+  },
+  {
+    "id": "I015",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/forgot-your-password._en.md",
+    "sourceBlobSha": "f33bde61a3789df8d128742d9ad440469b040483",
+    "sourceLine": 76,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "For urgent matters — for example, to check the status of an in-progress application — directly contact the government agency.",
+    "mutation": null
+  },
+  {
+    "id": "I016",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/security-check-failed._en.md",
+    "sourceBlobSha": "1896600cd250f8b4b7dc28a8bfd8bf96317f611e",
+    "sourceLine": 19,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We recommend installing and running antivirus software on your device in case malware is interfering with Login.gov’s security checks.",
+    "mutation": null
+  },
+  {
+    "id": "I017",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/add-or-change-your-authentication-method._en.md",
+    "sourceBlobSha": "9af06e0fff18a81fef3886483ed8e465e4a61750",
+    "sourceLine": 29,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Follow all prompts to confirm your changes.",
+    "mutation": null
+  },
+  {
+    "id": "I018",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 23,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Reach out to your email provider about the issue if you don’t have access to the original email account.",
+    "mutation": null
+  },
+  {
+    "id": "I019",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 57,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Report suspicious profiles on social media to the social media platform.",
+    "mutation": null
+  },
+  {
+    "id": "I020",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/fraud-concerns._en.md",
+    "sourceBlobSha": "868f75b69e53dd0fb6f9304efe1617a873e70766",
+    "sourceLine": 13,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You can take immediate steps to protect your identity and account security.",
+    "mutation": null
+  },
+  {
+    "id": "I021",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 12,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you’ve forgotten your password, please follow the password reset process.",
+    "mutation": null
+  },
+  {
+    "id": "I022",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 15,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Avoid using personal details like birth dates or names.",
+    "mutation": null
+  },
+  {
+    "id": "I023",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 18,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "With one Login.gov account you can access websites and applications from participating government partners.",
+    "mutation": null
+  },
+  {
+    "id": "I024",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 38,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Some scams use fraudulent websites designed to look like official government pages.",
+    "mutation": null
+  },
+  {
+    "id": "I025",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 25,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Keep your email address and authentication methods up to date in case you lose access to them.",
+    "mutation": null
+  },
+  {
+    "id": "I026",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/opm-retirement-services._en.md",
+    "sourceBlobSha": "f3cc330fff9b7366102ba30fbddb79684313a9a2",
+    "sourceLine": 13,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov can only answer questions about the sign-in process to Retirement Services Online and creating a Login.gov account.",
+    "mutation": null
+  },
+  {
+    "id": "I027",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/forgot-your-password._en.md",
+    "sourceBlobSha": "f33bde61a3789df8d128742d9ad440469b040483",
+    "sourceLine": 23,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "On the next screen, enter your email address.",
+    "mutation": null
+  },
+  {
+    "id": "I028",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 33,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Install software updates for your devices regularly.",
+    "mutation": null
+  },
+  {
+    "id": "I029",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/international-phone-number-support._en.md",
+    "sourceBlobSha": "7a31be9432358a4cdb2552f45ed0cdea12308787",
+    "sourceLine": 16,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Due to spam issues, or changes made by our SMS and voice providers, this list can change and your number may no longer be supported.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I030",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/add-or-change-your-authentication-method._en.md",
+    "sourceBlobSha": "9af06e0fff18a81fef3886483ed8e465e4a61750",
+    "sourceLine": 69,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Make sure you are not using private or incognito mode, or a Virtual Private Network (VPN).",
+    "mutation": null
+  },
+  {
+    "id": "I031",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/how-to-sign-in._en.md",
+    "sourceBlobSha": "1eeb1cec30a6dfdd9b7cb0bca7828c144a91b3b5",
+    "sourceLine": 36,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We encourage you to add multiple authentication methods — this way, you’ll be able to access your account even if your device is stolen or your online accounts are hacked.",
+    "mutation": null
+  },
+  {
+    "id": "I032",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/medicare._en.md",
+    "sourceBlobSha": "61167dce327d04062a2955e58f51405a29bb3d4c",
+    "sourceLine": 11,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Your Login.gov account does not affect or have any information about your Medicare application, status, membership, or eligibility.",
+    "mutation": null
+  },
+  {
+    "id": "I033",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/how-do-i-create-an-account._en.md",
+    "sourceBlobSha": "2bb03181bc5840ff02895f65f2767f8573d13c4c",
+    "sourceLine": 21,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Once your account is created, you can add an additional email address, such as a work email or alternate personal address, to access your account.",
+    "mutation": null
+  },
+  {
+    "id": "I034",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/opm-retirement-services._en.md",
+    "sourceBlobSha": "f3cc330fff9b7366102ba30fbddb79684313a9a2",
+    "sourceLine": 19,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "When you log in for the first time (or if your account is locked due to inactivity), you will need to link your Retirement Services Online account with Login.gov.",
+    "mutation": null
+  },
+  {
+    "id": "I035",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 20,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You'll need to wait six hours before you can try to verify your identity again.",
+    "mutation": null
+  },
+  {
+    "id": "I036",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/overview._en.md",
+    "sourceBlobSha": "a2b56c7801777d1183423ca63b607dfc13fde2b7",
+    "sourceLine": 24,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Depending on the authentication methods you’ve set up, you may still be able to access your Login.gov account.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I037",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/ssa._en.md",
+    "sourceBlobSha": "a240410b972c139fb93ca98dcac41f159c8a583a",
+    "sourceLine": 31,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Monday through Friday, or the TTY number at 1-800-325-0778.",
+    "mutation": null
+  },
+  {
+    "id": "I038",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/verify-messages._en.md",
+    "sourceBlobSha": "e953a18847c0c80307d9502b25bff4c5e5b0ab31",
+    "sourceLine": 98,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Instead, forward the entire email to phishing@gsa.gov.",
+    "mutation": null
+  },
+  {
+    "id": "I039",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/security-check-failed._en.md",
+    "sourceBlobSha": "1896600cd250f8b4b7dc28a8bfd8bf96317f611e",
+    "sourceLine": 16,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Try signing in with your government employee ID if you are a government employee.",
+    "mutation": null
+  },
+  {
+    "id": "I040",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/overview._en.md",
+    "sourceBlobSha": "0f10dca057e045c7312d823dca09ef5a63aec12b",
+    "sourceLine": 17,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Manage your account settings including your password, phone number, email, and more.",
+    "mutation": null
+  },
+  {
+    "id": "I041",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 11,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You may have entered your password incorrectly too many times.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I042",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 9,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Keeping your account secure helps prevent identity theft and financial loss.",
+    "mutation": null
+  },
+  {
+    "id": "I043",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/resolve-duplicate-account._en.md",
+    "sourceBlobSha": "7132b663d9a56e2a840272c4522abefa80af63af",
+    "sourceLine": 14,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "For example, the one tied to the most services.",
+    "mutation": null
+  },
+  {
+    "id": "I044",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/sam._en.md",
+    "sourceBlobSha": "66eff856a7c76b03a89da0e08a881c9f04aac084",
+    "sourceLine": 26,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Please do not send Login.gov sensitive data about yourself or SAM application.",
+    "mutation": null
+  },
+  {
+    "id": "I045",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/international-phone-number-support._en.md",
+    "sourceBlobSha": "7a31be9432358a4cdb2552f45ed0cdea12308787",
+    "sourceLine": 18,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We encourage you to set up more than one authentication method to avoid getting locked out of your account if your phone number is no longer supported.",
+    "mutation": null
+  },
+  {
+    "id": "I046",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/medicare._en.md",
+    "sourceBlobSha": "61167dce327d04062a2955e58f51405a29bb3d4c",
+    "sourceLine": 13,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Please do not send Login.gov sensitive data about yourself or your Medicare application.",
+    "mutation": null
+  },
+  {
+    "id": "I047",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 26,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov requires all users to use multi-factor authentication when creating an account and signing in.",
+    "mutation": null
+  },
+  {
+    "id": "I048",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/how-to-sign-in._en.md",
+    "sourceBlobSha": "1eeb1cec30a6dfdd9b7cb0bca7828c144a91b3b5",
+    "sourceLine": 36,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you selected phone call or text message as your authentication method, your phone must be present to get the security code to sign in.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "must",
+      "to": "may"
+    }
+  },
+  {
+    "id": "I049",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 49,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Don’t use common phrases or repeated characters, like abc or 111.",
+    "mutation": null
+  },
+  {
+    "id": "I050",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 14,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Please wait 10 minutes and try again.",
+    "mutation": null
+  },
+  {
+    "id": "I051",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 14,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Create longer passwords with a mix of letters, numbers, and symbols.",
+    "mutation": null
+  },
+  {
+    "id": "I052",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 24,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Review your linked agencies and services to ensure nothing unexpected is connected.",
+    "mutation": null
+  },
+  {
+    "id": "I053",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 18,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "This security precaution is in place in case someone else is trying to access Login.gov using others’ personal information.",
+    "mutation": null
+  },
+  {
+    "id": "I054",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/sam._en.md",
+    "sourceBlobSha": "66eff856a7c76b03a89da0e08a881c9f04aac084",
+    "sourceLine": 48,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you use a new email address, nothing will happen to your SAM.gov profile, but you will be unable to access your SAM profile information.",
+    "mutation": null
+  },
+  {
+    "id": "I055",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/verify-messages._en.md",
+    "sourceBlobSha": "e953a18847c0c80307d9502b25bff4c5e5b0ab31",
+    "sourceLine": 32,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you receive an unsolicited text or email, do not click any links or reply to the message.",
+    "mutation": null
+  },
+  {
+    "id": "I056",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/add-or-change-your-authentication-method._en.md",
+    "sourceBlobSha": "9af06e0fff18a81fef3886483ed8e465e4a61750",
+    "sourceLine": 11,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We recommend having at least two authentication methods for your account in case you lose one method.",
+    "mutation": null
+  },
+  {
+    "id": "I057",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 14,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You may have entered your security code too many times.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I058",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/trusted-traveler-programs._en.md",
+    "sourceBlobSha": "752a481284a2bef2ab4222904e0fe4bf9db00ace",
+    "sourceLine": 35,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov is for secure sign in only.",
+    "mutation": null
+  },
+  {
+    "id": "I059",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 39,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Ensure your phone number is valid and that you can receive text messages or phone calls on it.",
+    "mutation": null
+  },
+  {
+    "id": "I060",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 51,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If your other passwords get hacked, your Login.gov account may be compromised.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I061",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/protect-account-from-fraud._en.md",
+    "sourceBlobSha": "379bc844a6409fa3e1ce909b56d47b7e787fb9e2",
+    "sourceLine": 23,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Check your Login.gov account history for unusual logins.",
+    "mutation": null
+  },
+  {
+    "id": "I062",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/fraud-concerns._en.md",
+    "sourceBlobSha": "868f75b69e53dd0fb6f9304efe1617a873e70766",
+    "sourceLine": 23,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "On larger screens, the menu is on the left sidebar.",
+    "mutation": null
+  },
+  {
+    "id": "I063",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 18,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov is the public’s one account and password for the government.",
+    "mutation": null
+  },
+  {
+    "id": "I064",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/how-do-i-create-an-account._en.md",
+    "sourceBlobSha": "2bb03181bc5840ff02895f65f2767f8573d13c4c",
+    "sourceLine": 46,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "We encourage you to have more than one authentication method on your account.",
+    "mutation": null
+  },
+  {
+    "id": "I065",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 27,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Fraudsters may call pretending to be government representatives.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I066",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/how-to-sign-in._en.md",
+    "sourceBlobSha": "1eeb1cec30a6dfdd9b7cb0bca7828c144a91b3b5",
+    "sourceLine": 47,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Select any of the other security options you have previously configured, then follow the steps to sign in.",
+    "mutation": null
+  },
+  {
+    "id": "I067",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/overview._en.md",
+    "sourceBlobSha": "0f10dca057e045c7312d823dca09ef5a63aec12b",
+    "sourceLine": 19,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Keep your Login.gov account information up to date to ensure security and accessibility.",
+    "mutation": null
+  },
+  {
+    "id": "I068",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/overview._en.md",
+    "sourceBlobSha": "0f10dca057e045c7312d823dca09ef5a63aec12b",
+    "sourceLine": 21,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Regularly update your login credentials to help protect against unauthorized access and ensure you receive important notifications related to your account.",
+    "mutation": null
+  },
+  {
+    "id": "I069",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/ssa._en.md",
+    "sourceBlobSha": "a240410b972c139fb93ca98dcac41f159c8a583a",
+    "sourceLine": 12,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Your Login.gov account does not affect or have any information about your Social Security card, number, or benefits.",
+    "mutation": null
+  },
+  {
+    "id": "I070",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 9,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Scammers are constantly developing new methods to trick people into sharing their personal information or making fraudulent payments.",
+    "mutation": null
+  },
+  {
+    "id": "I071",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/resolve-duplicate-account._en.md",
+    "sourceBlobSha": "7132b663d9a56e2a840272c4522abefa80af63af",
+    "sourceLine": 32,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov accounts support multiple emails.",
+    "mutation": null
+  },
+  {
+    "id": "I072",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 31,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "It's also possible that you might be locked out and need to delete and recreate your account.",
+    "mutation": null
+  },
+  {
+    "id": "I073",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/how-do-i-create-an-account._en.md",
+    "sourceBlobSha": "2bb03181bc5840ff02895f65f2767f8573d13c4c",
+    "sourceLine": 44,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "This is referred to as multi-factor authentication (MFA).",
+    "mutation": null
+  },
+  {
+    "id": "I074",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/overview._en.md",
+    "sourceBlobSha": "a2b56c7801777d1183423ca63b607dfc13fde2b7",
+    "sourceLine": 45,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You will then be taken to your Login.gov account page.",
+    "mutation": null
+  },
+  {
+    "id": "I075",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/forgot-your-password._en.md",
+    "sourceBlobSha": "f33bde61a3789df8d128742d9ad440469b040483",
+    "sourceLine": 29,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "This will take you back to the Login.gov website.",
+    "mutation": null
+  },
+  {
+    "id": "I076",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/medicare._en.md",
+    "sourceBlobSha": "61167dce327d04062a2955e58f51405a29bb3d4c",
+    "sourceLine": 23,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You can call the Login.gov Contact Center or submit a help desk ticket 24 hours a day, 7 days a week, including federal holidays.",
+    "mutation": {
+      "kind": "duration",
+      "from": "7",
+      "to": "8"
+    }
+  },
+  {
+    "id": "I077",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/issues-with-authentication-methods._en.md",
+    "sourceBlobSha": "4037aa5b70293781db7981333745eb7a72999213",
+    "sourceLine": 36,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "For security purposes, Login.gov cannot unlock your account for you or sign in on your behalf.",
+    "mutation": null
+  },
+  {
+    "id": "I078",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 24,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Review the authentication methods available and select the most accessible and secure choice for your account.",
+    "mutation": null
+  },
+  {
+    "id": "I079",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/sam._en.md",
+    "sourceBlobSha": "66eff856a7c76b03a89da0e08a881c9f04aac084",
+    "sourceLine": 50,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you already have a Login.gov account and want to add your SAM email, you can do so on the Login.gov My Account page.",
+    "mutation": null
+  },
+  {
+    "id": "I080",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 13,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You may have requested too many security codes for the time period.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I081",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 45,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Always check that the website URL ends in .gov.",
+    "mutation": null
+  },
+  {
+    "id": "I082",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/security-check-failed._en.md",
+    "sourceBlobSha": "1896600cd250f8b4b7dc28a8bfd8bf96317f611e",
+    "sourceLine": 17,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Turn off any VPN, ad blockers, and clear your cache.",
+    "mutation": null
+  },
+  {
+    "id": "I083",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 37,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Ensure your email address and phone number are entered correctly, including any special characters or formatting.",
+    "mutation": null
+  },
+  {
+    "id": "I084",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 24,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "An authentication method is an added layer of protection to your account.",
+    "mutation": null
+  },
+  {
+    "id": "I085",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/authentication-methods._en.md",
+    "sourceBlobSha": "c28e0b762719af7de44e3c13c96f39cd452002dd",
+    "sourceLine": 42,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "In addition to your password, Login.gov requires that you use at least one multi-factor authentication method (MFA) as an added layer of protection to secure your information.",
+    "mutation": null
+  },
+  {
+    "id": "I086",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 9,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Staying informed about these tactics is your best defense.",
+    "mutation": null
+  },
+  {
+    "id": "I087",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/ssa._en.md",
+    "sourceBlobSha": "a240410b972c139fb93ca98dcac41f159c8a583a",
+    "sourceLine": 14,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Please do not send Login.gov sensitive data about yourself or identifying numbers.",
+    "mutation": null
+  },
+  {
+    "id": "I088",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/fraud-concerns._en.md",
+    "sourceBlobSha": "868f75b69e53dd0fb6f9304efe1617a873e70766",
+    "sourceLine": 25,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You will see a list of recently used devices and sign-ins on your account.",
+    "mutation": null
+  },
+  {
+    "id": "I089",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/ssa._en.md",
+    "sourceBlobSha": "a240410b972c139fb93ca98dcac41f159c8a583a",
+    "sourceLine": 31,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Call 1-800-772-1213 between 8:00 a.m. – 7:00 p.m.",
+    "mutation": null
+  },
+  {
+    "id": "I090",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/trusted-traveler-programs._en.md",
+    "sourceBlobSha": "752a481284a2bef2ab4222904e0fe4bf9db00ace",
+    "sourceLine": 56,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you sign in directly from the Login.gov homepage, you will only see your Login.gov account information.",
+    "mutation": null
+  },
+  {
+    "id": "I091",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 28,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Government employees can also use their PIV or CAC cards.",
+    "mutation": null
+  },
+  {
+    "id": "I092",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 30,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You will be prompted to verify your identity again.",
+    "mutation": null
+  },
+  {
+    "id": "I093",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/opm-retirement-services._en.md",
+    "sourceBlobSha": "f3cc330fff9b7366102ba30fbddb79684313a9a2",
+    "sourceLine": 31,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "The busiest call center time is 10:30 a.m. to 1:30 p.m.",
+    "mutation": null
+  },
+  {
+    "id": "I094",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 18,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Your account was locked because we limit the number of times that you can attempt to verify your ID, personal information, or phone number online.",
+    "mutation": null
+  },
+  {
+    "id": "I095",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/verify-messages._en.md",
+    "sourceBlobSha": "e953a18847c0c80307d9502b25bff4c5e5b0ab31",
+    "sourceLine": 11,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov will only email you if you take action on your account like updating your password or changing your email address.",
+    "mutation": null
+  },
+  {
+    "id": "I096",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/resolve-duplicate-account._en.md",
+    "sourceBlobSha": "7132b663d9a56e2a840272c4522abefa80af63af",
+    "sourceLine": 21,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Sign into the account you are going to delete.",
+    "mutation": null
+  },
+  {
+    "id": "I097",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/resolve-duplicate-account._en.md",
+    "sourceBlobSha": "7132b663d9a56e2a840272c4522abefa80af63af",
+    "sourceLine": 14,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "That way, you won’t have to reconnect services.",
+    "mutation": null
+  },
+  {
+    "id": "I098",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/opm-retirement-services._en.md",
+    "sourceBlobSha": "f3cc330fff9b7366102ba30fbddb79684313a9a2",
+    "sourceLine": 19,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Retirement Services Online may also ask you to verify your personal information.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I099",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/trusted-traveler-programs._en.md",
+    "sourceBlobSha": "752a481284a2bef2ab4222904e0fe4bf9db00ace",
+    "sourceLine": 37,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov can only answer questions about the sign-in process and creating a Login.gov account.",
+    "mutation": null
+  },
+  {
+    "id": "I100",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/add-or-change-your-authentication-method._en.md",
+    "sourceBlobSha": "9af06e0fff18a81fef3886483ed8e465e4a61750",
+    "sourceLine": 23,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You will be taken to your account page.",
+    "mutation": null
+  },
+  {
+    "id": "I101",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 44,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Login.gov may be experiencing temporary technical difficulties, so try again later.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I102",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 51,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Don’t include words from your email address.",
+    "mutation": null
+  },
+  {
+    "id": "I103",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/how-to-sign-in._en.md",
+    "sourceBlobSha": "1eeb1cec30a6dfdd9b7cb0bca7828c144a91b3b5",
+    "sourceLine": 28,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You can find your current personal key on your account page.",
+    "mutation": null
+  },
+  {
+    "id": "I104",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/how-do-i-create-an-account._en.md",
+    "sourceBlobSha": "2bb03181bc5840ff02895f65f2767f8573d13c4c",
+    "sourceLine": 46,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You can choose from several authentication options.",
+    "mutation": null
+  },
+  {
+    "id": "I105",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 21,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Do not click on links or download attachments from unknown senders.",
+    "mutation": null
+  },
+  {
+    "id": "I106",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/how-do-i-create-an-account._en.md",
+    "sourceBlobSha": "2bb03181bc5840ff02895f65f2767f8573d13c4c",
+    "sourceLine": 63,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You will be taken to your Login.gov account page or the government agency you are trying to access.",
+    "mutation": null
+  },
+  {
+    "id": "I107",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/sam._en.md",
+    "sourceBlobSha": "66eff856a7c76b03a89da0e08a881c9f04aac084",
+    "sourceLine": 50,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Select the sign in button on the Login.gov homepage to access that account page.",
+    "mutation": null
+  },
+  {
+    "id": "I108",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/how-to-sign-in._en.md",
+    "sourceBlobSha": "1eeb1cec30a6dfdd9b7cb0bca7828c144a91b3b5",
+    "sourceLine": 30,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You can copy, download, or print it.",
+    "mutation": null
+  },
+  {
+    "id": "I109",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/create-an-account._en.md",
+    "sourceBlobSha": "a2f67fddb317aa56dd05bbcd193f818cc744811a",
+    "sourceLine": 28,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You can use an authentication application, backup codes, or a security key.",
+    "mutation": null
+  },
+  {
+    "id": "I110",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/fraud-concerns._en.md",
+    "sourceBlobSha": "868f75b69e53dd0fb6f9304efe1617a873e70766",
+    "sourceLine": 13,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you’ve noticed suspicious activity on your account, your Login.gov account may have been compromised.",
+    "mutation": {
+      "kind": "obligation",
+      "from": "may",
+      "to": "must"
+    }
+  },
+  {
+    "id": "I111",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/authentication-methods._en.md",
+    "sourceBlobSha": "c28e0b762719af7de44e3c13c96f39cd452002dd",
+    "sourceLine": 46,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Although you can choose from several authentication options, some authentication methods like face or touch unlock, security keys, and PIV/CAC cards are more secure against phishing and theft.",
+    "mutation": null
+  },
+  {
+    "id": "I112",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 26,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Go back to the partner agency website you were trying to access.",
+    "mutation": null
+  },
+  {
+    "id": "I113",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/manage-your-account/resolve-duplicate-account._en.md",
+    "sourceBlobSha": "7132b663d9a56e2a840272c4522abefa80af63af",
+    "sourceLine": 9,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "If you have more than one Login.gov account using the same verified information, you’ll need to delete the duplicate accounts.",
+    "mutation": null
+  },
+  {
+    "id": "I114",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/why-is-my-account-locked._en.md",
+    "sourceBlobSha": "7210d127efe374979a1ca219c519d6703b04a0ab",
+    "sourceLine": 28,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Sign in with your email address, password, and authentication method.",
+    "mutation": null
+  },
+  {
+    "id": "I115",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 38,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Make sure your email address is a functional one you can access.",
+    "mutation": null
+  },
+  {
+    "id": "I116",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/create-account/issues-creating-an-account._en.md",
+    "sourceBlobSha": "4b0e452890b68f5f7097342eb1f825547bbf1dc6",
+    "sourceLine": 22,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Sign in to the original email you're forwarding from and check for the Login.gov email there.",
+    "mutation": null
+  },
+  {
+    "id": "I117",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/verify-messages._en.md",
+    "sourceBlobSha": "e953a18847c0c80307d9502b25bff4c5e5b0ab31",
+    "sourceLine": 94,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Stay alert for misspellings, extra characters, or unusual domain endings, such as login.gov.co or login-gov.com.",
+    "mutation": null
+  },
+  {
+    "id": "I118",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/trouble-signing-in/overview._en.md",
+    "sourceBlobSha": "a2b56c7801777d1183423ca63b607dfc13fde2b7",
+    "sourceLine": 24,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "After you’re able to sign in, make sure you’ve set up more than one authentication method to avoid losing access to your account.",
+    "mutation": null
+  },
+  {
+    "id": "I119",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/specific-agencies/irs._en.md",
+    "sourceBlobSha": "e56b44ae7ab303a935f0682f9f1fa7af49cb5779",
+    "sourceLine": 25,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "You won't be able to use this online service at this time.",
+    "mutation": null
+  },
+  {
+    "id": "I120",
+    "url": "https://github.com/GSA-TTS/identity-site/blob/44d520508204c328cbd5c65df6909654e5545f70/content/_help/fraud-concerns/common-scams._en.md",
+    "sourceBlobSha": "db7f591af8eadb9a1d03e5b5bec77d80bf644ab6",
+    "sourceLine": 46,
+    "license": "US public domain / CC0 per repository LICENSE.md",
+    "quote": "Avoid using search engines for sign in links—type the official URL directly and double-check the spelling.",
+    "mutation": null
+  }
+]

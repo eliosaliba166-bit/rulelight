@@ -1,0 +1,84 @@
+{
+  "scope": "Selected actual public help-page revisions; developer-authored labels, gold-assisted excerpts. Not blind or representative.",
+  "productFingerprint": "9c0079979625c02bb2b114b22865d517119ecece1528e7894a25e59ab2dd54d0",
+  "modes": {
+    "rules": {
+      "rows": [
+        {
+          "id": "duration",
+          "expectedDurationChange": true,
+          "durationDetected": true,
+          "otherStructuredFindings": 0,
+          "queued": 2,
+          "relativeCandidates": 1
+        },
+        {
+          "id": "conditional",
+          "expectedDurationChange": false,
+          "durationDetected": false,
+          "otherStructuredFindings": 0,
+          "queued": 2,
+          "relativeCandidates": 0
+        },
+        {
+          "id": "accepted-id",
+          "expectedDurationChange": false,
+          "durationDetected": false,
+          "otherStructuredFindings": 0,
+          "queued": 2,
+          "relativeCandidates": 0
+        },
+        {
+          "id": "control",
+          "expectedDurationChange": false,
+          "durationDetected": false,
+          "otherStructuredFindings": 0,
+          "queued": 0,
+          "relativeCandidates": 0
+        }
+      ],
+      "durationExpected": 1,
+      "durationDetected": 1,
+      "unexpectedDuration": []
+    },
+    "hybrid": {
+      "rows": [
+        {
+          "id": "duration",
+          "expectedDurationChange": true,
+          "durationDetected": true,
+          "otherStructuredFindings": 0,
+          "queued": 2,
+          "relativeCandidates": 1
+        },
+        {
+          "id": "conditional",
+          "expectedDurationChange": false,
+          "durationDetected": false,
+          "otherStructuredFindings": 0,
+          "queued": 2,
+          "relativeCandidates": 0
+        },
+        {
+          "id": "accepted-id",
+          "expectedDurationChange": false,
+          "durationDetected": false,
+          "otherStructuredFindings": 0,
+          "queued": 2,
+          "relativeCandidates": 0
+        },
+        {
+          "id": "control",
+          "expectedDurationChange": false,
+          "durationDetected": false,
+          "otherStructuredFindings": 0,
+          "queued": 0,
+          "relativeCandidates": 0
+        }
+      ],
+      "durationExpected": 1,
+      "durationDetected": 1,
+      "unexpectedDuration": []
+    }
+  }
+}

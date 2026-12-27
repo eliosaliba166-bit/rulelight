@@ -1,4 +1,6 @@
-# Rulelight
+﻿# Rulelight
+
+**Live demo:** https://eliosaliba166-bit.github.io/rulelight/ · **Video:** https://youtu.be/yw-8wZZzkwM
 
 Rulelight helps public-service editors compare notices, inspect source wording and prepare a guidance update with a review record. Findings require human verification. The app does not publish guidance or determine eligibility.
 
